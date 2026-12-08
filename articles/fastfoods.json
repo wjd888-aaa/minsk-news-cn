@@ -4,8 +4,8 @@
     "id": "tempo-0",
     "store": "PizzaTempo",
     "link": "https://pizzatempo.by/discounts",
-    "date": "2026-12-08T04:14:20.525Z",
-    "beijing": "2026-12-08 12:14",
+    "date": "2026-12-08T16:23:21.772Z",
+    "beijing": "2026-12-09 00:23",
     "text": "ВТОРАЯ ПИЦЦА ВСЕГО ЗА 3 РУБЛЯ! — Одна пицца хорошо, а две &mdash; лучше: с понедельника по четверг заказывайте любимую пиццу с собой , а вторую получайте всего за 3 рубля!",
     "zh": "第二份披萨只需 3 卢布！ — 一份披萨固然不错，但两份更好：从周一到周四，订购您最喜欢的披萨随身携带，第二份仅需 3 卢布！",
     "period": "",
@@ -22,8 +22,8 @@
     "id": "tempo-1",
     "store": "PizzaTempo",
     "link": "https://pizzatempo.by/discounts",
-    "date": "2026-12-08T04:14:20.525Z",
-    "beijing": "2026-12-08 12:14",
+    "date": "2026-12-08T16:23:21.772Z",
+    "beijing": "2026-12-09 00:23",
     "text": "Одна пицца хорошо, а две &mdash; лучше: с понедельника по четверг заказывайте любимую пиццу с собой , а вторую получайте всего за 3 рубля! * Акция действует только при заказе пиццы (размер 26 или 31 см) с собой при заказе по короткому номеру 7773, по акционной цене 3 рубля предоставляется пицца меньшей стоимостью, не суммируется с другими акциями и специальными предложениями .",
     "zh": "一份披萨固然不错，但两份更好：从周一到周四，订购您最喜欢的披萨随身携带，第二份只需 3 卢布！ *此优惠仅适用于订购披萨（尺寸26或31厘米）并以短号7773订购外带；促销价为 3 卢布，提供价值较低的披萨，且不能与其他促销和特别优惠同时使用。",
     "period": "",
@@ -40,8 +40,8 @@
     "id": "tempo-2",
     "store": "PizzaTempo",
     "link": "https://pizzatempo.by/discounts",
-    "date": "2026-12-08T04:14:20.525Z",
-    "beijing": "2026-12-08 12:14",
+    "date": "2026-12-08T16:23:21.772Z",
+    "beijing": "2026-12-09 00:23",
     "text": "СЕТ-ТОП КОМБО! — ПИЦЦЫ и НАПИТКИ &mdash; выгодно и сытно! ТОП-сет всего за 42.9 рублей с доставкой!",
     "zh": "机顶盒组合！ - 披萨和饮料 - 有利可图且令人满意！ TOP 套装仅需 42.9 卢布，含运费！",
     "period": "",
@@ -58,12 +58,29 @@
     "id": "tempo-3",
     "store": "PizzaTempo",
     "link": "https://pizzatempo.by/discounts",
-    "date": "2026-12-08T04:14:20.525Z",
-    "beijing": "2026-12-08 12:14",
+    "date": "2026-12-08T16:23:21.772Z",
+    "beijing": "2026-12-09 00:23",
     "text": "ПИЦЦЫ и НАПИТКИ &mdash; выгодно и сытно! ТОП-сет всего за 42.9 рублей с доставкой! * В состав сета входят 2 пиццы (31 см): \"Флорентийская\", \"Чикен Барбекю\" , и напиток 2 Coca-Cola (0,5 л.) . * Акция распространяется при заказе навынос или с услугой доставки в г. Минске, не суммируется с другими акциями и специальными предложениями. * Не действует в предпраздничные и праздничные дни",
     "zh": "披萨和饮料 - 有利可图且令人满意！ TOP 套装仅需 42.9 卢布，含运费！ * 套装包括 2 个披萨（31 厘米）：“佛罗伦萨”、“烧烤鸡肉”和 2 杯可口可乐饮料（0.5 升）。 * 此促销活动适用于在明斯克订购外卖或送货服务，且不能与其他促销活动和特别优惠同时使用。 *节假日前及公众假期无效",
     "period": "",
     "photo": "",
+    "price": null,
+    "priceUnit": "",
+    "oldPrice": null,
+    "discount": null,
+    "endDate": "",
+    "history": []
+  },
+  {
+    "user": "kfcbelarus",
+    "id": "779",
+    "store": "KFC",
+    "link": "https://t.me/kfcbelarus/779",
+    "date": "2026-12-08T08:00:06+00:00",
+    "beijing": "2026-12-08 16:00",
+    "text": "Хочется чего-то новенького? У нас есть чем тебя удивить 👀 Чесночный дип — идеальная пара для любимой курочки KFC 🍗 + 🧄 = ❤️ Цена: 3,9 BYN Макаешь, хрустишь, повторяешь. Уже в меню. Успей попробовать&#33;",
+    "zh": "你想要一些新东西吗？我们有一些让您惊喜的东西 👀 大蒜酱是您最喜欢的肯德基鸡肉的完美搭配 🍗 + 🧄 = ❤️ 价格：3.9 BYN 酱，嘎吱嘎吱，重复。已经在菜单上了。有时间可以尝试一下！",
+    "photo": "https://cdn4.telesco.pe/file/a3VMg7RuHOVQFA8dqaQfPSIc4e6WHdbXsgEMzfto4W-OB3TrnduFRsoiHPnKduEk0ENNlwOcVGs_aA44fQ16uXt1xa-bwgbgsu_ltEEJGwC7ERjTJAbaytZURb5DY-0ivLDkg0AtXzYzr-Cy-5MOfdwtxk2MawxQ5NiUzJunaHJ1qhp5jAR6EhF6vAgOK3fsa_rx6PVuxQ4Y6vKvmdMsSNPGSusXX_KF9Mbepkdw6pREW49ffyqfdU4GxRit-D0wfkwsQ06o4A9jfGUbkLhhVdigoKWxguH0imCOa9Wnl6weulNEXc5rEXbJ5uWada8BsFpG6Y55fKuHqbpkkEDydQ.jpg",
     "price": null,
     "priceUnit": "",
     "oldPrice": null,
@@ -80,7 +97,7 @@
     "beijing": "2026-12-02 19:02",
     "text": "❄️ Холода наступают. Легенды возвращаются&#33; Пицца Аляска победила в голосовании и снова готова покорять ваши сердца сочетанием мюнхенских колбасок, моцареллы, лука и соуса Бургер. 🐱 А ещё 1500 свеженьких бонусов уже в вашем личном кабинете. Чем не повод встретиться с легендой?",
     "zh": "❄️寒冷的天气来了。传说又回来了！阿拉斯加披萨赢得了投票，并准备再次以慕尼黑香肠、马苏里拉奶酪、洋葱和汉堡酱的组合赢得您的心。 🐱 另外 1500 份新奖金已存入您的个人账户。为什么不去见见传奇呢？",
-    "photo": "https://cdn4.telesco.pe/file/RCkWfT8rfNJSEplcyav4WTrbuhRfB3RxsatQ6yVsVAYAa33tsim1J2KYhW9QTfDMKuCbm12bAGcN2ZxFfzVTMfxgENlUYU62uu94U7TvuyiJ-J0mzwVMXyBQMwhf6IRS3LTb44ZIsRR0-5fXVnZxFugH-0PrY7ZFqCsxlXJvE0tGX-1qhwELvw-PPEKYv7pq217f_h6BbQcdL_OrvVva70Yd22TqtQEYsj0V_gdQmqy1PDIYgtw8CeAqfTY1ThkseWKN5Q4-Ba-ueuaGwG77G8QqTI0SuONc7oB8Qkkh5iFppDAguA_FlguH_Tzb47bd2HVMrsmgf38C6BxRvtrgtA.jpg",
+    "photo": "https://cdn4.telesco.pe/file/nY6gaKxpuE8CpWIZF6TGJ1vFrTwbP6Sjk5VPddXEgK2METjFWkqRdaOxZCEbsAqKyAxMNCL7oRjB6-BeqXqnZJq1K9hqGX1r12-aQJO3DGy72ib1NTnWg2-vXm50AFyyU81ygr4zSx3ChsDXoekVVw1hAXViYFznDYxv_9oljSalNAShfabynVs8z7-ZRz7AIR52XC80aDJgkQzt1UmqJKVbb02h_goPca3Mdk7vkAMy96JbRPiDM50fdUPR17072uMYilgfvS9F0I3IxcDJnJn5QQqhYHNMXqQ6vhe2qZMCkHw4DkwTqr-j8ZZXBtVxWQWS7R1cKEBXp_YXYzrgmg.jpg",
     "price": null,
     "priceUnit": "",
     "oldPrice": null,
@@ -157,7 +174,7 @@
     "beijing": "2026-11-27 22:24",
     "text": "ЧИКЕН ДИП: МАКАЙТЕ, ПРОБУЙТЕ, КОЛЛЕКЦИОНИРУЙТЕ&#33; 🔥 9 соусов, 9 ярких персонажей и целый мир вкусов&#33; Закажите любой Чикен Дип и получите в подарок: 🎁 Фирменный гид по миру Чикен Дип. 🎁 Один из двух коллекционных стикерпаков с персонажами соусов на ваш выбор. А ещё по 28.11 включительно крылышки Чикен Дип по суперценам — от 9,99 руб. 📍 Предложения действуют во всех городах присутствия Domino’s. Количество подарочных наборов крайне ограничено&#33;",
     "zh": "鸡肉酱：浸泡、品尝、收集！ 🔥 9 种酱汁、9 个色彩缤纷的角色和整个世界的口味！订购任何鸡肉酱即可获赠一份礼物：🎁 鸡肉酱世界品牌指南。 🎁 两个可收藏的贴纸包之一，其中包含您选择的酱汁角色。截至 11 月 28 日（含），鸡翅价格超级优惠 - 9.99 卢布起。 📍 优惠适用于达美乐经营的所有城市。礼盒数量极其有限！",
-    "photo": "https://cdn4.telesco.pe/file/jEKaczvh4FQuW6x_noaVkXTAl0KvuS44AvoGDwvqVK8Vqd1sIHiUK0CrLUJ1BnlVvkO9F0lc3wPGKbyaH27ZzB82lMgv0N9AWwq7D7pF_E540OR7QcnQUh8SPttCng0gsANwU554tZHTskWTt5E2h4wndknzownjb1nBIY1wwm--_hyaaT4KCdYJdK8YfOc5BLg2--6_HSvV5WA6zWisIGzkBSx5HDKWDfBk_W-7rhXvPoH8QpfqTFGphMk06bkiC0kRBd1dj2ddPlvy9b7c0jWZZca2Ht7lQtzD1ORkZSX6RCzBHrVel5Mb_ORaH0k3fsRXfnkpxOoKH6Nv1MLFWQ.jpg",
+    "photo": "https://cdn4.telesco.pe/file/jTcjFh3zHT0FanxwWlts8xKl482km_65_Reh--lrLqBepmv-MQX3T3jakK3Y23yhlpdR3YhrCzJMIqElJTEwNg-EVV8Mv5_jqhlz5lYWReqisD4suaDl-A1N-g5aQQaEso5T1zhUirrZ_NBR2f4jxpyieYSglzIOokBVI1uadkdw0QC3ukrDF_k98IlNd0pVtK_6EnKMozRoyGseAIAIEWHBVvqCC_ezhLb6rqhuNAqadDIn0nxdiLJCJumkUlntYsASKWBjjeOtC9iQ6rA6x0Iff4BgHAuPlAUrP1-8EyoglGuxSOneBWJwXEcNX9ZoDZZqV0EsBy2S1SPFPAaZ5w.jpg",
     "price": 28.11,
     "priceUnit": "",
     "oldPrice": null,
@@ -510,7 +527,7 @@
     "beijing": "2026-11-16 16:25",
     "text": "Возвращение ТЫКВЕННО-КАРАМЕЛЬНОГО КАПУЧИНО в новом промокоде 🔥 🎃 Промокод: « 5555 »; Условие: Тыквенно-карамельный капучино объем «М» всего за 5 руб Срок действия: 16.11 - 20.11 ❤️ - я за друзями и в Cofix",
     "zh": "南瓜焦糖卡布奇诺带着新的促销代码回归🔥 🎃 促销代码：“5555”；条件：南瓜焦糖卡布奇诺“M”卷仅需 5 卢布 有效期：11.16 - 11.20 ❤️ - 我正在关注我的朋友和 Cofix",
-    "photo": "https://cdn4.telesco.pe/file/X_fwCI6ZIAu14mQ7jrIE83-HzMx7rKKE4fcu1rNcQy1s9rZ5_pX8kMlgI-wSr65f6y1P_tySbvSNlmMaDAccCuPAWF0ODUsLeTAnvu78JWg-WZWTjM08NGvqkbZdKiJh5SYouvnBBwEz8WY6SLpl4f5Xo1YUqutTgTgrrEB06dvuBDQtuYq-dSu15bw8c3WZVZFkzmvcO32rpK7pazKtE2DySML2vD58AcfVvcFR-j1hrCznD7VMG8PtRmbSLt3TqvGHwhhaCQhj4OSjiImbgBXvLj3-gb0Kl254a_S8xk8PaeZeJoklcNWS7YP-sgLl3BZCVKSMnTY9aO77ckZNxw.jpg",
+    "photo": "https://cdn4.telesco.pe/file/PiGr94-ostjYIvxJ-ERQ81CgXjA_Fg4XDRekTcJQTiAkb7f6NtKvuuwENNWcCSKk7_RyfMhpQQAodsqKxCZpEc7Tb7YjBw79oBuZarxd8jJBVJVrkcBiX84rOjaF8PXWj0G5j5v_Vf_6Lcx0DhSyuzzgYyTUt9DvI-RQGBWoKKnjTPmf1d8Tc0Zf8uBWjizvMJRbhkjH2tHmH5764182gMFqpEVBGHm61fyZlSw1Wb88gw2bE_pGtCLUyDzNsK8v6nxPdomiyD7yh9xBvD7kki1W7IN1e8TK5AgR1wPBMYhNQ2xVqiv4YBUFol7sT8Yi-1XhTOv12Gci1cnMzMJhew.jpg",
     "price": null,
     "priceUnit": "",
     "oldPrice": null,
@@ -1934,73 +1951,6 @@
       {
         "t": "2026-10-12",
         "p": 7.5
-      }
-    ]
-  },
-  {
-    "user": "dominospizzabelarus",
-    "id": "697",
-    "store": "Domino",
-    "link": "https://t.me/dominospizzabelarus/697",
-    "date": "2026-10-09T12:12:13+00:00",
-    "beijing": "2026-10-09 20:12",
-    "text": "Куда приведет выходной? Пятница — время строить планы, но иногда судьба сама решает за нас&#33; 😉 Мы подготовили лабиринт, который покажет, какой сценарий отдыха вас ждет. А теперь ставьте реакцию, какой вариант выпал именно вам: 😴 — Сырники и сон до обеда ⚡️ — Чизи Пай и день для себя ❤️ — Кино со второй половинкой 🔥 — Встреча с друзьями и Domino's",
-    "zh": "休息日你会去哪里？周五是制定计划的时间，但有时命运本身就为我们做决定！ 😉 我们准备了一个迷宫，告诉你什么样的假期场景在等待着你。现在给出你的反应，你有哪个选项： 😴 — 芝士蛋糕，睡到午餐 ⚡️ — 芝士派和属于自己的一天 ❤️ — 和另一半一起看电影 🔥 — 与朋友和达美乐会面",
-    "photo": "https://cdn4.telesco.pe/file/X58_uFoITUiZ4_u_xiHVj_XmPoPW1LoGlEO1H8mU16B82anAjrgnSnTDuw-8W2V_Tf8LBO7JE8I2DjI9B6iz3BiXKzC9961hb4TQIe4EF2aCLTQq_XnmuD7NVl6YoFJ-YF-AORjkZOajWTbs_M_-WWKxWfTSnSPJ_h9mtEJFZw_QJEo6WJ3A9s2QBzgpq7FzsJRkMQB28t6EEzvyJfIsSUOgGQ6qWEar9JOMrk1ZsLpCUGC-e9y08vDF6Kk4JKErkS5LFptkqHlWxPnS-eVfykNUEgq2EJRXF44KGerjgFXm-Dn-Pww_qOobcXrs4KHzEjgJuM0-r1-JmAyc4y5qBg.jpg",
-    "price": null,
-    "priceUnit": "",
-    "oldPrice": null,
-    "discount": null,
-    "endDate": "",
-    "history": []
-  },
-  {
-    "user": "kfcbelarus",
-    "id": "727",
-    "store": "KFC",
-    "link": "https://t.me/kfcbelarus/727",
-    "date": "2026-10-09T06:42:24+00:00",
-    "beijing": "2026-10-09 14:42",
-    "text": "Утепляем наше меню&#33; 🧣 Мы добавили горячие напитки сразу с двумя вкусами, чтобы твоя осень стала ещё уютнее: ✨ ароматная облепиха 0,3 л ✨ кисло-сладкая клюква 0,3 л Цена – 4,70 BYN Пробуй новинки и наслаждайся каждым моментом 😉",
-    "zh": "我们正在预热我们的菜单！ 🧣 我们同时添加了两种口味的热饮，让你的秋天更加温馨： ✨ 芳香沙棘 0.3 升 ✨ 酸甜蔓越莓 0.3 升 价格 – 4.70 BYN 尝试新产品，享受每一刻 😉",
-    "photo": "https://cdn4.telesco.pe/file/OPJb7DLis1EzOE6XoaD7MQJH8T4n7jOyfrOohzO2JKk_2enC4GPghE7pChmspxzQGIBUnIS9uogWe74vGr1IOFT3vFk0iEVBc7HbS_zWharvlGX1e-vHVk-wOCcr45pnFnuVuK51839KfsU8FDkBOehAGNQv_WZokM_3jJrc1RHf21TRkWgpnHtaPLTnAvV-lRLAtyyaDjcOm3bwti_LhCMKWdJA7cdc6iI2qU2M89ROnWgxiaPJnjpsMik4SF2hVB_lLTD41mk0XsFBLQi1N8nd6i40HOIUf4MO7OocQ8tUFXTBaKPiQKnXA-A1ScOUCiiR5gnpFtp_KN2Y1XQUxg.jpg",
-    "price": 4.7,
-    "priceUnit": "",
-    "oldPrice": null,
-    "discount": null,
-    "endDate": "",
-    "history": [
-      {
-        "t": "2026-11-03",
-        "p": 4.7
-      },
-      {
-        "t": "2026-11-04",
-        "p": 4.7
-      },
-      {
-        "t": "2026-11-05",
-        "p": 4.7
-      },
-      {
-        "t": "2026-11-06",
-        "p": 4.7
-      },
-      {
-        "t": "2026-11-07",
-        "p": 4.7
-      },
-      {
-        "t": "2026-11-08",
-        "p": 4.7
-      },
-      {
-        "t": "2026-11-09",
-        "p": 4.7
-      },
-      {
-        "t": "2026-11-11",
-        "p": 4.7
       }
     ]
   }
