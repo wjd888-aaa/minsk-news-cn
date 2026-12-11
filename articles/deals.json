@@ -4,8 +4,8 @@
     "id": "shares/kazhdyy-7-y-kofe-sendvich-kusok-pitstsy-vsego-za-2-kopeyki-tolko-s-kartoy-vygoda-",
     "store": "АЛМИ",
     "link": "https://www.almi.by/shares/kazhdyy-7-y-kofe-sendvich-kusok-pitstsy-vsego-za-2-kopeyki-tolko-s-kartoy-vygoda-/",
-    "date": "2026-12-10T23:59:55.794Z",
-    "beijing": "2026-12-11 07:59",
+    "date": "2026-12-11T14:16:34.390Z",
+    "beijing": "2026-12-11 22:16",
     "text": "Каждый 7-й КОФЕ, СЭНДВИЧ, КУСОК ПИЦЦЫ всего за 2 КОПЕЙКИ! Только с картой «ВЫГОДА!»",
     "zh": "每 7 份咖啡、三明治、披萨片仅需 2 KOPEYKS！只有“好处！”卡片",
     "period": "",
@@ -22,8 +22,8 @@
     "id": "shares/obnovlenie-bonusnoy-programmy-vygoda",
     "store": "АЛМИ",
     "link": "https://www.almi.by/shares/obnovlenie-bonusnoy-programmy-vygoda/",
-    "date": "2026-12-10T23:59:55.794Z",
-    "beijing": "2026-12-11 07:59",
+    "date": "2026-12-11T14:16:34.390Z",
+    "beijing": "2026-12-11 22:16",
     "text": "Бонусная программа ВЫГОДА!",
     "zh": "奖金计划 好处！",
     "period": "",
@@ -40,8 +40,8 @@
     "id": "shares/skidka-30-na-khlebobulochnye-izdeliya-v-vechernee-vremya",
     "store": "АЛМИ",
     "link": "https://www.almi.by/shares/skidka-30-na-khlebobulochnye-izdeliya-v-vechernee-vremya/",
-    "date": "2026-12-10T23:59:55.794Z",
-    "beijing": "2026-12-11 07:59",
+    "date": "2026-12-11T14:16:34.390Z",
+    "beijing": "2026-12-11 22:16",
     "text": "Скидка 30% на хлебобулочные изделия в вечернее время",
     "zh": "晚上烘焙产品 30% 折扣",
     "period": "",
@@ -58,8 +58,8 @@
     "id": "shares/skidka-30-na-gotovuyu-produktsiyu-v-vechernee-vremya",
     "store": "АЛМИ",
     "link": "https://www.almi.by/shares/skidka-30-na-gotovuyu-produktsiyu-v-vechernee-vremya/",
-    "date": "2026-12-10T23:59:55.794Z",
-    "beijing": "2026-12-11 07:59",
+    "date": "2026-12-11T14:16:34.390Z",
+    "beijing": "2026-12-11 22:16",
     "text": "Скидка 30% на готовую продукцию в вечернее время",
     "zh": "晚上成品30%折扣",
     "period": "",
@@ -76,8 +76,8 @@
     "id": "shares/prazdnuyte-den-rozhdeniya-s-nami",
     "store": "АЛМИ",
     "link": "https://www.almi.by/shares/prazdnuyte-den-rozhdeniya-s-nami/",
-    "date": "2026-12-10T23:59:55.794Z",
-    "beijing": "2026-12-11 07:59",
+    "date": "2026-12-11T14:16:34.390Z",
+    "beijing": "2026-12-11 22:16",
     "text": "Празднуйте День Рождения с нами!",
     "zh": "和我们一起庆祝你的生日！",
     "period": "",
@@ -94,8 +94,8 @@
     "id": "shares/vygoda-sotsialnaya-skidka-7-",
     "store": "АЛМИ",
     "link": "https://www.almi.by/shares/vygoda-sotsialnaya-skidka-7-/",
-    "date": "2026-12-10T23:59:55.794Z",
-    "beijing": "2026-12-11 07:59",
+    "date": "2026-12-11T14:16:34.390Z",
+    "beijing": "2026-12-11 22:16",
     "text": "ВЫГОДА! Социальная. Скидка 7%.",
     "zh": "益处！社会的。 7% 折扣。",
     "period": "",
@@ -112,8 +112,8 @@
     "id": "shares/kombo-za-6-59-r-i-za-4-59-r-s-1-po-31-dekabrya",
     "store": "АЛМИ",
     "link": "https://www.almi.by/shares/kombo-za-6-59-r-i-za-4-59-r-s-1-po-31-dekabrya/",
-    "date": "2026-12-10T23:59:55.794Z",
-    "beijing": "2026-12-11 07:59",
+    "date": "2026-12-11T14:16:34.390Z",
+    "beijing": "2026-12-11 22:16",
     "text": "КОМБО за 6,59 р и за 4,59 р! С 1 по 31 декабря",
     "zh": "COMBO 6.59 卢布和 4.59 卢布！ 12月1日至12月31日",
     "period": "",
@@ -124,10 +124,6 @@
     "discount": null,
     "endDate": "31 декабря",
     "history": [
-      {
-        "t": "2026-12-03",
-        "p": 6.59
-      },
       {
         "t": "2026-12-04",
         "p": 6.59
@@ -155,6 +151,10 @@
       {
         "t": "2026-12-10",
         "p": 6.59
+      },
+      {
+        "t": "2026-12-11",
+        "p": 6.59
       }
     ]
   },
@@ -163,10 +163,28 @@
     "id": "shares/mega-kombo-v-almi",
     "store": "АЛМИ",
     "link": "https://www.almi.by/shares/mega-kombo-v-almi/",
-    "date": "2026-12-10T23:59:55.794Z",
-    "beijing": "2026-12-11 07:59",
+    "date": "2026-12-11T14:16:34.390Z",
+    "beijing": "2026-12-11 22:16",
     "text": "МЕГА-комбо в АЛМИ!",
     "zh": "ALMI 中的超级组合！",
+    "period": "",
+    "photo": "",
+    "price": null,
+    "priceUnit": "",
+    "oldPrice": null,
+    "discount": null,
+    "endDate": "",
+    "history": []
+  },
+  {
+    "user": "page:almi",
+    "id": "shares/prazdnichnye-skidki-na-tovary-dlya-uborki",
+    "store": "АЛМИ",
+    "link": "https://www.almi.by/shares/prazdnichnye-skidki-na-tovary-dlya-uborki/",
+    "date": "2026-12-11T14:16:34.390Z",
+    "beijing": "2026-12-11 22:16",
+    "text": "Праздничные скидки на товары для уборки!",
+    "zh": "假期清洁产品折扣！",
     "period": "",
     "photo": "",
     "price": null,
@@ -181,8 +199,8 @@
     "id": "discounts/karta-aktsiy-i-skidok",
     "store": "ПерекрестОК",
     "link": "https://perekrestok24.by/discounts/karta-aktsiy-i-skidok/",
-    "date": "2026-12-10T23:59:53.659Z",
-    "beijing": "2026-12-11 07:59",
+    "date": "2026-12-11T14:16:31.493Z",
+    "beijing": "2026-12-11 22:16",
     "text": "Карта акций и скидок",
     "zh": "促销和折扣卡",
     "period": "",
@@ -199,8 +217,8 @@
     "id": "discounts/tvoy-perekryestok",
     "store": "ПерекрестОК",
     "link": "https://perekrestok24.by/discounts/tvoy-perekryestok/",
-    "date": "2026-12-10T23:59:53.659Z",
-    "beijing": "2026-12-11 07:59",
+    "date": "2026-12-11T14:16:31.493Z",
+    "beijing": "2026-12-11 22:16",
     "text": "Твой ПерекрестОК",
     "zh": "你的十字路口",
     "period": "",
@@ -213,12 +231,30 @@
     "history": []
   },
   {
+    "user": "page:perekrestok",
+    "id": "discounts/schastlivyy-chek",
+    "store": "ПерекрестОК",
+    "link": "https://perekrestok24.by/discounts/schastlivyy-chek/",
+    "date": "2026-12-11T14:16:31.493Z",
+    "beijing": "2026-12-11 22:16",
+    "text": "Счастливый чек",
+    "zh": "快乐支票",
+    "period": "с 14 по 20 декабря",
+    "photo": "",
+    "price": null,
+    "priceUnit": "",
+    "oldPrice": null,
+    "discount": null,
+    "endDate": "20 декабря",
+    "history": []
+  },
+  {
     "user": "page:dionis",
     "id": "ckidka-20-na-gotovuyu-kulinarnuyu-produkciyu-dionis",
     "store": "Дионис",
     "link": "https://dionis-shop.by/promotions/ckidka-20-na-gotovuyu-kulinarnuyu-produkciyu-dionis",
-    "date": "2026-12-10T23:59:52.443Z",
-    "beijing": "2026-12-11 07:59",
+    "date": "2026-12-11T14:16:28.325Z",
+    "beijing": "2026-12-11 22:16",
     "text": "Cкидка 20% на готовую кулинарную продукцию \"Дионис\"",
     "zh": "现成烹饪产品“Dionysus”20% 折扣",
     "period": "1 января 2024 - 31 декабря 2026",
@@ -235,8 +271,8 @@
     "id": "socialnaya-skidka",
     "store": "Дионис",
     "link": "https://dionis-shop.by/promotions/socialnaya-skidka",
-    "date": "2026-12-10T23:59:52.443Z",
-    "beijing": "2026-12-11 07:59",
+    "date": "2026-12-11T14:16:28.325Z",
+    "beijing": "2026-12-11 22:16",
     "text": "Социальная скидка",
     "zh": "社会折扣",
     "period": "1 июля 2025 - 31 декабря 2026",
@@ -253,8 +289,8 @@
     "id": "mobilnoe-prilozhenie-oplati",
     "store": "Дионис",
     "link": "https://dionis-shop.by/promotions/mobilnoe-prilozhenie-oplati",
-    "date": "2026-12-10T23:59:52.443Z",
-    "beijing": "2026-12-11 07:59",
+    "date": "2026-12-11T14:16:28.325Z",
+    "beijing": "2026-12-11 22:16",
     "text": "Мобильное приложение ОПЛАТИ",
     "zh": "移动应用程序支付",
     "period": "13 сентября 2022 - 31 декабря 2026",
@@ -271,8 +307,8 @@
     "id": "kozhnaya-pyatnica-rodnae-svayo",
     "store": "Дионис",
     "link": "https://dionis-shop.by/promotions/kozhnaya-pyatnica-rodnae-svayo",
-    "date": "2026-12-10T23:59:52.443Z",
-    "beijing": "2026-12-11 07:59",
+    "date": "2026-12-11T14:16:28.325Z",
+    "beijing": "2026-12-11 22:16",
     "text": "Кожная пятніца – роднае, сваё",
     "zh": "皮肤星期五 - 亲爱的，我们的",
     "period": "1 января 2026 - 31 декабря 2026",
@@ -285,12 +321,48 @@
     "history": []
   },
   {
+    "user": "page:dionis",
+    "id": "gruppovaya-akciya-dlya-g-postavy",
+    "store": "Дионис",
+    "link": "https://dionis-shop.by/promotions/gruppovaya-akciya-dlya-g-postavy",
+    "date": "2026-12-11T14:16:28.325Z",
+    "beijing": "2026-12-11 22:16",
+    "text": "Групповая акция для г. Поставы",
+    "zh": "波斯塔维市集体行动",
+    "period": "15 декабря 2026 - 20 декабря 2026",
+    "photo": "",
+    "price": null,
+    "priceUnit": "",
+    "oldPrice": null,
+    "discount": null,
+    "endDate": "20 декабря 2026",
+    "history": []
+  },
+  {
+    "user": "page:dionis",
+    "id": "akciya-est-povod-vernutsya",
+    "store": "Дионис",
+    "link": "https://dionis-shop.by/promotions/akciya-est-povod-vernutsya",
+    "date": "2026-12-11T14:16:28.325Z",
+    "beijing": "2026-12-11 22:16",
+    "text": "Акция ЕСТЬ ПОВОД ВЕРНУТЬСЯ",
+    "zh": "促销 有回归的理由",
+    "period": "15 декабря 2026 - 14 января 2027",
+    "photo": "",
+    "price": null,
+    "priceUnit": "",
+    "oldPrice": null,
+    "discount": null,
+    "endDate": "14 января 2027",
+    "history": []
+  },
+  {
     "user": "page:triceny",
     "id": "sale/goryachie-tseny",
     "store": "Три цены",
     "link": "https://3ceni.by/sale/goryachie-tseny/",
-    "date": "2026-12-10T23:59:51.194Z",
-    "beijing": "2026-12-11 07:59",
+    "date": "2026-12-11T14:16:27.268Z",
+    "beijing": "2026-12-11 22:16",
     "text": "-50% с 2 по 15 декабря Горячие цены! Скидки до -50%!",
     "zh": "11月18日至12月1日-50% 热销价！折扣高达-50%！",
     "period": "с 2 по 15 декабря",
@@ -307,8 +379,8 @@
     "id": "sale/aktsiya-s-kartoy-deshevle-v-tri-tseny",
     "store": "Три цены",
     "link": "https://3ceni.by/sale/aktsiya-s-kartoy-deshevle-v-tri-tseny/",
-    "date": "2026-12-10T23:59:51.194Z",
-    "beijing": "2026-12-11 07:59",
+    "date": "2026-12-11T14:16:27.268Z",
+    "beijing": "2026-12-11 22:16",
     "text": "С 2 по 15 декабря Акция \"С картой дешевле\" в ТРИ ЦЕНЫ!",
     "zh": "11月18日至12月1日，“持卡更便宜”促销三价！",
     "period": "с 2 по 15 декабря",
@@ -325,8 +397,8 @@
     "id": "sale/skidka-20-na-posudu",
     "store": "Три цены",
     "link": "https://3ceni.by/sale/skidka-20-na-posudu/",
-    "date": "2026-12-10T23:59:51.194Z",
-    "beijing": "2026-12-11 07:59",
+    "date": "2026-12-11T14:16:27.268Z",
+    "beijing": "2026-12-11 22:16",
     "text": "Скидка 20% на посуду!",
     "zh": "菜品20%折扣！",
     "period": "",
@@ -343,8 +415,8 @@
     "id": "sale/rasprodazha-novogodnego-assortimenta",
     "store": "Три цены",
     "link": "https://3ceni.by/sale/rasprodazha-novogodnego-assortimenta/",
-    "date": "2026-12-10T23:59:51.194Z",
-    "beijing": "2026-12-11 07:59",
+    "date": "2026-12-11T14:16:27.268Z",
+    "beijing": "2026-12-11 22:16",
     "text": "-75% 16.12.2026 0 0 0 0 С 4 по 15 декабря Распродажа новогоднего ассортимента!",
     "zh": "-75% 12/16/2026 0 0 0 0 12月4日至12月15日新年商品销售！",
     "period": "с 4 по 15 декабря",
@@ -361,8 +433,8 @@
     "id": "07122026-20122026-l2c5lg",
     "store": "Грошык",
     "link": "https://salepost.by/groshyk-salebook",
-    "date": "2026-12-10T23:59:49.180Z",
-    "beijing": "2026-12-11 07:59",
+    "date": "2026-12-11T14:16:25.374Z",
+    "beijing": "2026-12-11 22:16",
     "text": "Дискаунтер Цуд цана!",
     "zh": "格罗希克 新一期优惠单（2026-12-07 至 2026-12-20）",
     "period": "07.12.2026 - 20.12.2026",
@@ -379,8 +451,8 @@
     "id": "09122026-15122026-8prb82",
     "store": "Санта",
     "link": "https://salepost.by/santabum-salebook",
-    "date": "2026-12-10T23:59:48.589Z",
-    "beijing": "2026-12-11 07:59",
+    "date": "2026-12-11T14:16:24.799Z",
+    "beijing": "2026-12-11 22:16",
     "text": "Честные цены! Сочное предложение!",
     "zh": "桑塔 新一期优惠单（2026-12-09 至 2026-12-15）",
     "period": "09.12.2026 - 15.12.2026",
@@ -397,8 +469,8 @@
     "id": "02122026-15122026-1kft23d",
     "store": "Санта",
     "link": "https://salepost.by/santa-salebook",
-    "date": "2026-12-10T23:59:47.994Z",
-    "beijing": "2026-12-11 07:59",
+    "date": "2026-12-11T14:16:24.214Z",
+    "beijing": "2026-12-11 22:16",
     "text": "Вкусный выбор! Ай да цена!",
     "zh": "桑塔 新一期优惠单（2026-12-02 至 2026-12-15）",
     "period": "02.12.2026 - 15.12.2026",
@@ -415,8 +487,8 @@
     "id": "fishka-v-green",
     "store": "Green",
     "link": "https://green-market.by/shares/fishka-v-green",
-    "date": "2026-12-10T23:59:36.158Z",
-    "beijing": "2026-12-11 07:59",
+    "date": "2026-12-11T14:16:12.651Z",
+    "beijing": "2026-12-11 22:16",
     "text": "\"Скидки за фишки\"",
     "zh": "“筹码折扣”",
     "period": "7 октября 2026 - 15 декабря 2026",
@@ -433,8 +505,8 @@
     "id": "yarmarka-novogodnih-tovarov",
     "store": "Green",
     "link": "https://green-market.by/shares/yarmarka-novogodnih-tovarov",
-    "date": "2026-12-10T23:59:36.158Z",
-    "beijing": "2026-12-11 07:59",
+    "date": "2026-12-11T14:16:12.651Z",
+    "beijing": "2026-12-11 22:16",
     "text": "Ярмарка новогодних товаров",
     "zh": "年货展销会",
     "period": "2 декабря 2026 - 22 декабря 2026",
@@ -451,8 +523,8 @@
     "id": "s-7-po-13-dekabrya-svinina-beldan-po-otlichnoy-cene-v-magazinah-green",
     "store": "Green",
     "link": "https://green-market.by/shares/s-7-po-13-dekabrya-svinina-beldan-po-otlichnoy-cene-v-magazinah-green",
-    "date": "2026-12-10T23:59:36.158Z",
-    "beijing": "2026-12-11 07:59",
+    "date": "2026-12-11T14:16:12.651Z",
+    "beijing": "2026-12-11 22:16",
     "text": "С 7 по 13 декабря свинина BelDan по отличной цене в магазинах Green",
     "zh": "12月7日至13日，BelDan猪肉在Green store以优惠价格出售",
     "period": "7 декабря 2026 - 13 декабря 2026",
@@ -469,8 +541,8 @@
     "id": "vzryvnye-skidki",
     "store": "Green",
     "link": "https://green-market.by/shares/vzryvnye-skidki",
-    "date": "2026-12-10T23:59:36.158Z",
-    "beijing": "2026-12-11 07:59",
+    "date": "2026-12-11T14:16:12.651Z",
+    "beijing": "2026-12-11 22:16",
     "text": "ВЗРЫВНЫЕ СКИДКИ!",
     "zh": "爆炸式折扣！",
     "period": "7 декабря 2026 - 13 декабря 2026",
@@ -487,8 +559,8 @@
     "id": "ko-dnyu-rozhdeniya-green",
     "store": "Green",
     "link": "https://green-market.by/shares/ko-dnyu-rozhdeniya-green",
-    "date": "2026-12-10T23:59:36.158Z",
-    "beijing": "2026-12-11 07:59",
+    "date": "2026-12-11T14:16:12.651Z",
+    "beijing": "2026-12-11 22:16",
     "text": "КО ДНЮ РОЖДЕНИЯ GREEN🎉🎂✨🍰🥳",
     "zh": "为了格林的生日🎉🎂✨🍰🥳",
     "period": "7 декабря 2026 - 13 декабря 2026",
@@ -505,8 +577,8 @@
     "id": "megaskidki-premium",
     "store": "Green",
     "link": "https://green-market.by/shares/megaskidki-premium",
-    "date": "2026-12-10T23:59:36.158Z",
-    "beijing": "2026-12-11 07:59",
+    "date": "2026-12-11T14:16:12.651Z",
+    "beijing": "2026-12-11 22:16",
     "text": "МЕГАСКИДКИ PREMIUM",
     "zh": "超值特大折扣",
     "period": "10 декабря 2026 - 13 декабря 2026",
@@ -523,8 +595,8 @@
     "id": "novye-akcii",
     "store": "Green",
     "link": "https://green-market.by/shares/novye-akcii",
-    "date": "2026-12-10T23:59:36.158Z",
-    "beijing": "2026-12-11 07:59",
+    "date": "2026-12-11T14:16:12.651Z",
+    "beijing": "2026-12-11 22:16",
     "text": "НОВЫЕ АКЦИИ",
     "zh": "新促销活动",
     "period": "9 декабря 2026 - 22 декабря 2026",
@@ -534,6 +606,287 @@
     "oldPrice": null,
     "discount": null,
     "endDate": "22 декабря 2026",
+    "history": []
+  },
+  {
+    "user": "magazin_sosedi",
+    "id": "3529",
+    "store": "Соседи",
+    "link": "https://t.me/magazin_sosedi/3529",
+    "date": "2026-12-11T14:10:31+00:00",
+    "beijing": "2026-12-11 22:10",
+    "text": "Свинина с лимонным перцем «Почти готово» с мятым картофелем и укропным песто. Ингредиенты: Свинина для запекания «Почти готово» Картофель 600 г Соль 5г Укроп свежий 30 г Чеснок 10 Орехи грецкие «Умный выбор» 50 Пармезан 20г Масло оливковое Alvado - 40 Соль Брусника (свежая/замороженная) 100 Мёд «Умный выбор» 20 Корица молотая Alvado 5 Лимонный сок 5 Приготовление: 1. Снимаем этикетку с упаковки, ставим запекаться согласно инструкции. 2. Готовим укропный песто. Укроп, чеснок, оливковое масло и грецкие орехи перебиваем в блендер. 3. Картофель отвариваем до полуготовности. Приминаем сверху стаканом, поливаем соусом. Ставим запекаться на 15 минут? 180-200 градусов. 4. Делаем соус для мяса. Бруснику провариваем в сотейнике, выжимаем сок лимона, добавляем мед, корицу. Провариваем 1-2 минуты. Подача: Готовую свинину нарезаем слайсами, подаем с соусом и мятым картофелем, сверху посыпаем пармезаном. Приятного аппетита&#33;",
+    "zh": "柠檬胡椒猪肉“几乎准备好了”配土豆泥和莳萝香蒜酱。配料： 烘烤用猪肉 “快准备好了” 土豆 600 克 盐 5 克 新鲜莳萝 30 克 大蒜 10 个“明智之选”核桃 50 帕尔玛干酪 20 克 橄榄油 Alvado - 40 盐 越橘（新鲜/冷冻） 100 蜂蜜 “明智之选” 20 肉桂粉 Alvado 5 柠檬汁 5 准备工作： 1. 从包装上撕下标签，然后根据烘烤温度进行烘烤到说明。 2.准备莳萝香蒜酱。将莳萝、大蒜、橄榄油和核桃放入搅拌机中。 3.将土豆煮至半熟。将玻璃杯压在上面，然后将酱汁倒在上面。我们烤15分钟可以吗？ 180-200度。 4. 为肉做酱汁。将越橘放入锅中煮沸，挤出柠檬汁，加入蜂蜜和肉桂。煮1-2分钟。食用：将成品猪肉切成片，配上酱汁和土豆泥，上面撒上帕尔马干酪。祝你胃口好！",
+    "photo": "https://cdn4.telesco.pe/file/XEgq9TWMavD_IHHRsHW5XehTi-ruCQQ2OfZl7sDTmFODdgfVN1TcVQafBbBMuZv0fzPlnH8bJHRvswECuuzBIsRpEtdatsoVfLnsOfOlSLR649vdTyKhRY1q3ESlRDLpF8PjvqYJFa0BDzrq4yEw609i5UKbCPdy74Jtf_WrXl4Ct9XNkm6ELiD2jdAWd1Yypsf03zDxL7iiCT2Kv5A8CLpQeL2MG7ky4BboWbJxM0Xqvf0-bPVey1jc9jFv2RRj71CrvR3u6_19CcbHRtq0-auCs9_gZhS5J-gm7U2Qf7I1lrFQAzKwvSx9XtrE8gpX1kca1eojqwKFeDR7Y7opqg",
+    "price": null,
+    "priceUnit": "",
+    "oldPrice": null,
+    "discount": null,
+    "endDate": "",
+    "history": []
+  },
+  {
+    "user": "fixprice_by",
+    "id": "34723",
+    "store": "Fix Price",
+    "link": "https://t.me/fixprice_by/34723",
+    "date": "2026-12-11T14:00:07+00:00",
+    "beijing": "2026-12-11 22:00",
+    "text": "БОЛЬШЕ ВЫГОДЫ СО СПЕЦ ЦЕНОЙ ПО КАРТЕ&#33; 😊 😍 Чистящее средство \"Белизна\", Чистин, выполнено в виде геля-отбеливателя с комплексным действием. Предназначено для отбеливания и замачивания тканей перед стиркой, чистки различных кафельных, пластиковых, эмалированных поверхностей. Содержит хлор. Перед использованием внимательно ознакомьтесь со способом применения и мерами предосторожности на упаковке. Масса нетто: 750 г. 💳 ЦЕНА ПО КАРТЕ FIX PRICE : 3,15 рубля. Цена без карты: 3,50 рубля. Арт: 3010218 🤗 Приобретайте товары, накапливайте баллы на бонусом счёте и приобретайте товары, обозначенные специальными ценниками, по более выгодной цене. 1 рубль= 1 балл *Действует на покупки во всех магазинах сети. Срок действия предложения и количество товаров ограничено. #fixpriceby",
+    "zh": "持卡优惠，享受更多优惠！ 😊 😍 “美白”清洁产品 Chistin 是一种具有复杂功效的漂白凝胶形式。设计用于洗涤前漂白和浸泡织物，清洁各种瓷砖、塑料和搪瓷表面。含有氯。使用前请仔细阅读包装上的使用说明和注意事项。净重：750克。 💳 固定价格卡价格：3.15 卢布。无卡价格：3.50卢布。艺术：3010218 🤗 购买商品，在您的奖金账户上累积积分，以更优惠的价格购买标有特殊价格标签的商品。 1 卢布 = 1 积分 *适用于网络内所有商店的购买。优惠有效期有限，且产品数量有限。 #fixpriceby",
+    "photo": "https://cdn4.telesco.pe/file/NDWFyqDU_jVP4HkmcVrBchzRyGO2JEuleT7Yne75Rk6oraTU8XLw32W3doh5sBviohk6SimWhDj-WKj9JNRsLMJiSGx32K7O3a_tnIZzkn_KTZVzmGw_DzumhnUbq1xo5EMctwidYRi1sEkMCzBfAZ2Womr6PXI4tMosM2j0_pS_RYfx8kpWO9rAS6A2fHApdQzGOzjKrqGRaEW9v10Uw9Aqm2bndlfhnkoNPBznVkdLev9D-H6bpoTs-w52MjmrC4uA1SZUM93APja-aYoJ7ivAKWvbHyJuLRADDljHJMSb7hSiC3saFcA1Q9Rm3nS2o5sYDeo4crf6nG-jlus7SQ.jpg",
+    "price": 3.15,
+    "priceUnit": "",
+    "oldPrice": null,
+    "discount": null,
+    "endDate": "",
+    "history": [
+      {
+        "t": "2026-12-11",
+        "p": 3.15
+      }
+    ]
+  },
+  {
+    "user": "kopeechka_by",
+    "id": "3364",
+    "store": "Копеечка",
+    "link": "https://t.me/kopeechka_by/3364",
+    "date": "2026-12-11T13:10:25+00:00",
+    "beijing": "2026-12-11 21:10",
+    "text": "НОВИНКА В СЕТИ&#33; Зима с вишнёвым настроением&#33; 🍒 Новинка в сети — эксклюзивный сезонный квас «Вясковы падворак» со вкусом вишни и мёда. Яркая вишнёвая нотка и нежная медовая сладость — зимнее сочетание, которое так и хочется попробовать&#33; ❤️ За 1,5 л — всего 2,39 руб. Ищите сезонный квас «Вясковы падворак» в магазинах сети&#33;",
+    "zh": "网络新消息！冬天有樱花情调！ 🍒 互联网新品 - 独家季节性格瓦斯“Vyaskovy Padvorak”，樱桃和蜂蜜口味。明亮的樱桃味和细腻的蜂蜜甜味是您想尝试的冬季组合！ ❤️ 1.5 升 - 只需 2.39 卢布。在连锁店寻找季节性格瓦斯“Vyaskovy Padvorak”！",
+    "photo": "https://cdn4.telesco.pe/file/MYCZNL0qLY6WKi--Zjr-cea9RI-MNAb1SzAAug7IhVw2XURj51L14Rz54qYzcW4YN2Q9wu7Xev56xd1m-nslROsr8ht-z-DNtPtB_Zv--HCzSm3A25fg3oOwPJnidnhxzW3H6KieovYd-81Gk3nyxrsTzQQ6yoyBCdLV_OQlCmZKC9RBCQTdsTt1qqb4e7anjH7M2JVOxSMTHxt49tTnLMJd-inyyydxa9OPWU2Bc2g-Y_cZDdm_drMBHr28XOOsO1590CyE15deom8Gw6qgaVuHc0plGWH3RYLzHZb2Anx186SAAQBzsfPDkHXvxYN2W8V64_imzTMM3YHt4YKhxQ.jpg",
+    "price": 2.39,
+    "priceUnit": "",
+    "oldPrice": null,
+    "discount": null,
+    "endDate": "",
+    "history": [
+      {
+        "t": "2026-12-11",
+        "p": 2.39
+      }
+    ]
+  },
+  {
+    "user": "fixprice_by",
+    "id": "34721",
+    "store": "Fix Price",
+    "link": "https://t.me/fixprice_by/34721",
+    "date": "2026-12-11T12:00:08+00:00",
+    "beijing": "2026-12-11 20:00",
+    "text": "Морская соль для ванн, AROMA'S aules, ухаживает за кожей, оказывает положительное влияние на организм и помогает расслабиться после трудного дня. Перед применением ознакомьтесь с мерами предосторожности на упаковке. Масса нетто: 1 кг. 🛀 ✨ 😃 Товар представлен в ассортименте. 💳 Стоимость: 3,50 рубля. 📲 Арт: 3219762 🤩 Оформите заказ с самовывозом на сайте fix-price.by или в мобильном приложении. #fixpriceby",
+    "zh": "海浴盐 AROMA'S aules 可以护理皮肤，对身体有积极作用，有助于在辛苦一天后放松身心。使用前，请阅读包装上的注意事项。净重：1公斤。 🛀 ✨ 😃 该产品以多种形式呈现。 💳费用：3.50卢布。 📲 艺术：3219762 🤩 在网站 fix-price.by 或移动应用程序下订单取货。 #fixpriceby",
+    "photo": "https://cdn4.telesco.pe/file/v9mRAaVeIZ-yrwYhoQ83sFacJCMC-7WnYLRrHgtJrugmy0K4KGxIbcrXZxsoRXmMNCnvE6btQWRb5n8oEZu3PFHhRdwf-lkgje-dBIQF5KGwJh7j2yQ2jovsp9SIgGcKsBLOR0s3aaRNmII_0wyQEm1eJjGd-3fcOurxCwU70Cr9y2lNsRPx9cXAeJvNkRf8b3w6ulAb257jmyreiSQEmdc8UeBLRvCs41R5ICVXpWrvvtQwdbu8e_VDIB-6uXI7wSNeVcS7jbBOX7x8OigNynZnyKBVXSlR5sXDb66wY_lP9CimIqJCYx0jKFwyYNqlhmLLz9bttB0jVkOKDXLWuA.jpg",
+    "price": 3.5,
+    "priceUnit": "",
+    "oldPrice": null,
+    "discount": null,
+    "endDate": "",
+    "history": [
+      {
+        "t": "2026-12-11",
+        "p": 3.5
+      }
+    ]
+  },
+  {
+    "user": "fixprice_by",
+    "id": "34720",
+    "store": "Fix Price",
+    "link": "https://t.me/fixprice_by/34720",
+    "date": "2026-12-11T11:26:05+00:00",
+    "beijing": "2026-12-11 19:26",
+    "text": "Друзья, зимние праздники все ближе&#33; 🎅 А это значит, что пора наряжать елочку вместе с Fix Price и получать баллы&#33; 🤩 🎄 С 11 по 25 декабря следите за нашими публикациями в Instagram, Telegram и ВКонтакте. Мы подготовили для вас 5 интересных праздничных заданий&#33; 🎁 Выполните 4 из 5 заданий до 28 декабря включительно, и 29 декабря мы опубликуем промокод на 3 БАЛЛА&#33; Что за задания? Узнаете совсем скоро&#33; Готовимся к Новому году вместе с Fix Price&#33; Готовы отправиться в праздничное путешествие? 💚 Ставьте реакцию, если уже ждёте первое задание 😍 #fixpriceby",
+    "zh": "朋友们，寒假越来越近了！ 🎅 这意味着是时候用固定价格装饰圣诞树并获得积分了！ 🤩 🎄 12 月 11 日至 25 日，请关注我们在 Instagram、Telegram 和 VKontakte 上发布的内容。我们为你准备了5个有趣的假期任务！ 🎁 在 12 月 28 日（含）之前完成 5 项任务中的 4 项，12 月 29 日我们将发布 3 点促销代码！什么样的任务？你很快就会发现！以固定价格为新年做好准备！准备好去度假了吗？ 💚 如果您已经在等待第一个任务，请做出反应😍#fixpriceby",
+    "photo": "https://cdn4.telesco.pe/file/lHQIQGCq5YvrRxr2rRUhzmGEWkcz8tZSz1PJTDg4WICFVnGHHw3mFsGrefrXGmPd-M0S-C_2vGPr93BkwwU7iWvfvPrk30qwyrs3TXQmMnVtPgepyZy0voxKlPSCQP9EUo2_VKjAeEGAtg9DeFIzXNGnmazLKFU0MV8jTMLsHpubx3GlsoEb70DAOnoEVXcdCTT8sETmgZ0fvVGTEYPPdeaWtG8i5LmUlhej5ikDg0lfx95sX1E4TftdIP4QwDvPZNg8Qjxjc4bMjtzMobCT2wlPmiX-vVPbcWonhAO3Z--U6pQ0FRR7hJ_BVk9IfDkAOHnrHh5zOF56wN5eDjC1uA.jpg",
+    "price": null,
+    "priceUnit": "",
+    "oldPrice": null,
+    "discount": null,
+    "endDate": "25 декабря",
+    "history": []
+  },
+  {
+    "user": "hitdiscount_by",
+    "id": "1332",
+    "store": "Хит",
+    "link": "https://t.me/hitdiscount_by/1332",
+    "date": "2026-12-11T10:10:19+00:00",
+    "beijing": "2026-12-11 18:10",
+    "text": "КОЖНАЯ ПЯТНІЦА – РОДНАЕ, СВАЁ&#33; 🇧🇾 11, 12 и 13 декабря в сети магазинов «Хит&#33;» действуют скидки для всех на любимые белорусские товары&#33; Ознакомиться со списком товаров можно здесь . Рассказывайте об акции родным и друзьям - выбирайте свое вместе&#33; 🤗 *Стоимость товаров актуальна на момент публикации и может отличаться в другие даты посещения магазинов. 🌐 Подробности на hitdiscount.by 📞 +375 44 500 11 99 . #хит #сваё #дзеньроднагасвайго #деньродногосвоего",
+    "zh": "皮肤星期五——亲爱的，你自己！ 🇧🇾 12 月 11 日、12 日和 13 日热门！连锁店。每个人都可以享受您最喜欢的白俄罗斯商品的折扣！您可以在此处查看产品列表。告诉您的家人和朋友有关促销的信息 - 一起选择您的！ 🤗 *商品价格为发布时的最新价格，在其他商店参观日期可能会有所不同。 🌐 详情请访问 hitdiscount.by 📞 +375 44 500 11 99。#hit #yourself #zenrodnagasvaygo #darling's day",
+    "photo": "https://cdn4.telesco.pe/file/cKKEImnY3o7TKwR_M0-bfwnFWF1NzKXSFKfT4y9ymF-ISMJGJnhvPcgY-5-d05zpbQlJLOSa37hW-gXTPm8xXzHKDTyQVTYWbovHibIxLFpCiQUTGxpBY4BlSizRIrqDvLzSJAGcCGluRY_CNXZ_DzaJp1fKCCapxY9be1e3Nx78uqjNc4YD_XJteoq-e4qMv1MCrHTE9xf9TfaR-oFaqG2KetMR5a3t7kG5zoZ8z5i5N23sOFOligBBzb-tmPQZFz48kzm_r_wfpj_zzq2zufe7CoA2osNPTVpcElNZen2azQnXt-4EtMIqSWNKZFsi27ftbY2wZMb8-2ZH_MZysg.jpg",
+    "price": null,
+    "priceUnit": "",
+    "oldPrice": null,
+    "discount": null,
+    "endDate": "",
+    "history": []
+  },
+  {
+    "user": "evroopt_shop",
+    "id": "5278",
+    "store": "Евроопт",
+    "link": "https://t.me/evroopt_shop/5278",
+    "date": "2026-12-11T10:09:00+00:00",
+    "beijing": "2026-12-11 18:09",
+    "text": "КОЖНАЯ ПЯТНІЦА – РОДНАЕ, СВАЁ&#33; 🇧🇾 11, 12 и 13 декабря в «Евроопт» — скидки для всех на товары от белорусских производителей. Отличный повод порадовать себя любимыми товарами с приятной выгодой&#33; 💚 Все товары на акции ждут вас по ссылке . *Стоимость товаров актуальна на момент публикации и может отличаться в другие даты посещения магазинов. Подробнее на evroopt.by или по номеру +375 44 788 88 80 #дзеньроднагасвайго #деньродногосвоего #евроопт",
+    "zh": "皮肤星期五——亲爱的，你自己！ 🇧🇾 12 月 11 日、12 日和 13 日，Euroopt 为所有人提供来自白俄罗斯制造商的商品折扣。这是用您最喜爱的产品犒劳自己并带来令人愉快的好处的一个很好的理由！ 💚 所有特价产品都在通过链接等待您。 *产品价格为发布时的最新价格，在其他商店参观日期可能会有所不同。更多详情请访问 evroopt.by 或致电 +375 44 788 88 80",
+    "photo": "https://cdn4.telesco.pe/file/Lrrn4seN2qnppdkQMPFqU410sFH0MQDoUMAEzo1kgZ7HwiRUAU3En9eBIS8728e1uXjvXYG9CrMG4VsliND9iyRCHNyNGEKG4RVkNry2D-0Bsvkp07_uDlsYP19VcGVKfRHF8aFowp0icnsWyJNMI0TtL5ehgt9V_abdhojGOK_MZ2B4Znl6Ij1wYTzngpovGryJyoVLgzd2c1OAKxKUR1qmsvyHzDdM5p3VKwr_-gwAF5UhYydODjpFlvF0ReSYdl96Xbh4LapkgCH_uaCFKO-fdZNDe-TzguAummjktOoEbJVuc8foldQsO7G3WJft4l3KfGyBK_zM1YuwGCEpwg.jpg",
+    "price": null,
+    "priceUnit": "",
+    "oldPrice": null,
+    "discount": null,
+    "endDate": "",
+    "history": []
+  },
+  {
+    "user": "fixprice_by",
+    "id": "34719",
+    "store": "Fix Price",
+    "link": "https://t.me/fixprice_by/34719",
+    "date": "2026-12-11T09:00:08+00:00",
+    "beijing": "2026-12-11 17:00",
+    "text": "БОЛЬШЕ ТОВАРОВ — БОЛЬШЕ ВЫГОДЫ 💰 Акция 2=1 в Fix Price 😎 📌 Сухари пшеничные, Bread Cubes, с оригинальным вкусом станут отличным вариантом для хрустящего перекуса&#33; Масса нетто: 33 г. Товар представлен в ассортименте. 💳 Стоимость: 1,33 рубля. 📲 Арт: 1880035 Берите ещё больше любимых товаров, а платите — меньше&#33; 🎊 Подробная информация на сайте fix-price.by . 🤩 Оформите заказ с самовывозом на сайте fix-price.by или в мобильном приложении. #fixpriceby",
+    "zh": "更多产品-更多福利💰促销2=1固定价格😎📌麦片、面包块，原汁原味，是脆皮零食的绝佳选择！净重：33克。该产品以多种形式呈现。 💳费用：1.33卢布。 📲 艺术：1880035 以更少的价格购买更多您喜爱的产品！ 🎊 详细信息请参见网站 fix-price.by。 🤩 在网站 fix-price.by 或移动应用程序下订单取货。 #fixpriceby",
+    "photo": "https://cdn4.telesco.pe/file/gxEQf9ck5QK0qZpnVuKPnteTz0a6nHH2aylLHWaXBy1BcIicRwEdO4_Xv1fzsRqJUzG5uDGtT2g1IeO5k7acUiNUsirDLcLrlScKtzKQ7_a2Vx3jGF08Z3aRS2poz5bUb8J0xJGqUS5kCUnOOtL6-ZJiS_Y4T1r1gM5U6n9alKMhoR8SFuZ1Y-u84JBj50KY5yTRvqjStM7zUyXQ2Ltr_Btoo4WcFPDwVaqReNMc_JzlXcVN6hRnwLk-bGhNek_UcgCqn_8cYwwX51SLV8AC6PMItyJ4a0crEJ_NjMkOjNg0FgVxRxtsLH21O_r6jjCBmKhpnXO1NwTqEuyNRalW6A.jpg",
+    "price": 1.33,
+    "priceUnit": "",
+    "oldPrice": null,
+    "discount": null,
+    "endDate": "",
+    "history": [
+      {
+        "t": "2026-11-13",
+        "p": 1.33
+      },
+      {
+        "t": "2026-11-14",
+        "p": 1.33
+      },
+      {
+        "t": "2026-12-11",
+        "p": 1.33
+      }
+    ]
+  },
+  {
+    "user": "fixprice_by",
+    "id": "34718",
+    "store": "Fix Price",
+    "link": "https://t.me/fixprice_by/34718",
+    "date": "2026-12-11T08:00:06+00:00",
+    "beijing": "2026-12-11 16:00",
+    "text": "Платите меньше с картой&#33; 😎 Не упустите максимальную выгоду — ищите двойные ценники на полках магазинов, а также в разделе «Спец цена» на сайте и в мобильном приложении Fix Price. 🔸 Если у Вас нет карты, приобретайте её на кассе или оформляйте бесплатную виртуальную карту в мобильном приложении Fix Price прямо сейчас&#33; Не упустите свою выгоду&#33; Обращаем внимание, что сниженная цена доступна только по карте Fix Price. 💳 Кстати, есть крутой лайфхак: накопив баллы, Вы сможете оплатить ими до 50% от стоимости своей покупки, сделав её ещё выгоднее. 🙌 ⠀ 📌 Ознакомиться с полными условиями акции можно на fix-price.by в разделе \"Акции\". Подробнее обо всех преимуществах карты Fix Price Вы можете прочитать в разделе \"Карта Fix Price\" . #fixpriceby",
+    "zh": "用卡支付更少！ 😎 不要错过最大的好处 - 在商店货架上以及固定价格网站和移动应用程序的“特价”部分中寻找双重价格标签。 🔸 如果您没有卡，请在结账时购买或立即在 Fix Price 移动应用程序中申请免费虚拟卡！不要错过您的福利！请注意，只有使用固定价格卡才能享受折扣价。 💳 顺便说一句，有一个很酷的生活窍门：累积积分后，您可以用积分支付高达 50% 的购物费用，从而更有利可图。 🙌 ⠀ 📌 您可以在“促销”部分阅读 fix-price.by 促销的完整条款。您可以在“固定价格卡”部分详细了解固定价格卡的所有优势。 #fixpriceby",
+    "photo": "https://cdn4.telesco.pe/file/HJ6hxvyLSLWAH8uavNNjZSRJ_3_jMl_eVsZ_IcOi5x00mAXhSVuEN-7YYUjWIXUp_waI7seZab8buehVuY4raeARoAOhXd3ibShkL5EMmngDOcBf8LUQtI-JM6ZBkKgmC71FE29Ui4t2gYqyrLmQogJLmeHmu82ciact9E7PGMf1zH-eDUIhEK1Gr8n0bQN97qUAQ00yZ03qEb2WYgbtFFCncSPaTeVahEexd6XSb5iIXteFYhWEKREHDMxmr6A_B8qs-dvCyeLgZ03QWvApuNsBouDxK8qfTTwMjeZuwbJrXYFQvUaR416zBZIFValmmwlmHJDZsDWrAzWIz0A1cQ.jpg",
+    "price": null,
+    "priceUnit": "",
+    "oldPrice": null,
+    "discount": 50,
+    "endDate": "",
+    "history": []
+  },
+  {
+    "user": "fixprice_by",
+    "id": "34715",
+    "store": "Fix Price",
+    "link": "https://t.me/fixprice_by/34715",
+    "date": "2026-12-11T07:00:18+00:00",
+    "beijing": "2026-12-11 15:00",
+    "text": "Стильная сервировка для особых моментов 🥗 🍽 📌 Салатница, Белхудожкерамика — прекрасный выбор для праздничной и ежедневной сервировки. Подойдёт для подачи салатов, супов, каш, закусок и десертов. Салатницы расписываются индивидуально, что делает каждое изделие уникальным. Выполнена из ударопрочного материала, не впитывает запахи. Объём: 0,5 л. Размер: 14х5х5 см. Состав: глина. 😃 Товар представлен в ассортименте. 💳 Стоимость: 9,75 рублей. 📲 Арт: 5096443 📌 Бокал широкой округлой формы прекрасно подходит для подачи коньяка и помогает напитку раскрыть вкус и аромат. Состав: натрий-кальций-силикатное стекло. 😃 Объём: 250 мл. 💳 ЦЕНА ПО КАРТЕ FIX PRICE : 2,70 рубля. Цена без карты: 3 рубля. 📲 Арт: 5093875 🤩 Оформите заказ с самовывозом на сайте fix-price.by или в мобильном приложении. #fixpriceby",
+    "zh": "为特殊时刻提供时尚服务 🥗 🍽 📌 沙拉碗，Belkhudozhkeramika - 节日和日常服务的绝佳选择。适合盛放沙拉、汤、麦片、小吃和甜点。沙拉碗均单独喷漆，这使得每件产品都独一无二。由耐冲击材料制成，不吸收异味。容量：0.5 升。尺寸：14x5x5 厘米。成分：粘土。 😃 该产品以多种形式呈现。 💳费用：9.75卢布。 📲 艺术：5096443 📌 宽大的圆形玻璃杯非常适合盛放干邑白兰地，有助于展现饮料的味道和香气。成分：钠钙硅酸盐玻璃。 😃 容量：250 毫升。 💳 固定价格卡价格：2.70 卢布。无卡价格：3卢布。 📲 艺术：5093875 🤩 在网站 fix-price.by 或移动应用程序下订单取货。 #fixpriceby",
+    "photo": "https://cdn4.telesco.pe/file/u9mjg_m7ij661_ju9cjXt01JIAT7KeMOg62EnX4hnu4o5P2cnJOr0peq9Vytp2mR_VujSrcyZd7Vs68WU9KK6EgCNLFMnsnCf47O3RGBvu_MMsBrlq-kxDsC60c4SfE0yum3nxXyrm8IL1AT8pU-BH0Ukl3kH8IBXYJS1hGQqHI-Vsxyh6_C00wlfvgjK4iLHDY6i4f-OzykzVEI1tdXJO3OeO4ndhmglyrh4AaYdTjRVfjKpZWtu8c_k5zIXYbjbOLRn8ZNDC-DmWPFw0zwCq2ZDS-evhdGOPdrOJSmpW-iHDtPHTMfMsTeujzXPWp9psqTe9fckDmytli2VfLt4A.jpg",
+    "price": 9.75,
+    "priceUnit": "",
+    "oldPrice": null,
+    "discount": null,
+    "endDate": "",
+    "history": [
+      {
+        "t": "2026-12-11",
+        "p": 9.75
+      }
+    ]
+  },
+  {
+    "user": "kopeechka_by",
+    "id": "3355",
+    "store": "Копеечка",
+    "link": "https://t.me/kopeechka_by/3355",
+    "date": "2026-12-11T06:37:37+00:00",
+    "beijing": "2026-12-11 14:37",
+    "text": "Копеечка Беларусь pinned a photo",
+    "zh": "Kopeechka 白俄罗斯 置顶了一张照片",
+    "photo": "",
+    "price": null,
+    "priceUnit": "",
+    "oldPrice": null,
+    "discount": null,
+    "endDate": "",
+    "history": []
+  },
+  {
+    "user": "hitdiscount_by",
+    "id": "1329",
+    "store": "Хит",
+    "link": "https://t.me/hitdiscount_by/1329",
+    "date": "2026-12-11T06:03:50+00:00",
+    "beijing": "2026-12-11 14:03",
+    "text": "🕐 «ЖЕЛТЫЕ ПЯТНИЦЫ И СУББОТЫ» в «Хит&#33;» 🔥 11 и 12 декабря не упустите возможность выгодно закупиться любимыми товарами: ✔️ Горошек зелёный «СВАЁ» – 2,89 руб. за 450 г ✔️ Колбаса сыровяленая «Двинская премиум», высший сорт – 18,99 руб. за 1 кг ✔️ Масло оливковое Grande Oliva, extra virgin – 19,99 руб. за 500 мл ✔️ Кофе растворимый Jacobs Turkish Style, с молотой арабикой – 7,99 руб. за 75 г ✔️ Киви в корзинке– 4,99 руб. за 1 кг ✔️ Набор конфет подарочный «Морозное утро», кондитерская фабрика «Спартак» – 8,69 руб. за 300 г Делитесь предложением с близкими и экономьте вместе ♥️ Помните, что в «Хит&#33;» все всегда выгодно и по акционным ценам, а в эти пятницу и субботу — особенно&#33; *Стоимость товаров актуальна на момент публикации и может отличаться в другие даты посещения магазинов. 🌐 Подробности на hitdiscount.by #хит #выгода #низкиецены",
+    "zh": "🕐《Hit!》中的“黄色星期五和星期六” 🔥 12 月 11 日至 12 日，不要错过购买您喜爱的产品并赚取利润的机会：✔️ 青豆“SVAYO” – 2.89 卢布。 450 克 ✔️ Dvinskaya 优质干腌香肠，特级 - 18.99 擦。 1 公斤 ✔️ Grande Oliva 橄榄油，特级初榨 – 19.99 擦。 500 毫升 ✔️ Jacobs 土耳其风格速溶咖啡，配阿拉比卡咖啡粉 – 7.99 卢布。 75 克 ✔️ 篮子里的猕猴桃 – 4.99 擦。 1 公斤 ✔️ 糖果礼品套装“Frosty Morning”，糖果厂“Spartak” - 8.69 卢布。 300 克 与您所爱的人分享优惠，一起省钱♥️ 请记住“Hit!”中的这一点一切总是有利可图的，并且以促销价格，尤其是这个周五和周六！ *产品价格为发布时的最新价格，在其他商店参观日期可能会有所不同。 🌐 详情请访问 hitdiscount.by #hit #benefits #lowprices",
+    "photo": "https://cdn4.telesco.pe/file/gD2f1MAmxU6tITwpoUnwQiU7pBTHEAEOUQL-Qj4YzN2BtIKBHyNjiOpnB5DSZQGJcmFWmZSAt1oeUKabhrD2vMUlpKNHjwcvAd4RZz7-58bob3jdhvD1peCJivtpEEtdJnoK8LOi5khQynL5VJub4RJ7Z4qNTE0o7gXjaSKphwrW2Dr6SQNTouvOfAwg3_bhfsEsTFgf9s0LIO_Uq0M3kmZc2vmn20ny2K02eSmcKrEPVrwYeUfEiSOx7YWKIqrKcIrkadaT036w_GjpvTkS0embI36Q5DBWFJMbp13Kl30dLwjyIwThB8eb7feLX39h-_yRdlQ_COjhv20pO1hiLw.jpg",
+    "price": 2.89,
+    "priceUnit": "",
+    "oldPrice": null,
+    "discount": null,
+    "endDate": "",
+    "history": [
+      {
+        "t": "2026-12-11",
+        "p": 2.89
+      }
+    ]
+  },
+  {
+    "user": "evroopt_shop",
+    "id": "5270",
+    "store": "Евроопт",
+    "link": "https://t.me/evroopt_shop/5270",
+    "date": "2026-12-11T06:01:24+00:00",
+    "beijing": "2026-12-11 14:01",
+    "text": "🔥 🔥 🔥 Пятница и суббота ЧЕРНЫХ ЦЕН&#33; 🔥 🔥 🔥 Только 11 и 12 декабря во всех супермаркетах и гипермаркетах «Евроопт»&#33; 🎄 ✨ Отличный повод закупиться вкусными продуктами к праздничному столу, выбрать сладкие подарки и порадовать себя любимым кофе по выгодным ценам. ✔️ Апельсин крупный, Испания - 6,99 руб. за 1 кг ✔️ Колбаса «Сервелат Барбадос новый» - 13,99 руб. за 1 кг ✔️ Горошек зеленый «Бондюэль» - 3,99 руб. за 425 мл ✔️ Кукуруза сладкая «Бондюэль» - 3,99 руб. за 425 мл ✔️ Набор конфет подарочный «Лесные посиделки» - 15,99 руб. за 750 г ✔️ Кофе растворимый Nescafe gold - 11,99 руб. за 95 г Смотрите всю листовку и планируйте покупки&#33; *Стоимость товаров актуальна на момент публикации поста и может отличаться в другие даты посещения магазинов. Подробнее на evroopt.by или по номеру +375 44 788 88 80 #Евроопт #ЧерныеЦены",
+    "zh": "🔥 🔥 🔥 周五和周六黑价！ 🔥 🔥 🔥 仅限 12 月 11 日和 12 日，在所有 Euroopt 超市和大卖场！ 🎄 ✨ 这是购买节日餐桌上美味产品、选择甜蜜礼物并以具有竞争力的价格犒赏自己最喜欢的咖啡的绝佳理由。 ✔️ 大橙子，西班牙 - 6.99 卢布。 1 公斤 ✔️ 香肠“Servelat Barbados new”- 13.99 卢布。 1 公斤 ✔️ 青豌豆“Bonduelle” - 3.99 擦。 425 毫升 ✔️ 甜玉米“Bonduelle” - 3.99 擦。 425 毫升 ✔️ 糖果礼品套装“森林聚会” - 15.99 卢布。 750 克 ✔️ 雀巢黄金速溶咖啡 - 11.99 擦。 95 克 查看整个传单并计划您的购买！ *商品成本是帖子发布时的最新价格，在其他商店参观日期可能会有所不同。更多详情请访问 evroopt.by 或致电 +375 44 788 88 80 #Euroopt #BlackPrices",
+    "photo": "https://cdn4.telesco.pe/file/UDwKUQG4i0Vx_1Y9e5k4bGhInx_hs8NHowr_FBI4S8KlRkCiB9qIQ_rdo-Km1cAQOxkZlWj8hpH6H7As30rert9GLSiviqyMyiHRnz4yxaIHxjpHmPWODGVrr1oUh9uGIEFIhqK_x_zXIYfU09-gxuWABCGDsMoveEhCmsWXJ4CyAzo4W9tVGlOI5GT52N-jyNDdaTC_3uY4JbaSYcQawM2qPB9DlsWnMFmQqjlLJCXJbMtOek6JVxt0nhX5yK6qzH7lW_l8A5t5tox4G9VPkj8C61qIEFISVEbdKBLPYfO2RCDB0796K3AgpUzjIHqGxFIhYkvSOS14LiO8A0D5UQ.jpg",
+    "price": 6.99,
+    "priceUnit": "",
+    "oldPrice": null,
+    "discount": null,
+    "endDate": "",
+    "history": [
+      {
+        "t": "2026-12-11",
+        "p": 6.99
+      }
+    ]
+  },
+  {
+    "user": "fixprice_by",
+    "id": "34714",
+    "store": "Fix Price",
+    "link": "https://t.me/fixprice_by/34714",
+    "date": "2026-12-11T05:00:08+00:00",
+    "beijing": "2026-12-11 13:00",
+    "text": "🔥 Десятки товаров для всей семьи всего за 2 рубля&#33; 🔥 Отличная возможность сэкономить на покупках — ищите специальный стеллаж с акционными товарами в наших магазинах 😎 😍 📍 Заходите в ближайший Fix Price и экономьте с нами&#33; 💸 📌 Количество товара ограничено запасами конкретного магазина магазина. Подробнее об акции: на сайте fix-price.by . До встречи в магазинах Fix Price&#33; 💚 💙 #fixpriceby",
+    "zh": "🔥 全家几十种产品仅需2卢布！ 🔥 节省购物的绝佳机会 - 在我们的商店中寻找带有促销品的特殊货架 😎 😍 📍 访问您最近的固定价格并与我们一起节省！ 💸 📌 商品数量受特定商店库存限制。有关促销的更多信息：请访问网站 fix-price.by。固定价格商店见！ 💚💙#fixpriceby",
+    "photo": "https://cdn4.telesco.pe/file/ani_6Jaig9vDmlTgIfuocikfoQ6hVCLEmE2HVEQpFfisl4tkA3ORcXGGyNfq04oPmBaIKGshvxQ1FhMgvK83xM7TVvmiJS0-1sVFSO2mToRqoz5ITYD3mkCKaIjcqkY4Uvc9tqnYmERMtZJzvGYF0uSs8cg9uTCS73XuiLX28C-wGNVggfLQpPxJPfWtB24If0yH_KJ4oMyUicraD6ZKF34IfefEI4yc7zDVA6CI2Q-Nd4H30Jz3uuj4zMqyICjfZyjEHuE5F9NMul22Np4GHVZApYHp77lF1NpyxrV3UoknNrVOK2Ssn4mK-dgRfncf43rh_fCL27VuoANKWfZLKg.jpg",
+    "price": null,
+    "priceUnit": "",
+    "oldPrice": null,
+    "discount": null,
+    "endDate": "",
     "history": []
   },
   {
@@ -554,6 +907,10 @@
     "history": [
       {
         "t": "2026-12-10",
+        "p": 4.6
+      },
+      {
+        "t": "2026-12-11",
         "p": 4.6
       }
     ]
@@ -576,6 +933,10 @@
     "history": [
       {
         "t": "2026-12-10",
+        "p": 2.93
+      },
+      {
+        "t": "2026-12-11",
         "p": 2.93
       }
     ]
@@ -623,7 +984,7 @@
     "beijing": "2026-12-10 22:23",
     "text": "Сани готовят летом, а новогодний стол — в Чёрную пятницу&#33; С 10 по 13 декабря в ГИППО объявляем сезон выгодной подготовки к Новому году&#33; 🎉 🎄 Креветки для праздничного стола, конфеты для подарков, любимые вкусности и полезные покупки для дома — всё по приятным ценам. Выгодные предложения для держателей карты «АсобаЯ».",
     "zh": "夏天雪橇准备好了，新年餐桌就在黑色星期五！从 12 月 10 日至 13 日，GIPPO 我们宣布新年盈利准备季节！ 🎉 🎄 节日餐桌上的虾、礼物上的糖果、最喜爱的美食和家居健康用品 - 价格均合理。为 AsobaYa 持卡人提供优惠优惠。",
-    "photo": "https://cdn4.telesco.pe/file/nYmzxsfeypFnU2XNlSgfiBBe15IPuzGSbEjCNkYg2ttMDecl8o9pW8wP0TBzUp3a0ccSaQmr-sfjiuLnXjKITjqpfuYXcy2RAfRR8wNAUFhFud1bJHSq4CNc6LLvZH9ZHLE7tzj9F0f1cuVsB2SeHZ3z_8vvewSh4rMT0Ame9FJFnBii4GHl0h6EyoX7thJL773Q65oM400xMuhoSzUici_PqBEWGIIdLX4rr46ZUEntMaA2A5Vu4XOxX77Ba7xn85zrr08rJOTcM9p6dVqenCRnA54T3bDzqrwuGq_lMo8rhnS1LqYp1tvL0PSs4cPwx_6MflRnN6YRlHJb2Rr9Iw.jpg",
+    "photo": "https://cdn4.telesco.pe/file/r83htAwN5R7StnGwpbQ6n6DRuzTw24Jl9b0RbCXbG_XPrxo5XOGdIFjeWlKbbR7AvEGo3jIWnOt6b_pCsulG4TSxCXGwEDRI5L6zKZAq1gYlZmhiBui8zxlqzDpxPWKs0Axf0mw15Im2ED1y-WPcOosvdR2yMPdTcHAAeh2wXAx8iqmYbQspORzJoSlVHcQ4aB34aamW-LjmMgktog25jlkazahaLM-moNw0LnPbi_eeyfo6-no5EfIhnNqN-rhP-PpfleASe-zOv0skSHosyOS4xGdAJ9dUwhqZ2_pbjV_O9hD7CRsfEsnjznfRDtHI_1YEwVt6C3Pymjy4GJqEjw.jpg",
     "price": null,
     "priceUnit": "",
     "oldPrice": null,
@@ -640,7 +1001,7 @@
     "beijing": "2026-12-10 21:58",
     "text": "🌭 Голод застал врасплох? Есть вкусное решение&#33; Встречайте NRAVIZZA новинку - Датский хот-дог&#33; 💛 Мягкая булочка, аппетитная колбаска, кетчуп и горчица, пикантный маринованный огурчик и хрустящий жареный лук. Всё вместе - это идеальное сочетание для вкусного и сытного перекуса за 5,59 &#33; Когда хочется быстро, сытно и вкусно - приходите в Соседи&#33; 😋",
     "zh": "🌭 饥荒让你措手不及吗？有一个美味的解决方案！来认识一下 NRAVIZZA 的新产品——丹麦热狗！ 💛 松软的面包，美味的香肠，番茄酱和芥末，辣味的腌黄瓜和香脆的炸洋葱。总而言之，这是 5.59 美元的美味又令人满意的小吃的完美组合！如果您想要快速、满足和美味的东西 - 就来Sosedi吧！ 😋",
-    "photo": "https://cdn4.telesco.pe/file/DpCODloWextXPlxVU3B5JogXk1FUil3uHvhmwRhlD_IcGk9p1FcDMDBWMS6mdi0CjsAVwRxgkNGal8m1okmQZj0dg3r38bFP7N0SZe5VwsKiZa71QSviJTo7EOCTnSx3Xuy2fkL4gBmRPxYLf6UfcxfPGjLqy3D81ruzwl7xjSir4V_Ml2fP_XcDRqbeCFZFEm0owr_3BRe51R2X83dl6lcefJYu04OqDgEedWWOqLWHL17KCeKL_NIqNmmivx0xWzTvEwrw0WsBZ6e0bZKH4RD5MsWYp6VhWG0kfL5Py1Qrqnv0eqZ2rK8ge5RQTcVQWYSLiPLBZjcEo2y7-oQxxw",
+    "photo": "https://cdn4.telesco.pe/file/rtzXkdAOtTwXVPYycrvOiYTYiMjiXWwSqmkf6PNum1cVZPeLuDqRu6puoe1uPx87gdQRe8wR80UNSUf6dVCiZnr-nLTIRxAjY29tmVQvBQvrxZVx4IwomN6tmMdFdIiIDqBznkRMGs0uNVzGHJKjMltQsotZJDVYnINSCEvO3DnXujO_q4leEulH0PbKiu2-N9lIRFOmdFZE8k3Vnd5dKAfIf34dRBX3gcAWYHEN_hZYP871AzSLPpM9AH6kmNBJQw3v4nv2A9Ra0OthIM0zwss8l17xj6W8zW4vH6eU6hlPptrPRQIjdQmNPD3iPFQcORWyuSLUElxVB1Z3uMu6Jw",
     "price": 5.59,
     "priceUnit": "",
     "oldPrice": null,
@@ -649,6 +1010,10 @@
     "history": [
       {
         "t": "2026-12-10",
+        "p": 5.59
+      },
+      {
+        "t": "2026-12-11",
         "p": 5.59
       }
     ]
@@ -679,7 +1044,7 @@
     "beijing": "2026-12-10 20:21",
     "text": "«А у нас в Соседях» ни дня без АКЦИЙ ❗️ Поэтому, с 10.12 по 13.12 только в «Соседях» — Шоколад СПАРТАК белый 85 г, молочный пористый 70 г за 2,99 рубля. — П/ф СВИНИНА ШЕЙНАЯ ЧАСТЬ 1 кг за 19,99 рублей. — Киви 1 кг за 5,89 рублей. — Авокадо 1 кг за 9,89 рублей. — Томат черри на ветке ФЛАМЕНКО 250 г всего за 6,99 рублей. — Сыр ЧЕЧИЛ БОРОВСКИЙ копченый 100 г за 4,99 рубля. ❤️ – если понравились акции этой недели&#33;",
     "zh": "“而在我们的邻居”，没有一天没有促销❗️因此，从10.12到13.12只在“邻居” - SPARTAK白巧克力85克，多孔牛奶70克，售价2.99卢布。 — 猪颈肉 1 公斤 19.99 卢布。 — 猕猴桃 1 公斤 5.89 卢布。 — 牛油果 1 公斤 9.89 卢布。 — FLAMENCO 枝上的樱桃番茄 250 克仅需 6.99 卢布。 — 烟熏奶酪 CHECHIL BOROVSKY 100 克，售价 4.99 卢布。 ❤️ – 如果您喜欢本周的促销活动！",
-    "photo": "https://cdn4.telesco.pe/file/m1nR8SlLfUzEuPCFOYD8QmjVNmFwdIVLp6sSdbYlhEa0MwoWTF9NRdEnKL0PYrWnWV-1XR1XTS1Z8XJgs0FysMbsRJHcOlY4McdubnvnHiStFZCX4WqwQKEn6NEjd2gv0Td9Yp9uriTRsuVk90eriuP9Lgqxv6tkFhZ50beCSxGZRjCoWM2NZ4XTYOUtDJoRHl9AUEiKE4K1b0xJIRHqc-pf1rSXuG1aGQdL1dZ09AEh-RvsuwsuNdKkFjXFXIxjgbSyqE8nqBtql42QEwinEMEwjymqJoAkEhlGZVeFSu58_2LY0mzPFZ9CwndKvm3UtgtbLEd2AYYUTbqy6SiGBw.jpg",
+    "photo": "https://cdn4.telesco.pe/file/LmWY_ThoJUakhOyIhe-wc5G0cHvR9WH-wDaOSN3B77h0UNWpda2CMYRTN-ZySG75-i-kYCAnahFT7t9Vsu3bpA9J3lmFU-67UR7eKL3NAGpESaK7GVm7xmQKdshLTD-9zPUYoO5Ci04MJM0KLsCAK9DD1O4qf7GNI3pqQSDc5vcHhlTM5A10SrQS32V2nOxLL5u-4azTG6seZneQrfT0SqlPnB8u2Dh57DUrFDDVfY39ScxIaPrl4waBGoq9KDCbHD5a0oRo8AcKUJrLhIfmvpFPmmUc7KP2R7LcCFVLScSIdYfTuEm3mu3hcFPpqWkpUVN14dcHd83Tx7OhI0zCOA.jpg",
     "price": 2.99,
     "priceUnit": "",
     "oldPrice": null,
@@ -688,6 +1053,10 @@
     "history": [
       {
         "t": "2026-12-10",
+        "p": 2.99
+      },
+      {
+        "t": "2026-12-11",
         "p": 2.99
       }
     ]
@@ -723,7 +1092,7 @@
     "beijing": "2026-12-10 17:10",
     "text": "Мягко спать. Вкусно есть. Выгодно покупать. 10 декабря отмечаем День кота&#33; Отличный повод побаловать своих пушистых любимцев, а заодно порадовать себя выгодными покупками. 🧡 Порадуйте своих пушистых любимцев приятными покупками по выгодным ценам: 🐾 Уютные лежанки — от 16,99 руб. 🐾 Влажный корм Kitekat(85г) — 0,89 руб. 🐾 Сухой корм Petboom (400г) — 2,69 руб. 🐾 Сухой корм Purina ONE(1,5 кг) — 22,99 руб. Скидки до 33% на товары для ваших мурлык&#33; Пусть у хвостиков будет мягко, сытно и уютно. 😻",
     "zh": "轻柔地睡去。吃起来很好吃。买起来有利可图。 12 月 10 日，我们庆祝猫日！这是宠爱您毛茸茸的宠物的绝佳理由，同时也可以以优惠价格购买商品。 🧡 以有竞争力的价格为您的毛茸茸的宠物带来愉快的购物：🐾 舒适的床 - 16.99 卢布起。 🐾 Kitekat 湿粮 (85 克) - 0.89 擦。 🐾 Petboom 干粮 (400 克) - 2.69 擦。 🐾 Purina ONE 干粮（1.5 公斤）- 22.99 擦。商品折扣高达 33%，满足您的需求！让尾巴柔软、令人满意、舒适。 😻",
-    "photo": "https://cdn4.telesco.pe/file/SR_671FDCZhw07O89_Tlbu7U8pD-t8R1znwkrOfR0lBzTj3sHCJK6SMSosAsqCxaMnN-Hd5l31gcynknZmA7Sh8jsU7MP7aJqEnRI1jQ3r7QlOdclc460A3ZOjUzL6E5nIrKOYPVvduy2ThbCjVKELeZI2Q1NhYoBLpT8Z1TqwP4hj2RNlfzFfJI-GDxvQpJS9qm6h53Vx7uJInwe_RYB1jABPmeW6W1jrlrtKnLhUrCBByrm5GwxHbvppXqBFIpfD1yT42Kktr5MYWiC_HY19L8lPrk0tmcVXS6yu8_vmgZMAf2BjVzW7OmqxtPWo3raN7FdJSlZwal-Noxc5_tzQ.jpg",
+    "photo": "https://cdn4.telesco.pe/file/MF2FeEjcJf_4y7BJQYN3b6RyveVIrHA5V-jJezTKHa3d-d6DIzouZ1dB8gbHrevwtyCLXy284a7msfBnfsTeKWkOvDZtq7MfFrmcplz-srA6D69Q9G08wbVeeV0eRmY5ZMFGzIQEkvm7oy2iGsSUfhKjt6zSblzV-qZ1LTmKKj3VX09n4bBKknXP8SWboOTtF0mm1FrO_bKurZK217rL7MkyHTxh8ecCEGJq4UyraNH_JXlzAhdX31_4ht4Hq-5OtTwtexsPsFjAfti5nB2K5O5wAsi_dq0YT6Fe-qVmXLHGK6sornDC6XmYBYedOEf4WuXhjHGpLB2ZJOrMBX3zaA.jpg",
     "price": 16.99,
     "priceUnit": "",
     "oldPrice": null,
@@ -732,6 +1101,10 @@
     "history": [
       {
         "t": "2026-12-10",
+        "p": 16.99
+      },
+      {
+        "t": "2026-12-11",
         "p": 16.99
       }
     ]
@@ -1145,7 +1518,7 @@
     "beijing": "2026-12-10 14:01",
     "text": "Хит&#33; Цены&#33; Низкие каждый день&#33; Закупайтесь выгодно в магазинах «Хит&#33;». С 10.12.2026 по 16.12.2026 г. Выбирайте товары из подборки и формируйте свою выгодную корзину уже сейчас 🛒 Делитесь предложением с близкими и экономьте вместе&#33; До встречи в магазинах «Хит&#33;» 🤍 *Стоимость товаров актуальна на момент публикации и может отличаться в другие даты посещения магазинов. 🌐 Подробности на hitdiscount.by 📞 +375 44 500 11 99 # хит # магазинхит # низкиецены",
     "zh": "打！价格！天天低！在 Hit 购物可获利！商店。从 12/10/2026 到 12/16/2026 从精选产品中选择产品，立即创建您的盈利篮子 🛒 与您所爱的人分享优惠，一起省钱！热门商店见！ 🤍 *商品成本为发布时的最新价格，在其他商店参观日期可能会有所不同。 🌐 详情请见 hitdiscount.by 📞 +375 44 500 11 99 # hit # hit store # 低价",
-    "photo": "https://cdn4.telesco.pe/file/TcO666TY2mJNpd1uWQksSBUXVQeKf3dwjM6ec67nU98LCz72y3cwa_lVWBua8wn5Xxd36viQ1iA0j-C3LoU3ACaMQE9JYvf9_qvpXseJaY5h5g6gFEy5R4dH4z34QoAHarT85bzGikzjEV1thMrPiGMj3uV7yzjuUDIyiwOqUbd2n8_6teyBWeCt2e4YyKcKrPT_EjztWqZMiEV02ZNB1oMVn5tfhqlsHBkmm8RbWbUWiM5bHMfpjEj93poEK6zaOkuoW05KXVla_vNb3slMUCbcGTJiL94STi4K_-WMuJL12c5MxN3WAzNQHCoKs9XRRFYZaMuf_py8dqu-hjJy5Q.jpg",
+    "photo": "https://cdn4.telesco.pe/file/c708hMopEE90deRAliGOAiWX1cNKm50hrMFnWMFGwcAv7PhgHpbthH9xweFZHWJatTjdELv_jfGy7Ibrfjs4Q1O9beVJcZc9BD0uL120nccIXo71H3KLREzso1L-w1roZjgeUDPc1NUkozOHb63L5TwCU_uuOc3jEHAA0qvM_KgFKHU2EbtW3WPj7SHBBktLlJbxdLKZwbE14C5uTcYicnuw8Vj-XIbvwVs25y7aiWtcm_UeFzG3R69Px8x8_hZ0UnVxI-CiTzGnm0JlKNdXE7ATVilKF12YHPYPwylaYvqReULCgtOhcc-bWMhrG8Z7Vui2KdkdaM31XULebmk6uQ.jpg",
     "price": null,
     "priceUnit": "",
     "oldPrice": null,
@@ -1162,7 +1535,7 @@
     "beijing": "2026-12-10 14:00",
     "text": "КАЖДЫЙ ДЕНЬ - ВЫГОДНЫЕ ЦЕНЫ В «ЕВРООПТ»&#33; С 10 по 16 декабря во всех магазинах «Евроопт». ✔️ Хурма (Азербайджан) - 5,99 руб. за 1 кг ✔️ Кофе молотый Lavazza Crema e Gusto, Италия - 17,99 руб. за 250 г ✔️ Напиток газированный «Бела-Кола» классик - 2,99 руб. за 2 л ✔️ Колбаски «Рецепт №1» - 10,99 руб. за 1 кг И многое другое. *Стоимость товаров актуальна на момент публикации поста и может отличаться в другие даты посещения магазинов. Подробнее на evroopt.by или по номеру +375 44 788 88 80 #Евроопт #ВыгодныеЦены",
     "zh": "每天 - 欧洲优惠价格！ 12 月 10 日至 16 日在所有 Euroopt 商店进行。 ✔️ 柿子（阿塞拜疆）- 5.99 卢布。 1 公斤 ✔️ 研磨咖啡 Lavazza Crema e Gusto，意大利 - 17.99 卢布。 250 克 ✔️ 经典碳酸饮料“Bela-Cola” - 2.99 卢布。 2 升 ✔️ 香肠“食谱 1”- 10.99 卢布。 1 公斤 甚至更多。 *商品成本是帖子发布时的最新价格，在其他商店参观日期可能会有所不同。更多详情请访问 evroopt.by 或致电 +375 44 788 88 80 #Euroopt #FavorablePrices",
-    "photo": "https://cdn4.telesco.pe/file/sNTK2DdsZdN6blqniKhHQK39dd3cawUBx43xpPG9mJIMY1Vedkw62k4-vfBf7wzzpEisFQtY1gRoGa1XOfvTJmIkoF967TBQ3rf2TWcmEWg-4FY6muNAZ3bF9zNFEnIwqPLjinsyrpg2tBaGfLo4wyWNLvcY8LIc9jPF5ffCy0Z00h5ZtIX0iQLZf_Lr7o7VMIGKRYNzns5Tq1FNVwJDE7IIe2_iYgc8oghoErvovnzImuzJUEzDCD84Y5IqObsD3SL4ttSD5WpHdgp6FXNQV6qyrKlWxD3Kiq4ATsa9EdltvigcYBsigNe5VDbokRFjYzTd_hkq9fPxM302GgR6uQ.jpg",
+    "photo": "https://cdn4.telesco.pe/file/JfPC0jhoJf-nKbYSJpdwRwAwh3GX2Xza8B-rMDaAZKfD9RGRcd9Arr0Uh4bbb_hcDLPe16P659M_02UszVJyHSiePYWApFFGKTMLJRO66X9nT5W86R6r6hHIIS3_9nZBdmWWxYinjqh0K_xgO9yQpl0fY1YxDI3XaifA9x32jLhmAim7UKU0e1EH1tAUZEsuWF1nlPcfKLqKQnHxkL8lSj5OZkCMcWp0rurpofeToNTw4SbccSk43njzIX12F2tCEkLhdOWhbH-5sWgSDZfvpPAUW3JltQoxsbloyLTryvI_m4fEBf5W4cO8-QPhS8SlQV2z12-oNXhvMgVfYPc3fQ.jpg",
     "price": 5.99,
     "priceUnit": "",
     "oldPrice": null,
@@ -1171,6 +1544,10 @@
     "history": [
       {
         "t": "2026-12-10",
+        "p": 5.99
+      },
+      {
+        "t": "2026-12-11",
         "p": 5.99
       }
     ]
@@ -1241,6 +1618,10 @@
       },
       {
         "t": "2026-12-10",
+        "p": 17.99
+      },
+      {
+        "t": "2026-12-11",
         "p": 17.99
       }
     ]
@@ -1358,7 +1739,7 @@
     "beijing": "2026-12-09 17:27",
     "text": "Не колготитесь в последний момент&#33; Знаете, что слово «колготки» одна из версий связывает с глаголом «колготиться» — то есть возиться и суетиться? 😉 Так вот, предлагаем не суетиться 31 декабря в поисках нужной пары, а позаботиться обо всём заранее&#33; В ГИППО весь декабрь действует скидка 25% на женские колготки Levante . ✨ Выбирайте любимые модели сейчас, чтобы в последний день года заниматься только приятными праздничными хлопотами&#33; ❤️ Акция действует с 1 по 31 декабря 2026 года. Скидка не распространяется на товары, участвующие в других акциях, в том числе на социально значимые товары, на которые была предоставлена скидка.",
     "zh": "最后一刻不要犹豫！您是否知道有一个版本将“tights”一词与动词“tights”联系在一起——即坐立不安和大惊小怪？ 😉 所以，我们建议不要在12月31日大惊小怪地寻找合适的一双，而是提前做好一切准备！ GIPPO 女士 Levante 紧身裤在 12 月份有 25% 折扣。 ✨ 现在就选择你最喜欢的模特，这样在一年的最后一天你就可以只做愉快的节日杂务！ ❤️促销有效期为2026年12月1日至12月31日。折扣不适用于参与其他促销活动的商品，包括已提供折扣的具有社会意义的商品。",
-    "photo": "https://cdn4.telesco.pe/file/n3whz8ptYCvaXjgXxH-PIIIII4qEKPJTi0RW1YK43uh0Mj124O-BDKvF6Ce1H9cnldjzixDYYmhEAljrSA4IcE7is6hZRaS7KcQ31yF0yfp1PPbf4zBsHK9c6JC3Z6wJLwUSouZGR8RDO-YlqmukahUwF-gL4OgNx8-5RZp85DvIRHv7If6NDR7jN3tefcFj3cvhV4wD2Tq1jU8LR87P2rMpgqmeD1yWggu9kLa8dmuQy19r06YpJU4k9mszSt60isRF-Z4X3VLxDu8142mscuhFTT5jAmA1X7hBzJcaxBVmvCGjTURUIgaed8jfHus15-gtx0Zmfdjsfv_NhKTPpQ.jpg",
+    "photo": "https://cdn4.telesco.pe/file/TCP_ryUQOWNPCYm4D0R3n88_y2J6DVsbpicZAckmK2Yo11Fkem5U4F_GdCwbwhobzp8SS-vtAlCzUP0deu2hH-Eu1FUQkDEv6mT-hCJRNJwvzg43yBZFDIFHWNquFpvaoCfMsJH5dQ11kjQmdtD7ZpkBVLV2Jqe3Mvs70SsLOREFv7MGZgxtpnGPZ0-poISJkrJULxh6Wq7GjB_HVboNH-yfEXbk6q27eYFtp5s13rG8nLpRKEP8Gj8XUZYHguwv82YBq5OLK2f-c-p7JR9vBCC6SpGfw2o735Q00ydlLDCweKBMZYNa5sn2pKIMtClHzO5c7CuNMmTd_FS5SnVCBA.jpg",
     "price": null,
     "priceUnit": "",
     "oldPrice": null,
@@ -1591,7 +1972,7 @@
     "beijing": "2026-12-08 17:36",
     "text": "В «Хит&#33; Дисконт» — низкие цены каждый день&#33; 🛒 Товары по ценам жесткого дискаунтера теперь доступны прямо возле дома. Вот лишь часть выгодных предложений: ✔️ Бананы - 3,89 руб. за 1 кг ✔️ Масло сладкосливочное «Сваё», несоленое, 82,5% - 2,39 руб. за 160 г ✔️ Молоко сгущенное «Глубокое» с сахаром, 8,5% - 2,99 руб. за 380 г ✔️ Сыр «Молочный мир» сметанковый, 50% - 3,49 руб. за 200 г ✔️ Колбаса вареная «Мортаделла новая», высший сорт - 4,99 руб. за 580 г ✔️ Консервы рыбные «7 морей» тунец натуральный - 3,95 руб. за 240 г ✔️ Масло подсолнечное Golden рафинированное - 3,49 руб. за 800 мл ✔️ Форель соленая «Рыбахит» - 9,99 руб. за 150 г ✔️ Клементин - 5,99 руб. за 1 кг ⚠️ Обратите внимание: цены действительны при оплате банковской картой на кассе самообслуживания. *Стоимость товаров актуальна на момент публикации и может отличаться в другие даты посещения магазинов. 🌐 Подробности на hitdiscount.by 📞 +375 44 500 11 99 #хит #магазинхит #низкиецены",
     "zh": "在《命中！折扣” - 每天低价！ 🛒 现在您家附近就有折扣价的产品。以下是一些有利可图的优惠： ✔️ 香蕉 - 3.89 卢布。1 公斤 ✔️ 甜奶油“Svayo”，无盐，82.5% - 2.39 卢布。160 克 ✔️ 加糖炼乳“Glubokoe”，8.5% - 380 克为 2.99 卢布 ✔️ “牛奶世界”酸奶油奶酪，50% - 200 克为 3.49 卢布 ✔️ 优质熟香肠“新熟香肠” - 580 克为 4.99 卢布 ✔️ 罐装鱼“7 海”天然金枪鱼 - 240 克为 3.95 卢布 ✔️ 金色精炼葵花籽油 - 800 毫升为 3.49 卢布 ✔️ 咸鳟鱼“Rybahit” - 150 克为 9.99 卢布 ✔️ 柑橘 - 1 公斤为 5.99 卢布 ⚠️ 请注意：价格以在自助结账时使用信用卡支付为准。 *产品价格以发布时为准，在其他商店参观日期可能有所不同。 📞 +375 44 500 11 99 #hit #shophit #lowprices",
-    "photo": "https://cdn4.telesco.pe/file/M8C74-9wjTBVEYVPKWeZPhaxcZly_ETpapX-_fmyJoNYRbWk1VjUSWXXhkguen5n51HObN1G2h7X9nt5YutfywSyx08-_DZczTU4ADFcA3qGFZSKUgIT8d3qKVDqgBaHXtIKq7IrW9zFoUirw3TJNqjOn_wHbOC-94zNQHKiUGagfpaLiDXOsS_s4amVgH33NCSiGzr6hqcTfO1qbMvh-E9eRR-pkr-np9Qd26zdjx3Bx_xHHgo0QjwqmfhKD8d0-behmwBL-ZW-G-jdAEoqDhKmZomyKiGjG0XBNAe2-R53XSnmvRpFoJ_DiE4N5KmvujB4sUiDlLXp6aSBAGLC9g.jpg",
+    "photo": "https://cdn4.telesco.pe/file/NqaGAlm3E_FhX6G1b_KcA8qL6WemO3a6vzDBl2UqINbvRtJ6SaRnC73L_0y-0A1RNoUOyOnBtmmeFc10lkAHSjbL4NymQ4h6kKvdpTt3GPBk66OVPDB7ygOgEGYsgzSvMJqMT9ruGUlUQUJMcB0U-sF5LmuWCdrtDNYCHCURJjiwLFMoFzyUCeApC9EvBWTgInaCYLjJ5hI_Y5lF3HsOkaba1HWr_GL8cWFylszUAPJ3SvdpT5gfXP9rHYbKrT7FZ9xkStvbPF2wu8O5dAlykZRQT7HSPPqXun4aHhkd2LV_FQNEZhbdPCIA2b2n2-ctgIn9uD3H-uu2bYqHhWaGKw.jpg",
     "price": 3.89,
     "priceUnit": "",
     "oldPrice": null,
@@ -1608,6 +1989,10 @@
       },
       {
         "t": "2026-12-10",
+        "p": 3.89
+      },
+      {
+        "t": "2026-12-11",
         "p": 3.89
       }
     ]
@@ -1776,7 +2161,7 @@
     "beijing": "2026-12-07 20:35",
     "text": "Pantone задаёт тренды. ГИППО уже в них&#33; 🩵 Главный цвет 2027 года — Aqua Splash, свежий оттенок морской волны. А у нас в этом цвете уже есть подарочный сертификат на 100 рублей&#33; Модный оттенок, приятный номинал и полная свобода выбора. Подарок, который точно в тренде&#33;",
     "zh": "潘通引领潮流。 HIPPO 已经在其中了！ 🩵 2027年的主打色是Aqua Splash，一种清新的海浪色调。我们已经有这种颜色的 100 卢布礼券了！时尚的色调、令人愉悦的面额和完全的选择自由。绝对是潮流的礼物！",
-    "photo": "https://cdn4.telesco.pe/file/tB1E_urMcv8mZFUfAQoPFNl8u3a-EG8TIVHBKDK8ZqyN1rnbXtLWD21nT4i_8ngqsp2GnAMefmcVkXoWty4-dPBnK3-8KnAywbzoIzpTmGM0QT9FOKQIMGH78oKB6PgxUAb-EXa8cpvw6bwO_8-kofLYwhXsa2IVeaAyiUOTHe5v80uwpp6M7N-Y-s9kO4vglinT9rBRJukaKPpaFnOBeRRshg3JbC7ZoMEeYUuX3IKB_tkJgzDaE3GnB64pR-2pNYkGKUqSSzK9Oef0veUULSmy8icbfdXb2NC2gwE0OV6w9rvWhIMNBP04QYtk_sVxmzA2IwFGQ-2d2EBVsqxocA.jpg",
+    "photo": "https://cdn4.telesco.pe/file/jiHhCAhCdot8HhGBk-NivsnTf1K8w03YZZFa4bL2Dh31p41lRvgNAE71qOcdSrmWfr2QG7H1mSztHlJkmyocMiJWV1JFI4_P0lmPe0JYrAHU3MFGwMqNJy4iHIOk8t2recAKmHrvsNbv2LR5w0wDi0FYDz0NiegvCFxnDXGgE47vcahwulm-_Ag4BJK-viM11I5F6NmJ8S20Vc38kXG_DL8xcvU0SuXYEzp1RnflZ5nnGUswFsdtSJ8LFSBWTTNd9akzUCalHIj_Mtlp8mBA84gobzMCEPtDhlWseSuPj_Esj9S50TswY70pGfiFmEf75orVWvvhkDprcUbXVUki1w.jpg",
     "price": null,
     "priceUnit": "",
     "oldPrice": null,
@@ -9253,451 +9638,6 @@
       {
         "t": "2026-11-01",
         "p": 8.1
-      }
-    ]
-  },
-  {
-    "user": "fixprice_by",
-    "id": "33920",
-    "store": "Fix Price",
-    "link": "https://t.me/fixprice_by/33920",
-    "date": "2026-10-31T09:00:10+00:00",
-    "beijing": "2026-10-31 17:00",
-    "text": "Игрушка \"Космический меч\" (Стоимость: 11,30 рублей) Play the Game – настоящая находка для юного защитника галактики&#33; Меч оснащён звуковыми и световыми эффектами. Просто нажмите на кнопку и участвуйте в космических сражениях&#33; Для детей от 3 лет. Перед использованием ознакомьтесь с информацией на упаковке. Длина меча: 70 см. Работает от 3 батареек типа ААА, в комплект не входят. Состав: ПВХ, АБС, металл. 🤩 😎 😃 Товар представлен в ассортименте. 📲 Арт: 5601713 🤩 Оформите заказ с самовывозом на сайте fix-price.by или в мобильном приложении. #fixpriceby",
-    "zh": "玩具“宇宙剑”（价格：11.30 卢布） 玩游戏对于年轻的银河保卫者来说是一个真正的发现！剑配有声音和灯光效果。只需按下按钮即可参加太空战斗！适合 3 岁以上的儿童。使用前请阅读包装信息。剑长：70厘米。由 3 节 AAA 电池供电（不包含在供货范围内）。成分：PVC、ABS、金属。 🤩 😎 😃 该产品以多种形式呈现。 📲 艺术：5601713 🤩 在网站 fix-price.by 或移动应用程序下订单取货。 #fixpriceby",
-    "photo": "https://cdn4.telesco.pe/file/ed2_IKmFtd8ll49NqEeFU7XcXtvsabnZBsuv7SJMFmpVHl0tSYQ_oKkwxpjWkvVlsrZNHnENQmvIe1h52EGVHCUoUasUvz_sojxuumoCcXsFdTUyymYIkdohDfuUM2Qp3xQqZGNgKCLXMvGKFi_Nd7VpVQC4kB0CqLfFwGLzT0FFWYm8mHc6tHKuE8rARMpkl31bS6GorB_2xEUg2MEymAlNdZasF0qBmoya_j2sFPOqsx4gcfM-TveZrMOlpvwz_cAdMm1qDtWQtwtZZpu_e_vVJ9g_lNmOtJNBXETo9TKi1YFjCXXKuikW4wOagkLDoPpwQzmiNW0tCq77OGNZAA",
-    "price": 11.3,
-    "priceUnit": "",
-    "oldPrice": null,
-    "discount": null,
-    "endDate": "",
-    "history": [
-      {
-        "t": "2026-10-31",
-        "p": 11.3
-      }
-    ]
-  },
-  {
-    "user": "fixprice_by",
-    "id": "33917",
-    "store": "Fix Price",
-    "link": "https://t.me/fixprice_by/33917",
-    "date": "2026-10-31T07:00:11+00:00",
-    "beijing": "2026-10-31 15:00",
-    "text": "Стильные аксессуары 💧 🤩 📌 Диспенсер (Стоимость: 3,50 рубля) Berossi, прекрасно подойдёт для жидкого мыла и других моющих средств. Механизм с лёгким нажатием делает использование максимально комфортным как для взрослых, так и для детей. Дозатор удобно заправлять благодаря широкому откручивающемуся верху, а полупрозрачные стенки подскажут, когда нужно обновить содержимое. Объём: 0,35 л. Размер: 7,72x7,72x17,34 см. 📲 Арт: 5032189 📌 Подставка для зубных щёток (Стоимость: 2,25 рубля) Berossi, станет элегантным дополнением интерьера ванной комнаты. Широкое дно устойчиво даже на мокрых поверхностях. Объём: 0,35 л. 😃 Товар представлен в ассортименте. 📲 Арт: 5032190 🤩 Оформите заказ с самовывозом на сайте fix-price.by или в мобильном приложении. #fixpriceby",
-    "zh": "时尚配件💧🤩📌分配器（价格：3.50卢布）Berossi，非常适合液体肥皂和其他清洁剂。易于按压的机制使成人和儿童都尽可能舒适地使用。该分配器具有宽阔的旋开顶部，易于重新填充，半透明的壁会告诉您何时需要重新填充内容物。体积：0.35 升。尺寸：7.72x7.72x17.34 厘米。 📲 艺术：5032189 📌 牙刷架（价格：2.25 卢布）Berossi，将为浴室内饰增添优雅气息。宽阔的底部即使在潮湿的表面上也能保持稳定。体积：0.35 升。 😃 该产品以多种形式呈现。 📲 艺术：5032190 🤩 在网站 fix-price.by 或移动应用程序下订单取货。 #fixpriceby",
-    "photo": "https://cdn4.telesco.pe/file/hHnR28r3cCbzfjRo6vWpIyajI6Nz7M2viO9z0gORx5t2bUQylmpXGwDjZRlWyWyy2urRTz7IEF-1j-DSRfhtFNfln_IxO7IVAXujFMagio4UbHkKo4iD3NJc4PJ8_AxrwXdOrWBNCbh9R0kAJ0k9ovhx0r9ph-6S4F2KlHGjkxt-CQCigUg40_b4u3FwD0ZVVU7dbQppwHLL-NCRr9fQoIR3n2-Dq5FHHvXVTGVbFkVH85ixOi09nMNDGLepMZNu1alMzxLhbR_kbII6G2JW7BwblGpEcAY3kxZjpi2frWhJ2NbsveyTHF5pCoHOEeWMcq4j4T8fOuaoj3sGhGSDwA.jpg",
-    "price": 3.5,
-    "priceUnit": "",
-    "oldPrice": null,
-    "discount": null,
-    "endDate": "",
-    "history": [
-      {
-        "t": "2026-10-31",
-        "p": 3.5
-      }
-    ]
-  },
-  {
-    "user": "fixprice_by",
-    "id": "33905",
-    "store": "Fix Price",
-    "link": "https://t.me/fixprice_by/33905",
-    "date": "2026-10-30T14:00:06+00:00",
-    "beijing": "2026-10-30 22:00",
-    "text": "🛒 2 рубля? Да&#33; 💙 💚 В магазинах Fix Price продолжается распродажа «Всё по 2»&#33; 🔥 Ищите специальные стеллажи и выбирайте посуду, канцтовары, косметику, игрушки и множество других полезных товаров по невероятно низкой цене. ✨ ☝️ Количество товаров ограничено запасами каждого конкретного магазина. Подробнее об акции - на сайте fix-price.by. До встречи в магазинах Fix Price&#33; 💚 💙 #fixpriceby",
-    "zh": "🛒2卢布？是的！ 💙 💚 固定价格商店继续进行“Everything for 2”促销！ 🔥 寻找特殊的架子，以极低的价格选择餐具、文具、化妆品、玩具和许多其他有用的产品。 ✨ ☝️ 产品数量受各店库存限制。有关促销的更多详细信息，请访问网站 fix-price.by。固定价格商店见！ 💚💙#fixpriceby",
-    "photo": "https://cdn4.telesco.pe/file/mBokqOEuFXPsyw7j2O9gTIboRGhu2M4BHprYJNIMev6vptdC16-OKtXgjxoKkR6pgdSlNfP3Q-lEgAAuio0Bwwv3SRHmh2VzNhKlWiUxoX4aB_RsRGNkgn3NigMBR34uvNwEmwXHoHQd3No9Wo81OjP-35_x4bNegrclVSRHZbkcF-GzA0acmA4QtyG-ncTUpFXHYTDGFtua1Vv0SXUSjws_acjRKsz9-mXQkHdK-BOrRF5dTyOA4lszz0IHRkV6-gJn3dtU7Epk9jqYI8_XsUSqHZFo5pcIAP6KJ5KvPMBzMnsHFZ37aiGdw5CxbwjrgtI2EW_oAeqkXmcAe8R79A.jpg",
-    "price": null,
-    "priceUnit": "",
-    "oldPrice": null,
-    "discount": null,
-    "endDate": "",
-    "history": []
-  },
-  {
-    "user": "fixprice_by",
-    "id": "33902",
-    "store": "Fix Price",
-    "link": "https://t.me/fixprice_by/33902",
-    "date": "2026-10-30T12:00:06+00:00",
-    "beijing": "2026-10-30 20:00",
-    "text": "Точно найдёшь всё для весёлого Карнавала&#33; ✨ 📌 Переводные тату (Стоимость: 1,75 рубля) помогут добавить ярких деталей в Ваш образ&#33; Легко наносить и снимать. Размер и количество наклеек зависят от выбранного дизайна. Перед использованием ознакомьтесь с инструкцией на упаковке. Состав: бумага, ПВХ. 😍 Товар представлен в ассортименте. 📲 Арт: 5303163 🤩 Оформите заказ с самовывозом на сайте fix-price.by или в мобильном приложении. #fixpriceby",
-    "zh": "您一定会找到欢乐嘉年华所需的一切！ ✨ 📌 转移纹身（费用：1.75 卢布）将帮助您为您的形象添加明亮的细节！易于涂抹和去除。贴纸的尺寸和数量取决于所选的设计。使用前，请阅读包装上的说明。成分：纸、PVC。 😍 该产品以多种形式呈现。 📲 艺术：5303163 🤩 在网站 fix-price.by 或移动应用程序下订单取货。 #fixpriceby",
-    "photo": "https://cdn4.telesco.pe/file/vREM9gwI3wqCjj5ONUbU7USQkG7w4g_6MShl6LAB2LM01VkbOEdiUOKaryHxXv7xR-Xwyg-n0oYk_HOKAwVHEB5iif0LAPULb5hUxBI_Ic8bAeageVdwnVt8T6l_QP1HusRL4Us9CJXyp2d1eLFbx-EpJi37eOigNSXZB-OSSbXaDZLFL1lN3bYI9UZt1SDouhA1Oktdm7_1TriDArBl6Dko5Sgk8cDbfwaWlKuR0GZAt0trxkdZNffB9bfnLqKoVpP7tZWeTAhfvL_bdx1JHZDvY-jMhjl3IkrLKVwVDOR80Fu_2BILWq5FzgT1CPX9dR3fUJLe8S53e0CaQE8eqQ.jpg",
-    "price": 1.75,
-    "priceUnit": "",
-    "oldPrice": null,
-    "discount": null,
-    "endDate": "",
-    "history": [
-      {
-        "t": "2026-10-30",
-        "p": 1.75
-      },
-      {
-        "t": "2026-10-31",
-        "p": 1.75
-      }
-    ]
-  },
-  {
-    "user": "fixprice_by",
-    "id": "33901",
-    "store": "Fix Price",
-    "link": "https://t.me/fixprice_by/33901",
-    "date": "2026-10-30T11:00:05+00:00",
-    "beijing": "2026-10-30 19:00",
-    "text": "БОЛЬШЕ ВЫГОДЫ СО СПЕЦ ЦЕНОЙ ПО КАРТЕ&#33; 😊 😍 Конфеты глазированные \"Вафельные сюжеты\", Коммунарка – это аппетитное сочетание хрустящих вафельных слоёв и кремовой начинки со вкусом арахиса. Каждая конфета в индивидуальной упаковке. Масса нетто: 200 г. 💳 ЦЕНА ПО КАРТЕ FIX PRICE : 4,29 рубля. Цена без карты: 4,75 рубля. Арт: 1930618 🤗 Приобретайте товары, накапливайте баллы на бонусом счёте и приобретайте товары, обозначенные специальными ценниками, по более выгодной цене. 1 рубль= 1 балл *Действует на покупки во всех магазинах сети. Срок действия предложения и количество товаров ограничено. #fixpriceby",
-    "zh": "持卡优惠，享受更多优惠！ 😊 😍 釉面糖果“华夫饼”，Kommunarka - 这是酥脆威化饼层和花生味奶油馅料的美味组合。每颗糖果都是单独包装的。净重：200克。 💳 固定价格卡价格：4.29 卢布。无卡价格：4.75卢布。艺术：1930618 🤗 购买商品，在您的奖金账户上累积积分，以更优惠的价格购买标有特殊价格标签的商品。 1 卢布 = 1 积分 *适用于网络内所有商店的购买。优惠有效期有限，且产品数量有限。 #fixpriceby",
-    "photo": "https://cdn4.telesco.pe/file/Dq31leIMCvpnrlkEhPeWmezbnKvYgP6K5qY_z3Z_rRjfX2dF6R0RAizm-Ai5931G-4-tGkyF_C4qZKJuUM2R_UlNeow_w1dVSmrvtmB78mdZvNXfxut3laALniNHLw5NCDIcmVT2fQAHdWV6f2K-J18lLR--Ab7Fhu8X9lRuEfq_nGe6sO-eUiQmtiq4-ylu9Ls-8DVmmzJY7Sq9Pp5YwaqYJmui5t-Q3PvqxVmDoqXax0pyRXRK1AtSnTs282ZAU_N2EErk-Iq8qo_2Akyy3jzojk4OCrsJ_6iseSrrmCAmCd4buk0QNP5uutW-jD7OEARIsX9HLWSBF-3FP_QM0A.jpg",
-    "price": 4.29,
-    "priceUnit": "",
-    "oldPrice": null,
-    "discount": null,
-    "endDate": "",
-    "history": [
-      {
-        "t": "2026-10-30",
-        "p": 4.29
-      },
-      {
-        "t": "2026-10-31",
-        "p": 4.29
-      }
-    ]
-  },
-  {
-    "user": "hitdiscount_by",
-    "id": "1178",
-    "store": "Хит",
-    "link": "https://t.me/hitdiscount_by/1178",
-    "date": "2026-10-30T07:45:36+00:00",
-    "beijing": "2026-10-30 15:45",
-    "text": "🕐 «ЖЕЛТЫЕ ПЯТНИЦЫ И СУББОТЫ» стартовали&#33; 🔥 30 и 31 октября не упустите возможность выгодно закупиться любимыми товарами в магазинах «Хит&#33;». Листайте подборку и планируйте покупки&#33; 👉🏻 Делитесь предложением с близкими и экономьте вместе ♥️ Помните, что в «Хит&#33;» все всегда выгодно и по акционным ценам, а в эти пятницу и субботу — особенно&#33; *Стоимость товаров актуальна на момент публикации поста и может отличаться в другие даты посещения магазинов. 🌐 Подробности на hitdiscount.by #хит #выгода #низкиецены",
-    "zh": "🕐“黄色星期五和星期六”开始了！ 🔥 10月30日至31日，不要错过在Hit商店以优惠价格购买您喜爱的产品的机会！滚动浏览选择并计划您的购买！ 👉🏻与您所爱的人分享优惠并一起节省♥️ 请记住“Hit!”一切总是有利可图的，并且以促销价格，尤其是这个周五和周六！ *商品成本是帖子发布时的最新价格，在其他商店参观日期可能会有所不同。 🌐 详情请访问 hitdiscount.by #hit #benefits #lowprices",
-    "photo": "https://cdn4.telesco.pe/file/P7V6b2l_jy-Dciojo0e1tvZruTte95_LHRUTHWgtKEEADjTZ9dsTzXsKKE4DOFTVh8o2kIsIVoQf6iZs7rOyvYgmO2_hfcQrDlYbGNyUmw2hnGJ3C-kc4cx6hyVyDkIm40RPlnEGnMzBYfc_UxQJOp_xyGBKYKlrnNhP6tvYJcfN09BLshxts2Yq8bf-NOyaX8tH7k61BeVGuZufrE4YE-F87T9F2v_hZnfy0Zeuz5aSRZb_59Es4VZkULjQZYtgcYTaDgrqlIlvaPMuklO6H3sXAOKgdThoUY7iIPbqKUmTEuWdaFtLdlZ8QJ1lWPXYPjNt-mSMjWbd8LsV50BkKg.jpg",
-    "price": null,
-    "priceUnit": "",
-    "oldPrice": null,
-    "discount": null,
-    "endDate": "",
-    "history": []
-  },
-  {
-    "user": "kopeechka_by",
-    "id": "3144",
-    "store": "Копеечка",
-    "link": "https://t.me/kopeechka_by/3144",
-    "date": "2026-10-30T07:18:53+00:00",
-    "beijing": "2026-10-30 15:18",
-    "text": "КОРОТКИЙ ПУТЬ ДО МЕЧТЫ ✨ 1. «Копеечка» или «Доброном» рядом с домом 🛍 2. Любимая полка с Nescafé ☕️ 3. Продукция Nescafé на сумму от 3 рублей в одном чеке. 💯 Регистрируйте уникальный код из чека на сайте www.igra-travel.by и участвуйте в рекламной игре, где ГЛАВНЫЙ ПРИЗ - поездка в Диснейленд в Шанхай&#33; 🏰 🎢 Подробности на www.igra-travel.by либо по телефону +375 (44) 791 77 11. #Nescafé #РекламнаяИгра #ПутешествиевДиснейленд",
-    "zh": "实现梦想的捷径 ✨ 1. 房子附近的“Kopeechka”或“Dobronom” 🛍 2. 最喜欢的雀巢咖啡架 ☕️ 3. 一张收据中价值 3 卢布起的雀巢咖啡产品。 💯 在 www.igra-travel.by 网站上注册您的收据中的唯一代码，并参加促销游戏，其中大奖是上海迪士尼乐园之旅！ 🏰 🎢 详情请访问 www.igra-travel.by 或致电 +375 (44) 791 77 11。#Nescafé #AdvertisingGame #TraveltoDisneyland",
-    "photo": "https://cdn4.telesco.pe/file/e4vOczTa5F8metkdMj02C7rtwUwo6s94J9NjHTR4Y7orfMR_Ssmot8T0nFrNkuLsYSTsLMj4aZYoIZtn1nceS2c-eLPaiVmRhIJmXdBdFig5_Gp5VP5UvqP677kS-VKf9WPzlQ8p4awYxiKyt6cOoClKzf0GhqwQ_ruXUTMyDeLz2E9QnxNY0PI-UiAICqajdXeOc4O3ul4cUnBEJB1M_2IsjJU9qN7BHDxP5SyIHw7cQXg5qudu6Fu8VnhPwxLq8B2svn46hjMrxhUrU-wC5zjjcOP_-fcMJH1JrBN9e_6WTY2iRvA7HiFwsgtZvpepP4AT1WwPHKJsqbpYVdRU-g",
-    "price": null,
-    "priceUnit": "",
-    "oldPrice": null,
-    "discount": null,
-    "endDate": "",
-    "history": []
-  },
-  {
-    "user": "fixprice_by",
-    "id": "33894",
-    "store": "Fix Price",
-    "link": "https://t.me/fixprice_by/33894",
-    "date": "2026-10-30T05:00:13+00:00",
-    "beijing": "2026-10-30 13:00",
-    "text": "Всё для вашего уютного дома 💡 😍 📌 Светильник-ночник (Стоимость: 14 рублей) аккумуляторный \"Сияние\", FLARX, поможет создать в комнате атмосферу романтики и волшебства. 📲 Арт: 5012783 📌 Лампа светодиодная LED-M A60, Belsvet, подойдёт для большинства современных светильников, люстр и бра. 😃 Состав: пластмасса, железо, латунь. 💳 ЦЕНА ПО КАРТЕ FIX PRICE : 2,33 рубля. Цена без карты: 2,50 рубля. 📲 Арт: 5011152 📌 Удлинитель электрический (Стоимость: 16 рублей) с выключателем позволяет подключать до 7 устройств одновременно. 📲 Арт: 5013534 🤩 Оформите заказ с самовывозом на сайте fix-price.by или в мобильном приложении. #fixpriceby",
-    "zh": "一切都是为了您舒适的家💡😍📌夜灯（价格：14卢布）可充电“Shine”FLARX将有助于在房间里营造浪漫和神奇的氛围。 📲 艺术：5012783 📌 LED 灯 LED-M A60，Belsvet，适合大多数现代灯具、吊灯和壁灯。 😃 成分：塑料、铁、黄铜。 💳 固定价格卡价格：2.33 卢布。无卡价格：2.50卢布。 📲 艺术：5011152 📌 带开关的电动延长线（成本：16 卢布）可让您同时连接最多 7 个设备。 📲 艺术：5013534 🤩 在网站 fix-price.by 或移动应用程序下订单取货。 #fixpriceby",
-    "photo": "https://cdn4.telesco.pe/file/cnIfKs6gZILJBNQHG24VPnm72rx2u8y-HaMUA_4ecVLMJQLMZy-aPen-Eb_fGeTSYkgp5l_DAG3GeFRB8qBrC71cWK6jCcLkgwFecKN8k9dyekT-DTPQBZ2G9DOEs1UOfBURGiugi2FlxmWwwjcUiLDuiwGe-_e56NKYH7NtaVTgEk7xRTu1ZVbR1P1sVxdOPV4C5dmoBkabVlmeuTM2oshWEMYSrerUPQhXXKAg_vo_pO68Q1kGu8ZqalqaYuksI3ux2Y2bnTxzj_TKhY30xmOB5ztfxSO--RUE8pjU0u4-4XBCqQgN3v1qJ0Vw8D-bQcOqa6jPK_gy-0POFnWs8w.jpg",
-    "price": 2.33,
-    "priceUnit": "",
-    "oldPrice": null,
-    "discount": null,
-    "endDate": "7 устройств",
-    "history": [
-      {
-        "t": "2026-10-30",
-        "p": 2.33
-      },
-      {
-        "t": "2026-10-31",
-        "p": 2.33
-      }
-    ]
-  },
-  {
-    "user": "magazin_sosedi",
-    "id": "3297",
-    "store": "Соседи",
-    "link": "https://t.me/magazin_sosedi/3297",
-    "date": "2026-10-29T15:07:01+00:00",
-    "beijing": "2026-10-29 23:07",
-    "text": "🧡 25 - нам&#33; Выгодное комбо вам&#33; Уже 25 лет мы рядом с вами&#33; Вы заходите к нам за покупками, заглядываете по дороге домой и забегаете, когда хочется вкусно перекусить. А мы всегда рады порадовать вас чем-то вкусным и выгодным&#33; Ловите Nravizza комбо, в которых всё сложилось: любимые перекусы, напитки и цены&#33; 🥰 🔸 Сэндвич с куриным филе/ ветчиной и творожным сыром 210 г + напиток DYNAMIT 0,5 л = 6,99&#33; 🔸 Кусок пиццы 200 г + напиток Кока-Кола 0,5 л = 5,99&#33; 🔸 Буритто с ветчиной и сыром 156 г + напиток Кока-Кола 0,5 л = 5,49&#33; 🔸 Френч-дог 190 г + напиток Pepsi 0,5 л = 4,99&#33; Угощайтесь сами и радуйте близких&#33; 🧡 *Продажа энергетических напитков лицам до 18 лет запрещена&#33;",
-    "zh": "🧡 25 - 我们！为您带来有利可图的组合！我们已经陪伴您25年了！您来我们这里购物，回家路上顺便来我们这里，或者当您想吃美味小吃时也来我们这里。我们总是很乐意为您提供美味且有利可图的东西！享受包含所有内容的 Nravizza 组合：您最喜欢的小吃、饮料和价格！ 🥰 🔸 三明治配鸡柳/火腿和干酪 210 克 + DYNAMIT 饮料 0.5 升 = 6.99！ 🔸 一块披萨200克+可口可乐饮料0.5升=5.99！ 🔸 火腿芝士卷饼 156 克 + 可口可乐饮料 0.5 升 = 5.49！ 🔸法国狗190克+百事可乐饮料0.5升=4.99！帮助自己，让你所爱的人幸福！ 🧡 *禁止向18岁以下人士出售能量饮料！",
-    "photo": "https://cdn4.telesco.pe/file/BNCVLRS4EWLC8H1IEcMS7eD-TQe5kRL9OZ9eank-_PrWAUPN2Nbgg_jThvJPt8ZXYjDkL6t59LLs3jkR6c6C0UKV5UPxJ3MKHIQA0O_nqxyrCgyuvv-wNOSYw10uP7qBZc90NOgszx-vtVu9AfrCDT1luAqzGKypwqqrGgHgyRO-N1lIilhFliKzETlES6Soj1SODa26PGkyx7f2Oq6U5uayt8b-DmBC5N9cLY1xTifoOjoW4NAEscvOx3syHCd9AmluilJQbH4e_y6772qk0obVY6rKEZr-s9J_7EbiOo4m1ZDVOx1_qQYpTANe6rpuLxsU4meWNIdsJn1oBLkzjw",
-    "price": 6.99,
-    "priceUnit": "",
-    "oldPrice": null,
-    "discount": null,
-    "endDate": "18 лет",
-    "history": [
-      {
-        "t": "2026-10-29",
-        "p": 6.99
-      },
-      {
-        "t": "2026-10-30",
-        "p": 6.99
-      },
-      {
-        "t": "2026-10-31",
-        "p": 6.99
-      },
-      {
-        "t": "2026-11-01",
-        "p": 6.99
-      },
-      {
-        "t": "2026-11-02",
-        "p": 6.99
-      },
-      {
-        "t": "2026-11-03",
-        "p": 6.99
-      },
-      {
-        "t": "2026-11-04",
-        "p": 6.99
-      }
-    ]
-  },
-  {
-    "user": "fixprice_by",
-    "id": "33892",
-    "store": "Fix Price",
-    "link": "https://t.me/fixprice_by/33892",
-    "date": "2026-10-29T15:00:07+00:00",
-    "beijing": "2026-10-29 23:00",
-    "text": "Есть такая примета: зайти в Fix Price на распродажу «Всё по 2» — к счастью&#33; 💚 Не верите? Проверьте сегодня&#33; Ждём Вас в наших магазинах за приятными находками и выгодными покупками 🛍️ 📌 Количество товара ограничено запасами конкретного магазина магазина. Подробнее об акции: на сайте fix-price.by. До встречи в магазинах Fix Price&#33; 💚 💙 #fixpriceby",
-    "zh": "有这样一个标志：去Fix Price进行“Everything for 2”促销是幸运的！ 💚 不相信我？今天就来看看吧！我们在我们的商店等待您的愉快发现和有利可图的购买🛍️📌商品数量受特定商店库存的限制。有关促销的更多信息：请访问网站 fix-price.by。固定价格商店见！ 💚💙#fixpriceby",
-    "photo": "https://cdn4.telesco.pe/file/h08FWzq5BG72yToyh-n3O3NqXtsCzuKI0QxQI9LjWVF-eeFpkye6zKZBBd5dG2Hq3h3CHDLaTs6eldWf712CLXU5Fq6nixroMEMpF4Om3tGZxSFdrCo1gOIot0xXnK2HASK_TEgqxqqW065hlREKFIPyJjRFKQeNa4eAqXdPUWDhp7SOBRoDMXDBYF02ZQlIjqurPvgb5pQr7jWRODF-GEu_R7ULUZODO5IvP14c0CD4oylaHFE2w6MwZleXNsxZoE-dZa8rWXeSGlW0v_ckBzAd6ZUTEXnnXOa1jTAv3oHd7LsmShGenCKvYeJGQ9WIBHqbZdK9FQ1zgW3iQw-Q2Q.jpg",
-    "price": null,
-    "priceUnit": "",
-    "oldPrice": null,
-    "discount": null,
-    "endDate": "",
-    "history": []
-  },
-  {
-    "user": "magazin_sosedi",
-    "id": "3296",
-    "store": "Соседи",
-    "link": "https://t.me/magazin_sosedi/3296",
-    "date": "2026-10-29T14:32:51+00:00",
-    "beijing": "2026-10-29 22:32",
-    "text": "🎃 Страшно выгодно в Соседях&#33; 👻 Добавим немного мистики в обычные дни&#33; 🕸 У нас вы найдете товары для жутко весёлого настроения&#33; Наряжайтесь и создавайте атмосферу, от которой мурашки по коже&#33; 🦇",
-    "zh": "🎃 邻居们的利润非常可观！ 👻 让我们为平凡的日子增添一点神秘吧！ 🕸 在这里您可以找到令人愉悦心情的产品！盛装打扮，营造一种让您起鸡皮疙瘩的氛围！ 🦇",
-    "photo": "https://cdn4.telesco.pe/file/ieYQ6fa0XBkENngNEWJF-lKLKeDQcEWLZK8zcujLLw23xZBafgGaRk3fghWdFIBGhYeBt63pZ9OCxA2EM6Z9SJpi7N-0KZdRg7pjEyHnYKeRYrYDcO30ST-2WXv1yBoUIWwv02nJPyRhjtywOAfUMPe3dpWDja0I6UHTUMeIPgYK4bSQy3Vz3ZtH7p6P90BvToXndVQJWr6awd0UUJyMXgT7vb0Ge9usu2j2u2ro509MDuDH_jYvmHtbqGvYVvUdbcUVumSIdsuMlKUad8VXywUmT0jfMQtj20XMjPqqc5-Z893XWenMWgHWsKHwTUYymQcL_xT4DrLt4sOSSf5mew",
-    "price": null,
-    "priceUnit": "",
-    "oldPrice": null,
-    "discount": null,
-    "endDate": "",
-    "history": []
-  },
-  {
-    "user": "kopeechka_by",
-    "id": "3142",
-    "store": "Копеечка",
-    "link": "https://t.me/kopeechka_by/3142",
-    "date": "2026-10-29T14:31:29+00:00",
-    "beijing": "2026-10-29 22:31",
-    "text": "Осеннему вечеру - сладкую нотку 🍂 Пока за окном время тыкв и ярких листьев, в «Копеечке» - нежная новинка: эклеры «Малиновая нотка» и «Молочная нотка». 🎃 К Тыквенному Спасу добавьте на стол немного сладкого - 5 эклеров в наборе всего за 7,99 руб. Кофе \"DOBRO&COFFEE\" - от 2,99 руб. Выбирайте свою нотку и делитесь осенним настроением с близкими 🧡",
-    "zh": "秋夜的甜蜜气息 🍂 当南瓜和树叶鲜艳的时候，“Kopeechka”推出了一款精致的新产品：“Raspberry Note”和“Milk Note”泡芙。 🎃 南瓜温泉为餐桌增添一点甜蜜 - 5 个闪电泡芙一套仅需 7.99 卢布。咖啡“DOBRO&COFFEE”- 2.99 卢布起。选择你的笔记，与你所爱的人分享秋天的心情🧡",
-    "photo": "https://cdn4.telesco.pe/file/M8UYILiBkjOHuUEkNCbGUBrpW6lm36AAJT2g_uDJa6YABX-KtdOtkxy3XxdvmZZW9L6u_hNQi04p8dQH2RhBCsNlxMe4Uajnbrv00_VlmO5fSbb8A98tuS-o59-XpvdlwMoP8gMNb0zPOb2UKXl4FiSioGTvVZkaaAfqdj9cdieOf2TtFX2H64mkKGSwC0QLHc97LWnbXQYRGkB_n11t0hIa4Qz-bxqQ9OR_Mf4KQXecWW4qCWr9dd9ft99lEnr84u85y2-NFKLdPVj_XGQ-I09Iq-SEPhtEzWpThdf6ovQTWFdoTYlEwABMFiVytLhzbkxOIH5N1ToJICheCWMNIg.jpg",
-    "price": 7.99,
-    "priceUnit": "",
-    "oldPrice": null,
-    "discount": null,
-    "endDate": "",
-    "history": [
-      {
-        "t": "2026-10-29",
-        "p": 7.99
-      },
-      {
-        "t": "2026-10-30",
-        "p": 7.99
-      },
-      {
-        "t": "2026-10-31",
-        "p": 7.99
-      },
-      {
-        "t": "2026-11-01",
-        "p": 7.99
-      },
-      {
-        "t": "2026-11-02",
-        "p": 7.99
-      }
-    ]
-  },
-  {
-    "user": "fixprice_by",
-    "id": "33886",
-    "store": "Fix Price",
-    "link": "https://t.me/fixprice_by/33886",
-    "date": "2026-10-29T12:00:06+00:00",
-    "beijing": "2026-10-29 20:00",
-    "text": "БОЛЬШЕ ВЫГОДЫ СО СПЕЦ ЦЕНОЙ ПО КАРТЕ&#33; 😊 😍 Тонер для лица \"Pro-Bio\", Markell, глубоко увлажняет, смягчает и успокаивает кожу после умывания. Устраняет ощущение стянутости и дарит чувство свежести и комфорта. Подходит для подготовки кожи к нанесению крема или сыворотки. Содержит комплекс аминокислот, гидроксикислоты, аллантоин и пробиотики. Подходит для всех типов кожи. Перед использованием ознакомьтесь с инструкцией и мерами предосторожности на упаковке. Объём: 200 мл. 💳 ЦЕНА ПО КАРТЕ FIX PRICE : 7,20 рублей. Цена без карты: 8 рублей. Арт: 3231253 🤗 Приобретайте товары, накапливайте баллы на бонусом счёте и приобретайте товары, обозначенные специальными ценниками, по более выгодной цене. 1 рубль= 1 балл *Действует на покупки во всех магазинах сети. Срок действия предложения и количество товаров ограничено. #fixpriceby",
-    "zh": "持卡优惠，享受更多优惠！ 😊 😍 Pro-Bio 面部爽肤水，Markell，深层滋润、软化和舒缓洗后肌肤。消除紧绷感，给人清新舒适的感觉。适合为涂抹面霜或精华液做好皮肤准备。含有氨基酸、羟基酸、尿囊素和益生菌的复合物。适合所有肤质。使用前，请阅读包装上的说明和注意事项。容量：200毫升。 💳 固定价格卡价格：7.20 卢布。无卡价格：8卢布。艺术：3231253 🤗 购买商品，在您的奖金账户上累积积分，以更优惠的价格购买标有特殊价格标签的商品。 1 卢布 = 1 积分 *适用于网络内所有商店的购买。优惠有效期有限，且产品数量有限。 #fixpriceby",
-    "photo": "https://cdn4.telesco.pe/file/iIrzGw_PEbZor0sSBUpN8pN2AD0Kg2qQFUBD23_xJyJySTZf6p7CkHDQkdWPI1gFY-3Uq1lmE-x5R0ZVJkSRzBIZtZNH1xz5nKXMtvqsFrNJ-mSjhA9MP1i-mpMyXI43j_DAvQetRgV3b-RgEbDIKCY_JrCHsDrP1JJBpleD-ikwr4t9v_KWWs5BCdJpxPg3nZCjyqgnWtW8CSf5sHunSoCs_npcklT6eqKOjAR6RYAm8A7ltUvrDKLDvb8JwXZAWDFvVqjA4KQou6IgSAIJsTuMdyfaNNPgZsmpS_n6YFD97aqRtcMu7ZQhffRK7_S3qZCyMEw1ha7qm3gl1ZAYEg.jpg",
-    "price": 7.2,
-    "priceUnit": "",
-    "oldPrice": null,
-    "discount": null,
-    "endDate": "",
-    "history": [
-      {
-        "t": "2026-10-29",
-        "p": 7.2
-      },
-      {
-        "t": "2026-10-30",
-        "p": 7.2
-      }
-    ]
-  },
-  {
-    "user": "fixprice_by",
-    "id": "33880",
-    "store": "Fix Price",
-    "link": "https://t.me/fixprice_by/33880",
-    "date": "2026-10-29T09:00:05+00:00",
-    "beijing": "2026-10-29 17:00",
-    "text": "Влажные салфетки (Стоимость: 4,60 рубля) для удаления пятен, NAMZA – это экспресс-химчистка для Ваших вещей&#33; Подходят для одежды, обуви, мебели, ковров, штор и салона автомобиля. Перед использованием ознакомьтесь с инструкцией и мерами предосторожности на упаковке. 🌸 👚 😃 Внутри 25 салфеток. 📲 Арт: 3003118 🤩 Оформите заказ с самовывозом на сайте fix-price.by или в мобильном приложении. #fixpriceby",
-    "zh": "用于去除污渍的湿巾（价格：4.60 卢布），NAMZA 是为您的物品提供快速干洗服务！适用于服装、鞋子、家具、地毯、窗帘和汽车内饰。使用前，请阅读包装上的说明和注意事项。 👚😃 里面有25张餐巾纸。 📲 艺术：3003118 🤩 在网站 fix-price.by 或移动应用程序下订单取货。 #fixpriceby",
-    "photo": "https://cdn4.telesco.pe/file/iKVwYBL5eVClrcBF8cBwrO02l4-BdTUaOCwJLFLGpAL8mvQl6ywKSuPWzMWhY6hq7zMKINEvy2bql8Pzal19p9ZJOEOWxYuULpjHpdrlZMd5mcQqTgwfv3flg6TgIhLBycaRecyZyNTE0Btq3A_frVYX7pfarXHV0j1nbIrk9TZXw6DK4mDfi2Fx8hfaLbowysxLIYmuEEEYHWSeROUes4fA02HtrTZhNu3WlkeFmWUf8Cqw6ITgs-HVZBdAN1PtWdfGEM9JFZ6J8G08DoD0W9pxGS1OKnDHCv1j24Q6qSRxCG74cCkjP4zqVydMDy-Vvjp-xGq9X-L7JXs-t1n4sw.jpg",
-    "price": 4.6,
-    "priceUnit": "",
-    "oldPrice": null,
-    "discount": null,
-    "endDate": "",
-    "history": [
-      {
-        "t": "2026-10-29",
-        "p": 4.6
-      },
-      {
-        "t": "2026-10-30",
-        "p": 4.6
-      }
-    ]
-  },
-  {
-    "user": "magazin_sosedi",
-    "id": "3290",
-    "store": "Соседи",
-    "link": "https://t.me/magazin_sosedi/3290",
-    "date": "2026-10-29T08:32:55+00:00",
-    "beijing": "2026-10-29 16:32",
-    "text": "🐟 ВЫГОДНЫЙ КУПОН: ФОРЕЛЬ DEL MARE ЗА 11,99 - 8,99 РУБЛЕЙ&#33; Любите нежную красную рыбку? Тогда ловите выгодное предложение&#33; Только 29 и 30 октября активируйте выгодный купон в мобильном приложении «Соседи» и приобретайте форель Del Mare кусочками слабосолёную, 150 г всего за 8,99 рублей вместо 11,99 . 🍽 На бутерброды к завтраку, для аппетитных салатов или праздничных закусок, отличный повод разнообразить привычное меню&#33; Как воспользоваться предложением: ✅ активируйте выгодный купон в приложении «Соседи»; ✅ совершите покупку от 50 рублей в одном чеке с бонусной картой «Купилка»; ✅ приобретайте по акционной цене не более 2 упаковок товара; ✅ предложение действует только на товар со штрихкодом 4816226602777 и только 29 и 30 октября. Не забудьте активировать купон в мобильном приложении перед покупкой&#33;",
-    "zh": "🐟 超值优惠券：鳟鱼 11.99 - 8.99 卢布！你喜欢精致的红鱼吗？那就抢个超值优惠吧！仅在 10 月 29 日至 30 日期间，在 Neighbors 移动应用程序中激活有利可图的优惠券，购买 Del Mare 淡咸鳟鱼片，150 克仅需 8.99 卢布，而不是 11.99 卢布。 🍽 早餐三明治、美味沙拉或节日小吃，这是让您的日常菜单多样化的一个重要理由！如何利用优惠： ✅ 在“Neighbors”应用程序中激活有利可图的优惠券； ✅ 使用“Kupilka”奖励卡在一张收据中购买 50 卢布或以上； ✅ 以促销价购买不超过2包商品； ✅ 此优惠仅适用于条形码为4816226602777的商品，且仅限10月29日至30日。购买前别忘了在您的移动应用程序中激活优惠券！",
-    "photo": "https://cdn4.telesco.pe/file/UB7dtcpHIRZ0H0SJAKZoE9WZZwBBupOPlqIfAReqdX57PcrmaZOyNbw4KRNkgcBNUvyzPAHLl75Z_CG7aNJnrRyFT0h-1i6NJ5lwTRWYNP97UxaopfWnbL9wrGqdaZLkxq2F6DAfP5eKxrHGQDyZdAS5mXOPD4bs-I8yxmQZ9T1jtuGZwh3xoYEYp2GuOG6b75XggeFZDKPD5hVQv1vKRXx1uOiRL-JxSWWdKdpfWo93CVicO0jlwQFMCrCWxEzVy8L4TN229ekVp_g1m6lJ71xK0oo055hftSP1JBGKIUpmNqiZ-OxYsTkGKKFAnjiShmZaLa12inrD3ky1be7M4Q.jpg",
-    "price": 8.99,
-    "priceUnit": "",
-    "oldPrice": 11.99,
-    "discount": null,
-    "endDate": "",
-    "history": [
-      {
-        "t": "2026-10-29",
-        "p": 8.99
-      },
-      {
-        "t": "2026-10-30",
-        "p": 8.99
-      },
-      {
-        "t": "2026-10-31",
-        "p": 8.99
-      },
-      {
-        "t": "2026-11-01",
-        "p": 8.99
-      },
-      {
-        "t": "2026-11-02",
-        "p": 8.99
-      }
-    ]
-  },
-  {
-    "user": "hitdiscount_by",
-    "id": "1169",
-    "store": "Хит",
-    "link": "https://t.me/hitdiscount_by/1169",
-    "date": "2026-10-29T06:20:48+00:00",
-    "beijing": "2026-10-29 14:20",
-    "text": "Хит&#33; Цены&#33; Низкие каждый день&#33; Закупайтесь выгодно в магазинах «Хит&#33;». С 29.10.2026 по 04.11.2026 г. Выбирайте товары из подборки и формируйте свою выгодную корзину уже сейчас 🛒 Делитесь предложением с близкими и экономьте вместе&#33; До встречи в магазинах «Хит&#33;» 🤍 *Стоимость товаров актуальна на момент публикации и может отличаться в другие даты посещения магазинов. 🌐 Подробности на hitdiscount.by 📞 +375 44 500 11 99 # хит # магазинхит # низкиецены",
-    "zh": "打！价格！天天低！在 Hit 购物可获利！商店。从 10.29.2026 到 11.04.2026 从精选产品中选择产品，立即创建您的盈利篮子🛒 与您所爱的人分享优惠，一起省钱！热门商店见！ 🤍 *商品成本为发布时的最新价格，在其他商店参观日期可能会有所不同。 🌐详情见hitdiscount.by 📞 +375 44 500 11 99 # hit # hit store # 低价",
-    "photo": "https://cdn4.telesco.pe/file/p7OEW7BKBorcALKQUJBlD3uT9VO-CaeKMbhPNaBMq74HiwmRiI7S3RmC4EtLjvVBLizJrlACZ3VIN-Uoxq7wRohp4RqfdEi-J1ljC5cZnijqMhlwnsTpq8dHZ855_Sqxu0HCNOCXufFJpA_vfKrbloYReDdGcjZ_TTGZlU084UOcT8kCCFw6NQzyHd1l0mxFfq0UAL0HF9MrdcqhDJyYvcB8scrjUACpa6fTVwnCPtaVdyBHN9mWxTCm5gjvri2tBivHTFGSueBOz2i66TQFpjyAsauT7mvT5V5xw2Ku-CYy1idkWtEGSAbjTKK55THddbpzixwCgRjt1GIn1Ztkbg.jpg",
-    "price": null,
-    "priceUnit": "",
-    "oldPrice": null,
-    "discount": null,
-    "endDate": "",
-    "history": []
-  },
-  {
-    "user": "fixprice_by",
-    "id": "33877",
-    "store": "Fix Price",
-    "link": "https://t.me/fixprice_by/33877",
-    "date": "2026-10-29T05:00:06+00:00",
-    "beijing": "2026-10-29 13:00",
-    "text": "Перчатки женские (Стоимость: 4 рубля) Снежань, станут прекрасным выбором в холодную погоду&#33; Отлично дополнят Ваш повседневный образ. Размер: 18 (11х23х2 см). Состав: 100% акрил. ☃️ ❄️ 😃 Товар представлен в ассортименте. 📲 Арт: 5540133 🤩 Оформите заказ с самовывозом на сайте fix-price.by или в мобильном приложении. #fixpriceby",
-    "zh": "女士手套（价格：4 卢布） Snezhan 将是寒冷天气的绝佳选择！完美搭配您的日常造型。尺寸：18（11x23x2 厘米）。成分：100% 丙烯酸。 ☃️ ❄️ 😃 该产品以多种形式呈现。 📲 艺术：5540133 🤩 在网站 fix-price.by 或移动应用程序下订单取货。 #fixpriceby",
-    "photo": "https://cdn4.telesco.pe/file/mspirzF7ezOiXsT8jQ71m2GlX97__TP0yJJXtVnp8l6sx6TxYNP47P877V1RFAc6JepepI94_fDAEbSNwhZs_3W8jGF_aGdKh_3DYElrF2COTAYpshLOZIinK-ibbCdaRT2pACyBvU9nyUfSrL4AFr2v_BREwlCtv1yr1UkCkRxYwjxGStyED-H1CIaMryOP8XGQGoC5pSJ5uwOUJvxOyfmUrRxO0vNM7XHYfoFDitAs0y-K8Lycmg6Wwb6HrkWc99PGaQLLI-xl1PhAQKG78k-dREMDiALmlRfH25_dPme0Q6y4UV-4QwKAwTgquSEKYnFP0F26m7Qg-ZUf-xCELA.jpg",
-    "price": null,
-    "priceUnit": "",
-    "oldPrice": null,
-    "discount": 100,
-    "endDate": "",
-    "history": []
-  },
-  {
-    "user": "fixprice_by",
-    "id": "33876",
-    "store": "Fix Price",
-    "link": "https://t.me/fixprice_by/33876",
-    "date": "2026-10-28T17:00:15+00:00",
-    "beijing": "2026-10-29 01:00",
-    "text": "Зубная щётка \"2 в 1\" (Стоимость: 4,60 рубля) YOKITOKI, поможет комплексно ухаживать за полостью рта. В комплекте 2 щётки – стандартная для ежедневной чистки и монопучковая для труднодоступных участков, межзубных промежутков и линии дёсен. Такой набор позволяет уделить внимание разным зонам и тщательно очистить зубы от налёта. 😋 👄 😍 Товар представлен в ассортименте. 📲 Арт: 3120258 🤩 Оформите заказ с самовывозом на сайте fix-price.by или в мобильном приложении. #fixpriceby",
-    "zh": "“2合1”牙刷（价格：4.60卢布）YOKITOKI将帮助您全面护理口腔。该套装包括 2 个刷子 - 一个用于日常清洁的标准刷子和一个用于难以触及的区域、齿间空间和牙龈线的单簇刷子。该套装可让您关注不同区域并彻底清除牙齿上的牙菌斑。 😋 👄 😍 该产品以多种形式呈现。 📲 艺术：3120258 🤩 在网站 fix-price.by 或移动应用程序下订单取货。 #fixpriceby",
-    "photo": "https://cdn4.telesco.pe/file/RSWUz9HmB1S-aKqvQqxPSP4h6_nDNr2uDtaoH6NwNv7ywr3bO6SwcJsECDtK-4-3YPTIA6M0deYbwibJwL1dwseOyc0rrsQAm6IpWnbhsemU0Vg3dl_h_OTFv2BdN1fIIYOagrHSvqRPJgrspTa82tGbl7D-fw97FMXXnVcCgOs7Z-2TceJ8837Gq4egzEhsQErb64XW4UTrnxDAPYHwV_T-TyR-7Y78coO3p0Byb1_cycHyONUUwoKx_8pn-fgw4CDSyFiuepRq3raCWy3HkTrQYdLI2khFNxiSknIpiYvox73nkkObAXM3iJCRc7ImYrZjYw-J2x2Aazcg2Mk-cw",
-    "price": 4.6,
-    "priceUnit": "",
-    "oldPrice": null,
-    "discount": null,
-    "endDate": "",
-    "history": [
-      {
-        "t": "2026-10-28",
-        "p": 4.6
-      },
-      {
-        "t": "2026-10-29",
-        "p": 4.6
-      },
-      {
-        "t": "2026-10-30",
-        "p": 4.6
       }
     ]
   }
