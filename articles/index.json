@@ -1,5 +1,616 @@
 [
   {
+    "slug": "ot-teti-tani-iz-kalyhanki-do-ucheniczy-messinga-tvorcheskij-put-aktrisy-tatyany-cherdyncze",
+    "link": "https://minsknews.by/ot-teti-tani-iz-kalyhanki-do-ucheniczy-messinga-tvorcheskij-put-aktrisy-tatyany-cherdynczevoj/",
+    "ru": "От Тети Тани из «Калыханки» до «Ученицы Мессинга». Творческий путь актрисы Татьяны Чердынцевой",
+    "cat": "news",
+    "isodate": "Sat, 19 Dec 2026 16:30:52 +0000",
+    "beijing": "2026-12-20 00:30",
+    "zh": "从“Kalykhanka”的塔尼娅阿姨到“梅辛的学生”。女演员塔季扬娜·切尔丁采娃的创作之路",
+    "sum": "",
+    "body": []
+  },
+  {
+    "slug": "ii-pomog-sekonomit-8-tys-evro-organizatoru-rozhdestvenskoj-yarmarki-v-germanii",
+    "link": "https://minsknews.by/ii-pomog-sekonomit-8-tys-evro-organizatoru-rozhdestvenskoj-yarmarki-v-germanii/",
+    "ru": "ИИ помог сэкономить 8 тыс. евро организатору рождественской ярмарки в Германии",
+    "cat": "event",
+    "isodate": "Sat, 19 Dec 2026 16:22:29 +0000",
+    "beijing": "2026-12-20 00:22",
+    "zh": "AI 帮助德国圣诞市场的组织者节省了 8000 欧元",
+    "sum": "",
+    "body": [
+      "据明斯克通讯社记者报道，人工智能创作的圣诞音乐使德国冬季节日集市的组织者能够降低举办成本，或将节省下来的钱用于其他娱乐活动。",
+      "照片 freepik.com",
+      "勒沃库森市（北莱茵-威斯特法伦州）举办的博览会就是一个例子。据《图片报》报道，组织者 Axel Kächele 克服疑虑，首次决定使用人工智能参与的作曲家创作的音乐。花了300欧元。根据该男子的计算，他需要为展会期间的传统圣诞歌曲支付8000欧元。这是来自德国音乐版权集体管理组织 (GEMA) 的版税。每天的费用将达到1200欧元。每个扬声器另加 19 欧元。",
+      "A. Kehele 指出，就质量、多样性和所营造的氛围而言，他收到的正是他想要的音乐。节省下来的资金将用于满足圣诞市场的其他需求：从支付安保费和电费到艺术家表演和烟火表演。更新后的展会组织方式的座右铭是：亲眼所见胜于亲耳所闻。与此同时，即使有生成的音乐，热红酒和美食仍然很美味。该出版物的对话者表示，组织此类展会变得更加昂贵，因此对他来说人工智能正在改变游戏规则。"
+    ],
+    "images": [
+      "../imgs/ii-pomog-sekonomit-8-tys-evro-organizatoru-rozhdestvenskoj-yarmarki-v-germanii/img1.jpg"
+    ],
+    "image_srcs": [
+      "https://minsknews.by/wp-content/uploads/2025/01/2403-900x600.jpg"
+    ]
+  },
+  {
+    "slug": "pohititel-sumki-s-veshhami-na-4-tys-byn-reshil-ostavit-sebe-lish-kontejner-dlya-edy",
+    "link": "https://minsknews.by/pohititel-sumki-s-veshhami-na-4-tys-byn-reshil-ostavit-sebe-lish-kontejner-dlya-edy/",
+    "ru": "Похититель сумки с вещами на 4 тыс. BYN решил оставить себе лишь контейнер для еды",
+    "cat": "news",
+    "isodate": "Sat, 19 Dec 2026 15:59:30 +0000",
+    "beijing": "2026-12-19 23:59",
+    "zh": "小偷偷走了一个装有价值 4000 拜恩元的物品的袋子，他决定只保留一个装食物的容器",
+    "sum": "",
+    "body": []
+  },
+  {
+    "slug": "svyshe-13-tys-vypusknikov-za-73-goda-kak-organizovan-uchebnyj-proczess-v-minskom-suvorovsk",
+    "link": "https://minsknews.by/svyshe-13-tys-vypusknikov-za-73-goda-kak-organizovan-uchebnyj-proczess-v-minskom-suvorovskom-voennom-uchilishhe/",
+    "ru": "Свыше 13 тыс. выпускников за 73 года. Как организован учебный процесс в Минском суворовском военном училище",
+    "cat": "news",
+    "isodate": "Sat, 19 Dec 2026 15:48:35 +0000",
+    "beijing": "2026-12-19 23:48",
+    "zh": "73年来，毕业生超过13000人。明斯克苏沃洛夫军事学校的教育过程是如何组织的",
+    "sum": "",
+    "body": []
+  },
+  {
+    "slug": "volonterskij-proekt-ryadom-s-druzyami-v-inklyuzivnom-kafe-kolobok-deti-uchilis-gotovit-pec",
+    "link": "https://minsknews.by/volonterskij-proekt-ryadom-s-druzyami-v-inklyuzivnom-kafe-kolobok-deti-uchilis-gotovit-pechene/",
+    "ru": "Волонтерский проект «Рядом с друзьями». В инклюзивном кафе «Колобок» дети учились готовить печенье",
+    "cat": "volunteer",
+    "isodate": "Sat, 19 Dec 2026 15:10:12 +0000",
+    "beijing": "2026-12-19 23:10",
+    "zh": "志愿者项目“在朋友身边”。在包容性咖啡馆“Kolobok”中，孩子们学习了如何制作饼干",
+    "sum": "",
+    "body": []
+  },
+  {
+    "slug": "osobuyu-trevogu-vyzyvaet-vovlechenie-molodezhi-v-czepochki-finansovyh-prestuplenij-usk-po-",
+    "link": "https://minsknews.by/osobuyu-trevogu-vyzyvaet-vovlechenie-molodezhi-v-czepochki-finansovyh-prestuplenij-usk-po-g-minsku/",
+    "ru": "Особую тревогу вызывает вовлечение молодежи в цепочки финансовых преступлений — УСК по г. Минску",
+    "cat": "news",
+    "isodate": "Sat, 19 Dec 2026 14:50:15 +0000",
+    "beijing": "2026-12-19 22:50",
+    "zh": "年轻人参与金融犯罪链尤其值得关注 - 明斯克南加州大学",
+    "sum": "",
+    "body": []
+  },
+  {
+    "slug": "hokkejnaya-komanda-prezidenta-v-matche-novogo-sezona-rhl-obygrala-princzipialnogo-sopernik",
+    "link": "https://minsknews.by/hokkejnaya-komanda-prezidenta-v-matche-novogo-sezona-rhl-obygrala-princzipialnogo-sopernika/",
+    "ru": "Хоккейная команда Президента в матче нового сезона РХЛ обыграла принципиального соперника",
+    "cat": "news",
+    "isodate": "Sat, 19 Dec 2026 14:20:38 +0000",
+    "beijing": "2026-12-19 22:20",
+    "zh": "总统的曲棍球队在 RHL 新赛季的一场比赛中击败了主要对手",
+    "sum": "",
+    "body": []
+  },
+  {
+    "slug": "v-minske-osudili-muzhchinu-kotoryj-vyrastil-kust-konopli-i-hranil-doma-marihuanu",
+    "link": "https://minsknews.by/v-minske-osudili-muzhchinu-kotoryj-vyrastil-kust-konopli-i-hranil-doma-marihuanu/",
+    "ru": "В Минске осудили мужчину, который вырастил куст конопли и хранил дома марихуану",
+    "cat": "news",
+    "isodate": "Sat, 19 Dec 2026 14:08:32 +0000",
+    "beijing": "2026-12-19 22:08",
+    "zh": "一名种植大麻并在家中存放大麻的男子在明斯克被定罪",
+    "sum": "",
+    "body": []
+  },
+  {
+    "slug": "beloruski-vyigrali-chetyre-nagrady-v-kikboksinge-na-mezhdunarodnoj-spartakiade-boevyh-isku",
+    "link": "https://minsknews.by/beloruski-vyigrali-chetyre-nagrady-v-kikboksinge-na-mezhdunarodnoj-spartakiade-boevyh-iskusstv/",
+    "ru": "Белоруски выиграли четыре награды в кикбоксинге на Международной спартакиаде боевых искусств",
+    "cat": "news",
+    "isodate": "Sat, 19 Dec 2026 13:37:53 +0000",
+    "beijing": "2026-12-19 21:37",
+    "zh": "白俄罗斯选手在斯巴达国际武术节上荣获跆拳道四项大奖",
+    "sum": "",
+    "body": []
+  },
+  {
+    "slug": "o-sudbe-golubyatni-i-kapremonte-zhilogo-doma-sprashivali-zhiteli-zavodskogo-vo-vremya-prya",
+    "link": "https://minsknews.by/o-sudbe-golubyatni-i-kapremonte-zhilogo-doma-sprashivali-zhiteli-zavodskogo-vo-vremya-pryamoj-linii/",
+    "ru": "О судьбе голубятни и капремонте жилого дома спрашивали жители Заводского во время прямой линии",
+    "cat": "news",
+    "isodate": "Sat, 19 Dec 2026 13:30:12 +0000",
+    "beijing": "2026-12-19 21:30",
+    "zh": "扎沃茨科耶的居民在直通电话中询问了鸽舍的命运和住宅楼的检修情况",
+    "sum": "",
+    "body": []
+  },
+  {
+    "slug": "vzroslye-i-deti-postradali-pri-pozhare-v-restorane-v-czentre-moskvy",
+    "link": "https://minsknews.by/vzroslye-i-deti-postradali-pri-pozhare-v-restorane-v-czentre-moskvy/",
+    "ru": "Взрослые и дети пострадали при пожаре в ресторане в центре Москвы",
+    "cat": "news",
+    "isodate": "Sat, 19 Dec 2026 13:26:39 +0000",
+    "beijing": "2026-12-19 21:26",
+    "zh": "莫斯科市中心一家餐厅发生火灾，成人和儿童受伤",
+    "sum": "",
+    "body": []
+  },
+  {
+    "slug": "akrobat-a-ne-terminator-robot-t800-sdelal-trojnoe-salto",
+    "link": "https://minsknews.by/akrobat-a-ne-terminator-robot-t800-sdelal-trojnoe-salto/",
+    "ru": "Акробат, а не терминатор: робот Т800 сделал тройное сальто",
+    "cat": "news",
+    "isodate": "Sat, 19 Dec 2026 13:01:11 +0000",
+    "beijing": "2026-12-19 21:01",
+    "zh": "杂技演员，不是终结者：T800机器人翻了三个筋斗",
+    "sum": "",
+    "body": []
+  },
+  {
+    "slug": "prazdnik-na-kazhdyj-den-pochemu-19-dekabrya-ne-zarekaemsya-ot-sumy-i-ne-skladyvaem-palczy-",
+    "link": "https://minsknews.by/prazdnik-na-kazhdyj-den-pochemu-19-dekabrya-ne-zarekaemsya-ot-sumy-i-ne-skladyvaem-palczy-na-udachu/",
+    "ru": "ПРАЗДНИК НА КАЖДЫЙ ДЕНЬ. Почему 19 декабря не зарекаемся от сумы и не складываем пальцы на удачу",
+    "cat": "event",
+    "isodate": "Sat, 19 Dec 2026 12:55:58 +0000",
+    "beijing": "2026-12-19 20:55",
+    "zh": "每天都有假期。为什么在 12 月 19 日我们不发誓放弃金钱并祈祷好运",
+    "sum": "",
+    "body": [
+      "世界上有多少人生活在贫困线以下，谁发明了油毡，橡树能否常青？详细信息见明斯克通讯社记者的材料。",
+      "20 世纪末，全球约四分之一的人口（约 15 亿）生活在极端贫困线以下。这一全球性问题需要采取大规模行动。 1995 年，联合国通过了多项计划，为现代全球应对这一问题奠定了基础，12 月 19 日成为国际扶贫日。",
+      "照片 https://www.pexels.com/ru-ru/",
+      "联合国将贫困视为“长期被迫缺乏实现满意生活方式所需资源的状态”。 2000年，该组织根据《千年宣言》制定了“千年发展目标”，第一点就是消除赤贫和饥饿。目标是到 2015 年将规模缩小一半。",
+      "2022年底联合国报告指出，全球有6.7亿人处于贫困之中，到2030年贫困人口将减少至5.75亿。根据最新的 2025 年报告，世界人口的 10%（约 8.26 亿人）生活在极端贫困中，而到 2030 年，考虑到世界人口的增长，这一数字将下降至 9%，即约 750-7.7 亿人。",
+      "让我们补充一点，贫困不仅意味着缺乏金钱，还意味着缺乏体面的工作、舒适的住房以及获得良好教育和医疗保健的机会。除了旨在帮助有需要的人的国家和国际计划外，各种慈善组织以及私人也为他们提供帮助。今天，每个人都可以做一件好事。",
+      "英国发明家弗雷德里克·爱德华·沃尔顿 (Frederick Edward Walton) 于 1863 年 12 月 19 日获得了一项生产利诺辛地板的改进方法的专利。这个日子作为油毡的生日已经被庆祝了一个半世纪。新产品的工业化生产始于1866年，距今整整160年。",
+      "“linoleum”这个名字来自两个拉丁词：linum - 亚麻、线或亚麻织物，oleum - 橄榄油或植物油。这些是生产这种地板覆盖物的主要成分——作为基础的织物和用于浸渍以增加成品材料的强度并增强其防护性能的油。",
+      "经过多年的使用，这种涂层已证明其耐用、坚固，同时非常易于安装且易于维护。尽管如今有许多竞争对手，油毡并不急于退出舞台。只要看看任何建筑超市就可以看到这一点。如今，油毡具有不同的基材（织物、黄麻、毛毡等）、厚度、图案并继续被广泛使用。",
+      "如果你还没有买圣诞树的话，12 月 19 日是终于买圣诞树的好日子，因为日历上写着长青寻找日。请记住，只有当您选择一棵放在有土壤的浴缸中的树而不是砍伐的树时，您的美丽才能真正保持不褪色。",
+      "常绿树种包括全年不脱落树冠的树种，而落叶树种则在寒冷季节变得完全裸露。当然，这些树木也会逐渐更新其外观，但它们不是同时进行的，而是在十二个月的时间内分阶段进行。",
+      "许多人只将此类作物与针叶树联系在一起，尽管在自然界中还有来自十多个科的植物区系的许多其他代表。其中甚至还有棕榈树和橡树。顺便说一句，并非所有针叶树都全年保留针叶 - 让我们记住，例如落叶松（在落叶树中，我们可以注意到落叶小檗）。",
+      "这个不寻常的假期可以在公园里散步，在那里你一定会发现一年四季绿树成荫，或者更好的是，去植物园看看它的温室，那里有很多这样的异国标本。",
+      "不同连接的手指在不同的文化中有自己的含义。例如，斯拉夫人长期以来一直滚动“figa”来保护自己免受邪灵、邪眼和诅咒的伤害。如今，这种通常被称为“kukish”的手势被认为是猥亵的。然而，许多人继续将其作为护身符，将双手藏在口袋里。",
+      "在 12 月 19 日庆祝的“手指交叉日”，值得记住的是，必须非常小心地使用此类标志。例如，美国人、俄罗斯人和许多白俄罗斯人都会用食指和拇指围成一个圆圈来表示“好的”，以表示同意和祝愿取得成功。但在法国和比利时，这种手势可以被认为是“你完全是零”，而在土耳其、希腊和许多拉丁美洲国家，这会被视为一种非常粗鲁的侮辱。",
+      "俄罗斯教会分裂为旧信徒派和东正教，也导致信徒们开始以不同的方式画十字架。 1650 年代改革的发起人尼康宗主教的追随者使用了三个手指，而长期传统的追随者则使用了两个手指。",
+      "欧洲人和我们中的一些人效仿他们，交叉食指和中指“祈求好运”。但即使是这种非常真诚的姿态也不能在任何地方都使用。",
+      "祝大家好运！ （我把手指藏在背后。）"
+    ],
+    "images": [
+      "../imgs/prazdnik-na-kazhdyj-den-pochemu-19-dekabrya-ne-zarekaemsya-ot-sumy-i-ne-skladyvaem-palczy-/img1.jpg",
+      "../imgs/prazdnik-na-kazhdyj-den-pochemu-19-dekabrya-ne-zarekaemsya-ot-sumy-i-ne-skladyvaem-palczy-/img2.png",
+      "../imgs/prazdnik-na-kazhdyj-den-pochemu-19-dekabrya-ne-zarekaemsya-ot-sumy-i-ne-skladyvaem-palczy-/img3.jpg"
+    ],
+    "image_srcs": [
+      "https://minsknews.by/wp-content/uploads/2026/08/444-1.avif",
+      "https://minsknews.by/wp-content/uploads/2026/12/snimok-ekrana-2026-12-19-183946.png",
+      "https://minsknews.by/wp-content/uploads/2025/12/2025-12-20-torgovlya-elochnyj-bazar-malinovskaya28-kopiya.jpg"
+    ]
+  },
+  {
+    "slug": "czena-polnomochij-v-kakih-sferah-chashhe-vsego-sovershayutsya-sluzhebnye-prestupleniya-i-k",
+    "link": "https://minsknews.by/czena-polnomochij-v-kakih-sferah-chashhe-vsego-sovershayutsya-sluzhebnye-prestupleniya-i-kak-nakazyvayut-vinovnyh/",
+    "ru": "Цена полномочий: в каких сферах чаще всего совершаются служебные преступления и как наказывают виновных",
+    "cat": "news",
+    "isodate": "Sat, 19 Dec 2026 12:37:29 +0000",
+    "beijing": "2026-12-19 20:37",
+    "zh": "权威的代价：白领犯罪最常发生在哪些领域？肇事者如何受到惩罚？",
+    "sum": "",
+    "body": []
+  },
+  {
+    "slug": "byvshaya-kollega-i-molodoj-chelovek-bez-sprosa-oformili-mikrozajmy-na-dvoih-minchan",
+    "link": "https://minsknews.by/byvshaya-kollega-i-molodoj-chelovek-bez-sprosa-oformili-mikrozajmy-na-dvoih-minchan/",
+    "ru": "Бывшая коллега и молодой человек без спроса оформили микрозаймы на двоих минчан",
+    "cat": "news",
+    "isodate": "Sat, 19 Dec 2026 12:21:17 +0000",
+    "beijing": "2026-12-19 20:21",
+    "zh": "一名前同事和一名年轻人在未经询问的情况下为两名明斯克居民发放了小额贷款",
+    "sum": "",
+    "body": []
+  },
+  {
+    "slug": "nazvany-osnovnye-moshennicheskie-shemy-naczelennye-na-detej",
+    "link": "https://minsknews.by/nazvany-osnovnye-moshennicheskie-shemy-naczelennye-na-detej/",
+    "ru": "Названы основные мошеннические схемы, нацеленные на детей",
+    "cat": "news",
+    "isodate": "Sat, 19 Dec 2026 12:00:42 +0000",
+    "beijing": "2026-12-19 20:00",
+    "zh": "针对儿童的主要欺诈计划被命名为",
+    "sum": "",
+    "body": []
+  },
+  {
+    "slug": "girlyanda-na-fasade-i-nehvatka-skameek-s-kakimi-eshhe-voprosami-obrashhalis-na-pryamuyu-li",
+    "link": "https://minsknews.by/girlyanda-na-fasade-i-nehvatka-skameek-s-kakimi-eshhe-voprosami-obrashhalis-na-pryamuyu-liniyu-v-moskovskom/",
+    "ru": "Гирлянда на фасаде и нехватка скамеек: с какими еще вопросами обращались на прямую линию в Московском",
+    "cat": "news",
+    "isodate": "Sat, 19 Dec 2026 11:40:49 +0000",
+    "beijing": "2026-12-19 19:40",
+    "zh": "正面有花环，缺乏长凳：莫斯科夫斯基的直达电话还提出了哪些其他问题",
+    "sum": "",
+    "body": []
+  },
+  {
+    "slug": "v-czentralnom-rajone-uborshhicza-pohitila-u-pensionera-valyutu-na-summu-svyshe-3-tys-byn",
+    "link": "https://minsknews.by/v-czentralnom-rajone-uborshhicza-pohitila-u-pensionera-valyutu-na-summu-svyshe-3-tys-byn/",
+    "ru": "В Центральном районе уборщица похитила у пенсионера валюту на сумму свыше 3 тыс. BYN",
+    "cat": "news",
+    "isodate": "Sat, 19 Dec 2026 11:17:10 +0000",
+    "beijing": "2026-12-19 19:17",
+    "zh": "在中部地区，一名清洁工从一名养老金领取者那里偷走了价值 3000 多巴布亚新元的货币",
+    "sum": "",
+    "body": []
+  },
+  {
+    "slug": "podarki-malenkim-geroyam-skazochnyj-desant-vysadilsya-v-czentre-detskoj-onkologii",
+    "link": "https://minsknews.by/podarki-malenkim-geroyam-skazochnyj-desant-vysadilsya-v-czentre-detskoj-onkologii/",
+    "ru": "Волшебство вопреки болезни: маленьким пациентам центра детской онкологии устроили новогодний праздник",
+    "cat": "event",
+    "isodate": "Sat, 19 Dec 2026 11:00:28 +0000",
+    "beijing": "2026-12-19 19:00",
+    "zh": "带病神奇：儿科肿瘤中心小患者过新年联欢会",
+    "sum": "",
+    "body": [
+      "据明斯克通讯社记者报道，新年假期于 12 月 19 日在共和国儿科肿瘤学、血液学和免疫学科学与实践中心举行。",
+      "四岁的克苏莎几乎一生都在与白血病作斗争：她在一岁零七个月大时被诊断出这种疾病。",
+      "“直到最近，我还希望这不是白血病，但奇迹并没有发生，”她的母亲尤利娅·季什克维奇 (Yulia Tishkevich) 说。 — 我们已经接受治疗三年了。我们目前正在接受化疗。当然，药物是有效果的：克苏莎停止了行走，不再说话，但是，像所有孩子一样，她喜欢礼物。",
+      "创意协会的代表为年轻患者组织了一次假期。没有弗罗斯特父亲和雪姑娘。没有一个孩子无人看管——总共送出了169份有针对性的礼物。",
+      "抗议参与者尤里·阿帕纳西克 (Yuri Apanasik) 表示：“对我来说，与那些每天都与以前相似、充满静脉注射和手术的人保持密切关系很重要。我和我的女儿一起经历了这一过程：一年半的挣扎，但我们无法应对。” — 穿上圣诞老人服装，让某人的梦想成真，我讲述着自己的故事，并钦佩这些小英雄。",
+      "白俄罗斯电影摄影师联盟、白俄罗斯作家联盟、白俄罗斯新闻工作者联盟以及国民议会众议院代表和志愿者参加了此次行动。",
+      "— 在亚历山大·卢卡申科总统的倡议下，“我们的孩子”慈善活动已在该国举办了 30 多年。明斯克通讯社社长、白俄罗斯记者联盟非政府组织董事会主席安德烈·克里沃舍夫指出，正如国家元首指出的那样，没有别人的孩子，所以今天创意界的代表、代表、志愿者参加了关爱和善意的马拉松比赛，并为孩子们组织了一个假期。 — 在肿瘤中心接受治疗的孩子们都是小英雄。他们每天都与疾病作斗争，与父母和医生一起创造真正的奇迹。",
+      "他祝愿孩子们能够战胜疾病，并感谢参与该倡议的赞助商和赞助人。",
+      "独联体国家电影摄影师联盟理事会主席叶夫根尼·阿伦达列维奇表示，新年是创造奇迹、取得新成就的一年。他还表示，相信这一优良传统将在未来继续发扬光大。",
+      "童话般的圣诞老人降落也可以透过中心房间的窗户看到。这样，那些不被允许离开场地的女孩和男孩就得到了祝贺。",
+      "“一位善良的巫师带着一袋礼物给孩子们带来了欢乐和微笑，”工业登山者亚历山大·内姆科维奇说。 “与一群志同道合的人一起，我们以这种方式向孩子们表示祝贺已有大约十年了。”每次看到孩子们的情绪，我们就会明白，这是无法与任何事物进行比较的。",
+      "伊丽莎白·戴维多夫斯卡娅摄"
+    ],
+    "images": [
+      "../imgs/podarki-malenkim-geroyam-skazochnyj-desant-vysadilsya-v-czentre-detskoj-onkologii/img1.jpg",
+      "../imgs/podarki-malenkim-geroyam-skazochnyj-desant-vysadilsya-v-czentre-detskoj-onkologii/img2.jpg",
+      "../imgs/podarki-malenkim-geroyam-skazochnyj-desant-vysadilsya-v-czentre-detskoj-onkologii/img3.jpg",
+      "../imgs/podarki-malenkim-geroyam-skazochnyj-desant-vysadilsya-v-czentre-detskoj-onkologii/img4.jpg",
+      "../imgs/podarki-malenkim-geroyam-skazochnyj-desant-vysadilsya-v-czentre-detskoj-onkologii/img5.jpg",
+      "../imgs/podarki-malenkim-geroyam-skazochnyj-desant-vysadilsya-v-czentre-detskoj-onkologii/img6.jpg"
+    ],
+    "image_srcs": [
+      "https://minsknews.by/wp-content/uploads/2026/12/cr3_0235-kopiya.jpg",
+      "https://minsknews.by/wp-content/uploads/2026/12/cr3_0458-kopiya.jpg",
+      "https://minsknews.by/wp-content/uploads/2026/12/cr3_0326-kopiya.jpg",
+      "https://minsknews.by/wp-content/uploads/2026/12/cr3_0356-kopiya.jpg",
+      "https://minsknews.by/wp-content/uploads/2026/12/cr3_0413-kopiya.jpg",
+      "https://minsknews.by/wp-content/uploads/2026/12/cr3_0735-kopiya.jpg"
+    ]
+  },
+  {
+    "slug": "gosavtoinspekcziya-usilit-kontrol-na-dorogah-v-vyhodnye",
+    "link": "https://minsknews.by/gosavtoinspekcziya-usilit-kontrol-na-dorogah-v-vyhodnye/",
+    "ru": "Госавтоинспекция усилит контроль на дорогах в выходные",
+    "cat": "news",
+    "isodate": "Sat, 19 Dec 2026 10:43:45 +0000",
+    "beijing": "2026-12-19 18:43",
+    "zh": "国家交通督察局本周末将加强道路管控",
+    "sum": "",
+    "body": []
+  },
+  {
+    "slug": "minchanin-otmetil-sovershennoletie-slomav-shlagbaum-na-parkinge",
+    "link": "https://minsknews.by/minchanin-otmetil-sovershennoletie-slomav-shlagbaum-na-parkinge/",
+    "ru": "Минчанин отметил совершеннолетие, сломав шлагбаум на паркинге",
+    "cat": "news",
+    "isodate": "Sat, 19 Dec 2026 10:32:41 +0000",
+    "beijing": "2026-12-19 18:32",
+    "zh": "一名明斯克居民打破停车屏障庆祝自己的成年",
+    "sum": "",
+    "body": []
+  },
+  {
+    "slug": "ot-filosofskoj-summy-do-realnogo-sroka-chto-grozit-za-nezakonnuyu-lovlyu-rakov-i-tolstolob",
+    "link": "https://minsknews.by/ot-filosofskoj-summy-do-realnogo-sroka-chto-grozit-za-nezakonnuyu-lovlyu-rakov-i-tolstolobikov/",
+    "ru": "От «философской» суммы до реального срока: что грозит за незаконную ловлю раков и толстолобиков",
+    "cat": "news",
+    "isodate": "Sat, 19 Dec 2026 10:00:35 +0000",
+    "beijing": "2026-12-19 18:00",
+    "zh": "从“哲学”量到实实在在的一句话：非法捕捞小龙虾、鲢鱼会受到什么处罚",
+    "sum": "",
+    "body": []
+  },
+  {
+    "slug": "italyanka-v-alzhire-chem-udivit-rozhdestvenskij-opernyj-forum-2",
+    "link": "https://minsknews.by/italyanka-v-alzhire-chem-udivit-rozhdestvenskij-opernyj-forum-2/",
+    "ru": "«Итальянка в Алжире»: чем удивит Рождественский оперный форум",
+    "cat": "event",
+    "isodate": "Sat, 19 Dec 2026 09:45:54 +0000",
+    "beijing": "2026-12-19 17:45",
+    "zh": "“阿尔及利亚的意大利语”：圣诞歌剧论坛将带来什么惊喜",
+    "sum": "",
+    "body": [],
+    "images": [],
+    "image_srcs": []
+  },
+  {
+    "slug": "dve-legkovushki-stolknulis-na-pr-nezavisimosti-4",
+    "link": "https://minsknews.by/dve-legkovushki-stolknulis-na-pr-nezavisimosti-4/",
+    "ru": "Две легковушки столкнулись на пр. Независимости",
+    "cat": "news",
+    "isodate": "Sat, 19 Dec 2026 09:29:23 +0000",
+    "beijing": "2026-12-19 17:29",
+    "zh": "独立大道两车相撞",
+    "sum": "",
+    "body": []
+  },
+  {
+    "slug": "sotrudniki-mchs-spasli-muzhchinu-pri-pozhare-na-ul-zhilunovicha",
+    "link": "https://minsknews.by/sotrudniki-mchs-spasli-muzhchinu-pri-pozhare-na-ul-zhilunovicha/",
+    "ru": "Сотрудники МЧС спасли мужчину при пожаре на ул. Жилуновича",
+    "cat": "news",
+    "isodate": "Sat, 19 Dec 2026 09:00:58 +0000",
+    "beijing": "2026-12-19 17:00",
+    "zh": "紧急情况部员工在街上从火灾中救出了一名男子。日卢诺维奇",
+    "sum": "",
+    "body": []
+  },
+  {
+    "slug": "minchanka-odolela-pribuzhe-i-zavoevala-kubok-belarusi-po-volejbolu",
+    "link": "https://minsknews.by/minchanka-odolela-pribuzhe-i-zavoevala-kubok-belarusi-po-volejbolu/",
+    "ru": "«Минчанка» одолела «Прибужье» и завоевала Кубок Беларуси по волейболу",
+    "cat": "news",
+    "isodate": "Sat, 19 Dec 2026 08:46:31 +0000",
+    "beijing": "2026-12-19 16:46",
+    "zh": "“明斯克”击败“普里布日”夺得白俄罗斯排球杯冠军",
+    "sum": "",
+    "body": []
+  },
+  {
+    "slug": "glava-minenergo-rost-chisla-elektromobilej-v-dva-raza-ozhidaetsya-v-belarusi-po-itogam-202",
+    "link": "https://minsknews.by/glava-minenergo-rost-chisla-elektromobilej-v-dva-raza-ozhidaetsya-v-belarusi-po-itogam-2026-goda/",
+    "ru": "Глава Минэнерго: рост числа электромобилей в два раза ожидается в Беларуси по итогам 2026 года",
+    "cat": "news",
+    "isodate": "Sat, 19 Dec 2026 08:31:14 +0000",
+    "beijing": "2026-12-19 16:31",
+    "zh": "能源部部长：预计到2026年底白俄罗斯电动汽车数量将翻一番",
+    "sum": "",
+    "body": []
+  },
+  {
+    "slug": "pust-mama-pridet-kak-zhivut-siroty-detdome-kvartirnogo-tipa",
+    "link": "https://minsknews.by/pust-mama-pridet-kak-zhivut-siroty-detdome-kvartirnogo-tipa/",
+    "ru": "Пусть мама придет: как живут сироты в детдоме квартирного типа",
+    "cat": "news",
+    "isodate": "Sat, 19 Dec 2026 08:05:23 +0000",
+    "beijing": "2026-12-19 16:05",
+    "zh": "让妈妈来：公寓式孤儿院的孤儿们是怎样生活的",
+    "sum": "",
+    "body": []
+  },
+  {
+    "slug": "pyanyj-muzh-ugrozhal-ubit-i-izbival-pri-detyah-minchanka-sprygnula-s-balkona",
+    "link": "https://minsknews.by/pyanyj-muzh-ugrozhal-ubit-i-izbival-pri-detyah-minchanka-sprygnula-s-balkona/",
+    "ru": "Пьяный муж угрожал убить и избивал при детях — минчанка спрыгнула с балкона",
+    "cat": "news",
+    "isodate": "Sat, 19 Dec 2026 07:52:24 +0000",
+    "beijing": "2026-12-19 15:52",
+    "zh": "醉酒丈夫在孩子面前威胁要杀人和殴打——明斯克女子从阳台跳下",
+    "sum": "",
+    "body": []
+  },
+  {
+    "slug": "v-milicziyu-postupilo-svyshe-500-soobshhenij-o-zvonkah-aferistov-tolko-za-sutki",
+    "link": "https://minsknews.by/v-milicziyu-postupilo-svyshe-500-soobshhenij-o-zvonkah-aferistov-tolko-za-sutki/",
+    "ru": "В милицию поступило свыше 500 сообщений о звонках аферистов только за сутки",
+    "cat": "news",
+    "isodate": "Sat, 19 Dec 2026 07:43:22 +0000",
+    "beijing": "2026-12-19 15:43",
+    "zh": "警方仅一天就接到500多起诈骗电话举报",
+    "sum": "",
+    "body": []
+  },
+  {
+    "slug": "pod-sofitami-kak-otprazdnovali-den-belorusskogo-kino-v-minske",
+    "link": "https://minsknews.by/pod-sofitami-kak-otprazdnovali-den-belorusskogo-kino-v-minske/",
+    "ru": "Под софитами: как отпраздновали День белорусского кино в Минске",
+    "cat": "event",
+    "isodate": "Sat, 19 Dec 2026 07:28:22 +0000",
+    "beijing": "2026-12-19 15:28",
+    "zh": "聚光灯下：明斯克如何庆祝白俄罗斯电影日",
+    "sum": "",
+    "body": [],
+    "images": [],
+    "image_srcs": []
+  },
+  {
+    "slug": "kak-razvedki-prospali-smert-kim-chen-ira-i-dlya-chego-budili-mastroyanni-etot-den-v-istori",
+    "link": "https://minsknews.by/kak-razvedki-prospali-smert-kim-chen-ira-i-dlya-chego-budili-mastroyanni-etot-den-v-istorii-19-dekabrya/",
+    "ru": "Как разведки проспали смерть Ким Чен Ира, и для чего будили Мастроянни. Этот день в истории: 19 декабря",
+    "cat": "news",
+    "isodate": "Sat, 19 Dec 2026 06:56:02 +0000",
+    "beijing": "2026-12-19 14:56",
+    "zh": "情报机构如何在金正日去世期间沉睡，以及为何唤醒马斯楚安尼。历史上的今天：12月19日",
+    "sum": "",
+    "body": []
+  },
+  {
+    "slug": "selskohozyajstvennye-yarmarki-rabotayut-v-stolicze-19-i-20-dekabrya",
+    "link": "https://minsknews.by/selskohozyajstvennye-yarmarki-rabotayut-v-stolicze-19-i-20-dekabrya/",
+    "ru": "Сельскохозяйственные ярмарки работают в столице 19 и 20 декабря",
+    "cat": "event",
+    "isodate": "Sat, 19 Dec 2026 06:33:15 +0000",
+    "beijing": "2026-12-19 14:33",
+    "zh": "12月19日至20日首都举办农博会",
+    "sum": "",
+    "body": [],
+    "images": [],
+    "image_srcs": []
+  },
+  {
+    "slug": "bolshe-prostranstva-dlya-biznesa-menshe-czena-za-metr-novaya-akcziya-v-minsk-mire",
+    "link": "https://minsknews.by/bolshe-prostranstva-dlya-biznesa-menshe-czena-za-metr-novaya-akcziya-v-minsk-mire/",
+    "ru": "Больше пространства для бизнеса — меньше цена за метр! Новая акция в «Минск-Мире»",
+    "cat": "news",
+    "isodate": "Sat, 19 Dec 2026 06:30:08 +0000",
+    "beijing": "2026-12-19 14:30",
+    "zh": "更多的商业空间 - 每米价格更低！ “明斯克世界”新促销活动",
+    "sum": "",
+    "body": []
+  },
+  {
+    "slug": "v-minske-v-chetvertyj-raz-budut-sudit-lyubitelya-pyanoj-ezdy-za-rulem",
+    "link": "https://minsknews.by/v-minske-v-chetvertyj-raz-budut-sudit-lyubitelya-pyanoj-ezdy-za-rulem/",
+    "ru": "В Минске в четвертый раз будут судить любителя пьяной езды за рулем",
+    "cat": "news",
+    "isodate": "Sat, 19 Dec 2026 06:13:01 +0000",
+    "beijing": "2026-12-19 14:13",
+    "zh": "醉酒司机将在明斯克第四次受审",
+    "sum": "",
+    "body": []
+  },
+  {
+    "slug": "ded-moroz-odobryaet-lovite-podborku-idej-podarkov-ot-a1",
+    "link": "https://minsknews.by/ded-moroz-odobryaet-lovite-podborku-idej-podarkov-ot-a1/",
+    "ru": "Дед Мороз одобряет: ловите подборку идей подарков от А1",
+    "cat": "news",
+    "isodate": "Sat, 19 Dec 2026 06:05:57 +0000",
+    "beijing": "2026-12-19 14:05",
+    "zh": "圣诞老人认可：从 A1 精选礼物创意",
+    "sum": "",
+    "body": []
+  },
+  {
+    "slug": "pryamye-linii-rajonnyh-administraczij-prohodyat-v-minske-19-dekabrya",
+    "link": "https://minsknews.by/pryamye-linii-rajonnyh-administraczij-prohodyat-v-minske-19-dekabrya/",
+    "ru": "Прямые линии районных администраций проходят в Минске 19 декабря",
+    "cat": "news",
+    "isodate": "Sat, 19 Dec 2026 06:00:59 +0000",
+    "beijing": "2026-12-19 14:00",
+    "zh": "12 月 19 日在明斯克举行地区行政直达会议",
+    "sum": "",
+    "body": []
+  },
+  {
+    "slug": "goryachie-napitki-podarki-i-igry-v-minske-na-odin-den-otkroetsya-fabrika-chudes",
+    "link": "https://minsknews.by/goryachie-napitki-podarki-i-igry-v-minske-na-odin-den-otkroetsya-fabrika-chudes/",
+    "ru": "Горячие напитки, подарки и игры: в Минске на один день откроется «Фабрика чудес»",
+    "cat": "news",
+    "isodate": "Sat, 19 Dec 2026 06:00:42 +0000",
+    "beijing": "2026-12-19 14:00",
+    "zh": "热饮、礼物和游戏：“奇迹工厂”将在明斯克开放一天",
+    "sum": "",
+    "body": []
+  },
+  {
+    "slug": "kalyadny-kirmash-razvernetsya-u-dvorcza-sporta-19-20-dekabrya",
+    "link": "https://minsknews.by/kalyadny-kirmash-razvernetsya-u-dvorcza-sporta-19-20-dekabrya/",
+    "ru": "«Калядны кiрмаш» развернется у Дворца спорта 19–20 декабря",
+    "cat": "news",
+    "isodate": "Sat, 19 Dec 2026 05:48:31 +0000",
+    "beijing": "2026-12-19 13:48",
+    "zh": "“Kaladny Kirmash”将于 12 月 19 日至 20 日在体育宫举行",
+    "sum": "",
+    "body": []
+  },
+  {
+    "slug": "masshtabnaya-ekspozicziya-dostizhenij-chto-obyazatelno-stoit-uvidet-na-vystavke-moya-belar",
+    "link": "https://minsknews.by/masshtabnaya-ekspozicziya-dostizhenij-chto-obyazatelno-stoit-uvidet-na-vystavke-moya-belarus/",
+    "ru": "Масштабная экспозиция достижений: что обязательно стоит увидеть на выставке «Моя Беларусь»",
+    "cat": "event",
+    "isodate": "Sat, 19 Dec 2026 05:22:30 +0000",
+    "beijing": "2026-12-19 13:22",
+    "zh": "大型成果展览：“我的白俄罗斯”展览绝对值得一看",
+    "sum": "",
+    "body": [],
+    "images": [],
+    "image_srcs": []
+  },
+  {
+    "slug": "snezhnoe-shou-i-konczerty-v-novom-formate-chto-zhdet-minchan-u-dvorcza-sporta-v-dekabre-i-",
+    "link": "https://minsknews.by/snezhnoe-shou-i-konczerty-v-novom-formate-chto-zhdet-minchan-u-dvorcza-sporta-v-dekabre-i-yanvare/",
+    "ru": "Снежное шоу и концерты в новом формате: что ждет минчан у Дворца спорта в декабре и январе",
+    "cat": "event",
+    "isodate": "Sat, 19 Dec 2026 05:00:15 +0000",
+    "beijing": "2026-12-19 13:00",
+    "zh": "新形式的冰雪表演和音乐会：十二月和一月在体育宫等待着明斯克居民的是什么",
+    "sum": "",
+    "body": [],
+    "images": [],
+    "image_srcs": []
+  },
+  {
+    "slug": "gracziya-i-novogodnee-volshebstvo-v-naczionalnoj-shkole-krasoty-proshel-tradiczionnyj-zimn",
+    "link": "https://minsknews.by/gracziya-i-novogodnee-volshebstvo-v-naczionalnoj-shkole-krasoty-proshel-tradiczionnyj-zimnij-bal/",
+    "ru": "Грация и новогоднее волшебство: в Национальной школе красоты прошел традиционный зимний бал",
+    "cat": "news",
+    "isodate": "Fri, 18 Dec 2026 19:20:36 +0000",
+    "beijing": "2026-12-19 03:20",
+    "zh": "恩典与新年魔法：国家美容学校举办传统冬季舞会",
+    "sum": "",
+    "body": []
+  },
+  {
+    "slug": "ottepel-sohranitsya-v-minske-19-dekabrya",
+    "link": "https://minsknews.by/ottepel-sohranitsya-v-minske-19-dekabrya/",
+    "ru": "Оттепель сохранится в Минске 19 декабря",
+    "cat": "news",
+    "isodate": "Fri, 18 Dec 2026 18:59:33 +0000",
+    "beijing": "2026-12-19 02:59",
+    "zh": "明斯克将于 12 月 19 日继续解冻",
+    "sum": "",
+    "body": []
+  },
+  {
+    "slug": "vstrecha-s-dedom-morozom-i-kozlik-vladik-chem-udivit-minskij-zoopark-25-dekabrya",
+    "link": "https://minsknews.by/vstrecha-s-dedom-morozom-i-kozlik-vladik-chem-udivit-minskij-zoopark-25-dekabrya/",
+    "ru": "Встреча с Дедом Морозом и козлик Владик. Чем удивит Минский зоопарк 25 декабря",
+    "cat": "event",
+    "isodate": "Fri, 18 Dec 2026 18:36:33 +0000",
+    "beijing": "2026-12-19 02:36",
+    "zh": "与圣诞老人和山羊弗拉迪克会面。 12 月 25 日明斯克动物园将带来什么惊喜",
+    "sum": "",
+    "body": [],
+    "images": [],
+    "image_srcs": []
+  },
+  {
+    "slug": "v-minske-zarabotal-onlajn-servis-kuda-mozhno-pozhalovatsya-na-taksi",
+    "link": "https://minsknews.by/v-minske-zarabotal-onlajn-servis-kuda-mozhno-pozhalovatsya-na-taksi/",
+    "ru": "В Минске заработал онлайн-сервис, куда можно пожаловаться на такси",
+    "cat": "news",
+    "isodate": "Fri, 18 Dec 2026 18:23:35 +0000",
+    "beijing": "2026-12-19 02:23",
+    "zh": "明斯克推出了一项在线服务，您可以在这里投诉出租车",
+    "sum": "",
+    "body": []
+  },
+  {
+    "slug": "v-parke-im-m-gorkogo-s-24-dekabrya-nachinaet-rabotu-rezidencziya-deda-moroza",
+    "link": "https://minsknews.by/v-parke-im-m-gorkogo-s-24-dekabrya-nachinaet-rabotu-rezidencziya-deda-moroza/",
+    "ru": "В парке им. М. Горького с 24 декабря начинает работу резиденция Деда Мороза",
+    "cat": "news",
+    "isodate": "Fri, 18 Dec 2026 17:50:03 +0000",
+    "beijing": "2026-12-19 01:50",
+    "zh": "以高尔基故居命名的公园12月24日开始动工",
+    "sum": "",
+    "body": []
+  },
+  {
+    "slug": "belorusskie-boksery-zavoevali-devyat-medalej-na-mezhdunarodnom-turnire-v-tadzhikistane",
+    "link": "https://minsknews.by/belorusskie-boksery-zavoevali-devyat-medalej-na-mezhdunarodnom-turnire-v-tadzhikistane/",
+    "ru": "Белорусские боксеры завоевали девять медалей на международном турнире в Таджикистане",
+    "cat": "event",
+    "isodate": "Fri, 18 Dec 2026 17:22:37 +0000",
+    "beijing": "2026-12-19 01:22",
+    "zh": "白俄罗斯拳击手在塔吉克斯坦国际拳击比赛中获得九枚奖牌",
+    "sum": "",
+    "body": [],
+    "images": [],
+    "image_srcs": []
+  },
+  {
+    "slug": "delegat-vns-sergej-klishevich-s-belarusyu-segodnya-uzhe-nikto-ne-mozhet-razgovarivat-na-ya",
+    "link": "https://minsknews.by/delegat-vns-sergej-klishevich-s-belarusyu-segodnya-uzhe-nikto-ne-mozhet-razgovarivat-na-yazyke-sily/",
+    "ru": "Делегат ВНС Сергей Клишевич: с Беларусью сегодня уже никто не может разговаривать на языке силы",
+    "cat": "news",
+    "isodate": "Fri, 18 Dec 2026 17:04:08 +0000",
+    "beijing": "2026-12-19 01:04",
+    "zh": "越共代表谢尔盖·克里舍维奇：今天没有人可以用武力语言与白俄罗斯对话",
+    "sum": "",
+    "body": []
+  },
+  {
     "slug": "mid-vvedenie-ocherednyh-ogranichenij-dlya-belorusskih-sportsmenov-chrevato-dlya-samogo-es",
     "link": "https://minsknews.by/mid-vvedenie-ocherednyh-ogranichenij-dlya-belorusskih-sportsmenov-chrevato-dlya-samogo-es/",
     "ru": "МИД: введение очередных ограничений для белорусских спортсменов чревато для самого ЕС",
@@ -10236,495 +10847,6 @@
     "zh": "在明斯克，一名养老金领取者偷了一辆无人看管的自行车和车轮",
     "sum": "",
     "body": []
-  },
-  {
-    "slug": "uchastnicza-faktor-by-yuliya-kurganova-golosujte-za-teh-kto-ostanetsya-v-istorii-i-serdcze",
-    "link": "https://minsknews.by/uchastnicza-faktor-by-yuliya-kurganova-golosujte-za-teh-kto-ostanetsya-v-istorii-i-serdcze/",
-    "ru": "Участница «Фактор.BY» Юлия Курганова: голосуйте за тех, кто останется в истории и сердце",
-    "cat": "news",
-    "isodate": "Sat, 05 Dec 2026 16:44:31 +0000",
-    "beijing": "2026-12-06 00:44",
-    "zh": "“Factor.BY”参与者尤利娅·库尔干诺娃：投票给那些将留在历史和心中的人",
-    "sum": "",
-    "body": []
-  },
-  {
-    "slug": "vam-pishet-direktor-kak-moshenniki-obmanyvayut-rabotnikov-ot-imeni-nachalstva-po-sheme-fak",
-    "link": "https://minsknews.by/vam-pishet-direktor-kak-moshenniki-obmanyvayut-rabotnikov-ot-imeni-nachalstva-po-sheme-fake-boss/",
-    "ru": "«Вам пишет директор». Как мошенники обманывают работников от имени начальства по схеме fake boss",
-    "cat": "news",
-    "isodate": "Sat, 05 Dec 2026 16:32:09 +0000",
-    "beijing": "2026-12-06 00:32",
-    "zh": "“导演写信给你。”诈骗者如何利用假老板计划代表老板欺骗员工",
-    "sum": "",
-    "body": []
-  },
-  {
-    "slug": "spektakl-ob-uzniczah-getto-i-aromaticheskij-atlas-minska-predstavili-uchastniki-minskoj-sm",
-    "link": "https://minsknews.by/spektakl-ob-uzniczah-getto-i-aromaticheskij-atlas-minska-predstavili-uchastniki-minskoj-smeny-2026/",
-    "ru": "Спектакль об узницах гетто и ароматический атлас Минска представили участники «Минской смены — 2026»",
-    "cat": "event",
-    "isodate": "Sat, 05 Dec 2026 16:27:36 +0000",
-    "beijing": "2026-12-06 00:27",
-    "zh": "“明斯克转变 - 2026”参与者表演了关于贫民窟囚犯的表演和明斯克芳香地图集",
-    "sum": "",
-    "body": [],
-    "images": [],
-    "image_srcs": []
-  },
-  {
-    "slug": "na-ul-timiryazeva-voditel-popytalsya-sdat-nazad-i-sbil-pensionerku",
-    "link": "https://minsknews.by/na-ul-timiryazeva-voditel-popytalsya-sdat-nazad-i-sbil-pensionerku/",
-    "ru": "На ул. Тимирязева водитель попытался сдать назад и сбил пенсионерку",
-    "cat": "news",
-    "isodate": "Sat, 05 Dec 2026 16:18:04 +0000",
-    "beijing": "2026-12-06 00:18",
-    "zh": "在蒂米里亚泽夫街上，司机试图倒车并撞到了一名养老金领取者",
-    "sum": "",
-    "body": []
-  },
-  {
-    "slug": "uchastnik-faktor-by-artur-medvedev-budem-nemnozhko-davat-roka",
-    "link": "https://minsknews.by/uchastnik-faktor-by-artur-medvedev-budem-nemnozhko-davat-roka/",
-    "ru": "Участник «Фактор.BY» Артур Медведев: будем немножко давать рока",
-    "cat": "news",
-    "isodate": "Sat, 05 Dec 2026 16:10:00 +0000",
-    "beijing": "2026-12-06 00:10",
-    "zh": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-    "sum": "",
-    "body": [
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE"
-    ],
-    "images": [
-      "../imgs/uchastnik-faktor-by-artur-medvedev-budem-nemnozhko-davat-roka/img1.jpg",
-      "../imgs/uchastnik-faktor-by-artur-medvedev-budem-nemnozhko-davat-roka/img2.jpg",
-      "../imgs/uchastnik-faktor-by-artur-medvedev-budem-nemnozhko-davat-roka/img3.jpg",
-      "../imgs/uchastnik-faktor-by-artur-medvedev-budem-nemnozhko-davat-roka/img4.jpg",
-      "../imgs/uchastnik-faktor-by-artur-medvedev-budem-nemnozhko-davat-roka/img5.jpg",
-      "../imgs/uchastnik-faktor-by-artur-medvedev-budem-nemnozhko-davat-roka/img6.jpg"
-    ],
-    "image_srcs": [
-      "https://minsknews.by/wp-content/uploads/2026/12/2026-12-04-raznoe-pervyj-pryamoj-efir-faktorby-shabala-11-kopiya.jpg",
-      "https://minsknews.by/wp-content/uploads/2026/12/2026-12-04-raznoe-pervyj-pryamoj-efir-faktorby-shabala-116-kopiya.jpg",
-      "https://minsknews.by/wp-content/uploads/2026/12/2026-12-04-raznoe-pervyj-pryamoj-efir-faktorby-shabala-118-kopiya.jpg",
-      "https://minsknews.by/wp-content/uploads/2026/12/2026-12-04-raznoe-pervyj-pryamoj-efir-faktorby-shabala-122-kopiya.jpg",
-      "https://minsknews.by/wp-content/uploads/2026/12/2026-12-04-raznoe-pervyj-pryamoj-efir-faktorby-shabala-127-kopiya.jpg",
-      "https://minsknews.by/wp-content/uploads/2026/12/2026-12-04-raznoe-pervyj-pryamoj-efir-faktorby-shabala-124-kopiya.jpg"
-    ]
-  },
-  {
-    "slug": "v-minske-budut-sudit-inostrancza-rabotavshego-na-narkomarket",
-    "link": "https://minsknews.by/v-minske-budut-sudit-inostrancza-rabotavshego-na-narkomarket/",
-    "ru": "В Минске будут судить иностранца, работавшего на наркомаркет",
-    "cat": "news",
-    "isodate": "Sat, 05 Dec 2026 15:56:53 +0000",
-    "beijing": "2026-12-05 23:56",
-    "zh": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-    "sum": "",
-    "body": [
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS",
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE"
-    ],
-    "images": [
-      "../imgs/v-minske-budut-sudit-inostrancza-rabotavshego-na-narkomarket/img1.jpg"
-    ],
-    "image_srcs": [
-      "https://minsknews.by/wp-content/uploads/2025/12/1dx_0044-kopiya-768x512.jpg"
-    ]
-  },
-  {
-    "slug": "marafon-prizvanie-spasat-zavershilsya-v-minske-okolo-120-shkolnikov-poprobovali-sebya-v-ro",
-    "link": "https://minsknews.by/marafon-prizvanie-spasat-zavershilsya-v-minske-okolo-120-shkolnikov-poprobovali-sebya-v-roli-spasatelya/",
-    "ru": "Марафон «Призвание спасать» завершился в Минске — около 120 школьников попробовали себя в роли спасателя",
-    "cat": "news",
-    "isodate": "Sat, 05 Dec 2026 15:40:30 +0000",
-    "beijing": "2026-12-05 23:40",
-    "zh": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-    "sum": "",
-    "body": [
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE"
-    ],
-    "images": [
-      "../imgs/marafon-prizvanie-spasat-zavershilsya-v-minske-okolo-120-shkolnikov-poprobovali-sebya-v-ro/img1.jpg",
-      "../imgs/marafon-prizvanie-spasat-zavershilsya-v-minske-okolo-120-shkolnikov-poprobovali-sebya-v-ro/img2.jpg",
-      "../imgs/marafon-prizvanie-spasat-zavershilsya-v-minske-okolo-120-shkolnikov-poprobovali-sebya-v-ro/img3.jpg",
-      "../imgs/marafon-prizvanie-spasat-zavershilsya-v-minske-okolo-120-shkolnikov-poprobovali-sebya-v-ro/img4.jpg",
-      "../imgs/marafon-prizvanie-spasat-zavershilsya-v-minske-okolo-120-shkolnikov-poprobovali-sebya-v-ro/img5.jpg",
-      "../imgs/marafon-prizvanie-spasat-zavershilsya-v-minske-okolo-120-shkolnikov-poprobovali-sebya-v-ro/img6.jpg"
-    ],
-    "image_srcs": [
-      "https://minsknews.by/wp-content/uploads/2026/12/000023_1796479976_814181_big.jpg",
-      "https://minsknews.by/wp-content/uploads/2026/12/bq1cysgrarpndndatgaof_result.jpg",
-      "https://minsknews.by/wp-content/uploads/2026/12/bjedhdhkfyxt6y2naly_0_result.jpg",
-      "https://minsknews.by/wp-content/uploads/2026/12/c_e0ghzgvjtslkk5fwpdw-kopija.jpg",
-      "https://minsknews.by/wp-content/uploads/2026/12/t-5kfqog_sutdmihztj0x_result.jpg",
-      "https://minsknews.by/wp-content/uploads/2026/12/hhptlgthgpavemwybhgh6_result.jpg"
-    ]
-  },
-  {
-    "slug": "arsenal-sohranil-mesto-v-vysshej-lige-chempionata-belarusi-po-futbolu",
-    "link": "https://minsknews.by/arsenal-sohranil-mesto-v-vysshej-lige-chempionata-belarusi-po-futbolu/",
-    "ru": "«Арсенал» сохранил место в Высшей лиге чемпионата Беларуси по футболу",
-    "cat": "news",
-    "isodate": "Sat, 05 Dec 2026 15:24:36 +0000",
-    "beijing": "2026-12-05 23:24",
-    "zh": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-    "sum": "",
-    "body": [
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS",
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE"
-    ],
-    "images": [
-      "../imgs/arsenal-sohranil-mesto-v-vysshej-lige-chempionata-belarusi-po-futbolu/img1.jpg"
-    ],
-    "image_srcs": [
-      "https://minsknews.by/wp-content/uploads/2026/12/arsenal-sluczk-2024.jpg"
-    ]
-  },
-  {
-    "slug": "rossiyanin-upal-s-dereva-na-medvedya-i-otdelalsya-perelomom-ruki",
-    "link": "https://minsknews.by/rossiyanin-upal-s-dereva-na-medvedya-i-otdelalsya-perelomom-ruki/",
-    "ru": "Россиянин упал с дерева на медведя и отделался переломом руки",
-    "cat": "news",
-    "isodate": "Sat, 05 Dec 2026 15:07:33 +0000",
-    "beijing": "2026-12-05 23:07",
-    "zh": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-    "sum": "",
-    "body": [
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE"
-    ],
-    "images": [
-      "../imgs/rossiyanin-upal-s-dereva-na-medvedya-i-otdelalsya-perelomom-ruki/img1.jpg"
-    ],
-    "image_srcs": [
-      "https://minsknews.by/wp-content/uploads/2021/03/animal-1283347_1280-768x509.jpg"
-    ]
-  },
-  {
-    "slug": "geneticheskij-kod-denisa-lavinskogo-vystavka-rabot-hudozhnika-otkrylas-v-minske",
-    "link": "https://minsknews.by/geneticheskij-kod-denisa-lavinskogo-vystavka-rabot-hudozhnika-otkrylas-v-minske/",
-    "ru": "«Генетический код» Дениса Лавинского: выставка работ художника открылась в Минске",
-    "cat": "event",
-    "isodate": "Sat, 05 Dec 2026 14:51:47 +0000",
-    "beijing": "2026-12-05 22:51",
-    "zh": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-    "sum": "",
-    "body": [
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS",
-      "QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS",
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE"
-    ],
-    "images": [
-      "../imgs/geneticheskij-kod-denisa-lavinskogo-vystavka-rabot-hudozhnika-otkrylas-v-minske/img1.jpg",
-      "../imgs/geneticheskij-kod-denisa-lavinskogo-vystavka-rabot-hudozhnika-otkrylas-v-minske/img2.jpg",
-      "../imgs/geneticheskij-kod-denisa-lavinskogo-vystavka-rabot-hudozhnika-otkrylas-v-minske/img3.jpg",
-      "../imgs/geneticheskij-kod-denisa-lavinskogo-vystavka-rabot-hudozhnika-otkrylas-v-minske/img4.jpg",
-      "../imgs/geneticheskij-kod-denisa-lavinskogo-vystavka-rabot-hudozhnika-otkrylas-v-minske/img5.jpg",
-      "../imgs/geneticheskij-kod-denisa-lavinskogo-vystavka-rabot-hudozhnika-otkrylas-v-minske/img6.jpg"
-    ],
-    "image_srcs": [
-      "https://minsknews.by/wp-content/uploads/2026/12/izobrazhenie_viber_2026-12-05_15-06-28-327-kopiya.jpg",
-      "https://minsknews.by/wp-content/uploads/2026/12/bez-imeni-2-kopiya.jpg",
-      "https://minsknews.by/wp-content/uploads/2026/12/izobrazhenie_viber_2026-12-05_15-05-53-343-kopiya.jpg",
-      "https://minsknews.by/wp-content/uploads/2026/12/izobrazhenie_viber_2026-12-05_15-06-19-088-kopiya.jpg",
-      "https://minsknews.by/wp-content/uploads/2026/12/izobrazhenie_viber_2026-12-05_15-06-27-610-kopiya.jpg",
-      "https://minsknews.by/wp-content/uploads/2026/12/izobrazhenie_viber_2026-12-05_15-06-18-941-kopiya.jpg"
-    ]
-  },
-  {
-    "slug": "nastoyashhij-vyzov-dlya-menya-uchastnik-shou-faktor-by-o-vystuplenii-i-vyhode-v-final",
-    "link": "https://minsknews.by/nastoyashhij-vyzov-dlya-menya-uchastnik-shou-faktor-by-o-vystuplenii-i-vyhode-v-final/",
-    "ru": "«Настоящий вызов для меня»: участник шоу «Фактор.BY» — о выступлении и выходе в финал",
-    "cat": "news",
-    "isodate": "Sat, 05 Dec 2026 14:35:13 +0000",
-    "beijing": "2026-12-05 22:35",
-    "zh": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-    "sum": "",
-    "body": [
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE"
-    ],
-    "images": [
-      "../imgs/nastoyashhij-vyzov-dlya-menya-uchastnik-shou-faktor-by-o-vystuplenii-i-vyhode-v-final/img1.jpg",
-      "../imgs/nastoyashhij-vyzov-dlya-menya-uchastnik-shou-faktor-by-o-vystuplenii-i-vyhode-v-final/img2.jpg",
-      "../imgs/nastoyashhij-vyzov-dlya-menya-uchastnik-shou-faktor-by-o-vystuplenii-i-vyhode-v-final/img3.jpg",
-      "../imgs/nastoyashhij-vyzov-dlya-menya-uchastnik-shou-faktor-by-o-vystuplenii-i-vyhode-v-final/img4.jpg",
-      "../imgs/nastoyashhij-vyzov-dlya-menya-uchastnik-shou-faktor-by-o-vystuplenii-i-vyhode-v-final/img5.jpg"
-    ],
-    "image_srcs": [
-      "https://minsknews.by/wp-content/uploads/2026/12/2026-12-04-raznoe-pervyj-pryamoj-efir-faktorby-shabala-3-kopiya.jpg",
-      "https://minsknews.by/wp-content/uploads/2026/12/2026-12-04-raznoe-pervyj-pryamoj-efir-faktorby-shabala-147-kopiya-1.jpg",
-      "https://minsknews.by/wp-content/uploads/2026/12/2026-12-04-raznoe-pervyj-pryamoj-efir-faktorby-shabala-152-kopiya.jpg",
-      "https://minsknews.by/wp-content/uploads/2026/12/2026-12-04-raznoe-pervyj-pryamoj-efir-faktorby-shabala-75-kopiya-1.jpg",
-      "https://minsknews.by/wp-content/uploads/2026/12/2026-12-04-raznoe-pervyj-pryamoj-efir-faktorby-shabala-155-kopiya.jpg"
-    ]
-  },
-  {
-    "slug": "s-zapasom-na-zimu-chto-pokupali-minchane-na-selhozyarmarke-na-bul-traktorostroitelej",
-    "link": "https://minsknews.by/s-zapasom-na-zimu-chto-pokupali-minchane-na-selhozyarmarke-na-bul-traktorostroitelej/",
-    "ru": "С запасом на зиму. Что покупали минчане на сельхозярмарке на бул. Тракторостроителей",
-    "cat": "event",
-    "isodate": "Sat, 05 Dec 2026 14:20:24 +0000",
-    "beijing": "2026-12-05 22:20",
-    "zh": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-    "sum": "",
-    "body": [
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE"
-    ],
-    "images": [
-      "../imgs/s-zapasom-na-zimu-chto-pokupali-minchane-na-selhozyarmarke-na-bul-traktorostroitelej/img1.jpg",
-      "../imgs/s-zapasom-na-zimu-chto-pokupali-minchane-na-selhozyarmarke-na-bul-traktorostroitelej/img2.jpg",
-      "../imgs/s-zapasom-na-zimu-chto-pokupali-minchane-na-selhozyarmarke-na-bul-traktorostroitelej/img3.jpg",
-      "../imgs/s-zapasom-na-zimu-chto-pokupali-minchane-na-selhozyarmarke-na-bul-traktorostroitelej/img4.jpg",
-      "../imgs/s-zapasom-na-zimu-chto-pokupali-minchane-na-selhozyarmarke-na-bul-traktorostroitelej/img5.jpg",
-      "../imgs/s-zapasom-na-zimu-chto-pokupali-minchane-na-selhozyarmarke-na-bul-traktorostroitelej/img6.jpg"
-    ],
-    "image_srcs": [
-      "https://minsknews.by/wp-content/uploads/2026/12/2026-12-05-gorod-bulvar-traktorostroitelej-selskohozyajstvennaya-yarmarka-miczevich-5-kopiya.jpg",
-      "https://minsknews.by/wp-content/uploads/2026/12/2026-12-05-gorod-bulvar-traktorostroitelej-selskohozyajstvennaya-yarmarka-miczevich-3-kopiya.jpg",
-      "https://minsknews.by/wp-content/uploads/2026/12/2026-12-05-gorod-bulvar-traktorostroitelej-selskohozyajstvennaya-yarmarka-miczevich-7-kopiya.jpg",
-      "https://minsknews.by/wp-content/uploads/2026/12/2026-12-05-gorod-bulvar-traktorostroitelej-selskohozyajstvennaya-yarmarka-miczevich-4-kopiya.jpg",
-      "https://minsknews.by/wp-content/uploads/2026/12/2026-12-05-gorod-bulvar-traktorostroitelej-selskohozyajstvennaya-yarmarka-miczevich-6-kopiya.jpg",
-      "https://minsknews.by/wp-content/uploads/2026/12/2026-12-05-gorod-bulvar-traktorostroitelej-selskohozyajstvennaya-yarmarka-miczevich-2-kopiya.jpg"
-    ]
-  },
-  {
-    "slug": "suprugi-inostranczy-sovershili-krazhu-v-minskom-kafe-uznali-prigovor-suda",
-    "link": "https://minsknews.by/suprugi-inostranczy-sovershili-krazhu-v-minskom-kafe-uznali-prigovor-suda/",
-    "ru": "Супруги-иностранцы совершили кражу в минском кафе — узнали приговор суда",
-    "cat": "news",
-    "isodate": "Sat, 05 Dec 2026 14:12:57 +0000",
-    "beijing": "2026-12-05 22:12",
-    "zh": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-    "sum": "",
-    "body": [
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS"
-    ],
-    "images": [
-      "../imgs/suprugi-inostranczy-sovershili-krazhu-v-minskom-kafe-uznali-prigovor-suda/img1.jpg"
-    ],
-    "image_srcs": [
-      "https://minsknews.by/wp-content/uploads/2024/08/izobrazhenie_viber_2024-08-21_11-46-07-407-823x600.jpg"
-    ]
-  },
-  {
-    "slug": "bitkoin-ruhnul-na-10-chto-stoit-za-dekabrskim-obvalom",
-    "link": "https://minsknews.by/bitkoin-ruhnul-na-10-chto-stoit-za-dekabrskim-obvalom/",
-    "ru": "Биткоин рухнул на 10 %: что стоит за декабрьским обвалом",
-    "cat": "news",
-    "isodate": "Sat, 05 Dec 2026 13:56:38 +0000",
-    "beijing": "2026-12-05 21:56",
-    "zh": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-    "sum": "",
-    "body": [
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS",
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS",
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS",
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE"
-    ],
-    "images": [
-      "../imgs/bitkoin-ruhnul-na-10-chto-stoit-za-dekabrskim-obvalom/img1.jpg"
-    ],
-    "image_srcs": [
-      "https://minsknews.by/wp-content/uploads/2023/08/traxer-km6qnrgo0ye-unsplash.jpg"
-    ]
-  },
-  {
-    "slug": "belarus-i-togo-rasshiryayut-sotrudnichestvo-afrikanskoj-strane-peredali-partiyu-selhoztehn",
-    "link": "https://minsknews.by/belarus-i-togo-rasshiryayut-sotrudnichestvo-afrikanskoj-strane-peredali-partiyu-selhoztehniki/",
-    "ru": "Беларусь и Того расширяют сотрудничество: африканской стране передали партию сельхозтехники",
-    "cat": "news",
-    "isodate": "Sat, 05 Dec 2026 13:36:17 +0000",
-    "beijing": "2026-12-05 21:36",
-    "zh": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-    "sum": "",
-    "body": [
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE"
-    ],
-    "images": [
-      "../imgs/belarus-i-togo-rasshiryayut-sotrudnichestvo-afrikanskoj-strane-peredali-partiyu-selhoztehn/img1.png"
-    ],
-    "image_srcs": [
-      "https://minsknews.by/wp-content/uploads/2026/12/izobrazhenie_2026-12-05_162706778-900x511.png"
-    ]
-  },
-  {
-    "slug": "vladimir-gromov-na-faktor-by-mozhet-prijti-lyuboj-kto-chuvstvuet-v-sebe-sily",
-    "link": "https://minsknews.by/vladimir-gromov-na-faktor-by-mozhet-prijti-lyuboj-kto-chuvstvuet-v-sebe-sily/",
-    "ru": "Владимир Громов: на «Фактор.BY» может прийти любой, кто чувствует в себе силы",
-    "cat": "news",
-    "isodate": "Sat, 05 Dec 2026 13:30:42 +0000",
-    "beijing": "2026-12-05 21:30",
-    "zh": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-    "sum": "",
-    "body": [
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE"
-    ],
-    "images": [
-      "../imgs/vladimir-gromov-na-faktor-by-mozhet-prijti-lyuboj-kto-chuvstvuet-v-sebe-sily/img1.jpg",
-      "../imgs/vladimir-gromov-na-faktor-by-mozhet-prijti-lyuboj-kto-chuvstvuet-v-sebe-sily/img2.jpg",
-      "../imgs/vladimir-gromov-na-faktor-by-mozhet-prijti-lyuboj-kto-chuvstvuet-v-sebe-sily/img3.jpg",
-      "../imgs/vladimir-gromov-na-faktor-by-mozhet-prijti-lyuboj-kto-chuvstvuet-v-sebe-sily/img4.jpg",
-      "../imgs/vladimir-gromov-na-faktor-by-mozhet-prijti-lyuboj-kto-chuvstvuet-v-sebe-sily/img5.jpg"
-    ],
-    "image_srcs": [
-      "https://minsknews.by/wp-content/uploads/2026/12/2026-12-04-raznoe-pervyj-pryamoj-efir-faktorby-shabala-108-kopiya.jpg",
-      "https://minsknews.by/wp-content/uploads/2026/12/2026-12-04-raznoe-pervyj-pryamoj-efir-faktorby-shabala-131-kopiya.jpg",
-      "https://minsknews.by/wp-content/uploads/2026/12/2026-12-04-raznoe-pervyj-pryamoj-efir-faktorby-shabala-134-kopiya.jpg",
-      "https://minsknews.by/wp-content/uploads/2026/12/2026-12-04-raznoe-pervyj-pryamoj-efir-faktorby-shabala-140-kopiya.jpg",
-      "https://minsknews.by/wp-content/uploads/2026/12/2026-12-04-raznoe-pervyj-pryamoj-efir-faktorby-shabala-142-kopiya.jpg"
-    ]
-  },
-  {
-    "slug": "minskoe-dinamo-vsuhuyu-proigralo-moskovskomu-odnoklubniku-v-matche-khl",
-    "link": "https://minsknews.by/minskoe-dinamo-vsuhuyu-proigralo-moskovskomu-odnoklubniku-v-matche-khl/",
-    "ru": "Минское «Динамо» всухую проиграло московскому одноклубнику в матче КХЛ",
-    "cat": "news",
-    "isodate": "Sat, 05 Dec 2026 13:03:07 +0000",
-    "beijing": "2026-12-05 21:03",
-    "zh": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-    "sum": ""
-  },
-  {
-    "slug": "prazdnik-na-kazhdyj-den-pochemu-5-dekabrya-kazhdyj-dolzhen-stat-filantropom",
-    "link": "https://minsknews.by/prazdnik-na-kazhdyj-den-pochemu-5-dekabrya-kazhdyj-dolzhen-stat-filantropom/",
-    "ru": "ПРАЗДНИК НА КАЖДЫЙ ДЕНЬ. Почему 5 декабря каждый должен стать филантропом",
-    "cat": "event",
-    "isodate": "Sat, 05 Dec 2026 12:47:28 +0000",
-    "beijing": "2026-12-05 20:47",
-    "zh": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-    "sum": "",
-    "body": [
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS",
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-      "QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS"
-    ],
-    "images": [
-      "../imgs/prazdnik-na-kazhdyj-den-pochemu-5-dekabrya-kazhdyj-dolzhen-stat-filantropom/img1.jpg",
-      "../imgs/prazdnik-na-kazhdyj-den-pochemu-5-dekabrya-kazhdyj-dolzhen-stat-filantropom/img2.jpg",
-      "../imgs/prazdnik-na-kazhdyj-den-pochemu-5-dekabrya-kazhdyj-dolzhen-stat-filantropom/img3.jpg",
-      "../imgs/prazdnik-na-kazhdyj-den-pochemu-5-dekabrya-kazhdyj-dolzhen-stat-filantropom/img4.png"
-    ],
-    "image_srcs": [
-      "https://minsknews.by/wp-content/uploads/2026/08/444-1.avif",
-      "https://minsknews.by/wp-content/uploads/2024/11/amnistiya-zemlya2.jpg",
-      "https://minsknews.by/wp-content/uploads/2023/06/depositphotos_199493902_s-900x600.jpg",
-      "https://minsknews.by/wp-content/uploads/2026/12/izobrazhenie_2026-12-05_154107411-900x549.png"
-    ]
-  },
-  {
-    "slug": "minchanin-pritvorilsya-inostranczem-a-posle-udaril-po-liczu-sotrudnika-sluzhby-ohrany-metr",
-    "link": "https://minsknews.by/minchanin-pritvorilsya-inostranczem-a-posle-udaril-po-liczu-sotrudnika-sluzhby-ohrany-metropolitena/",
-    "ru": "Минчанин притворился иностранцем, а после ударил по лицу сотрудника службы охраны метрополитена",
-    "cat": "news",
-    "isodate": "Sat, 05 Dec 2026 12:30:27 +0000",
-    "beijing": "2026-12-05 20:30",
-    "zh": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-    "sum": ""
-  },
-  {
-    "slug": "zavershena-rekonstrukcziya-per-kolesnikova-kak-izmenilos-dvizhenie-v-etoj-chasti-minska",
-    "link": "https://minsknews.by/zavershena-rekonstrukcziya-per-kolesnikova-kak-izmenilos-dvizhenie-v-etoj-chasti-minska/",
-    "ru": "Завершена реконструкция пер. Колесникова — как изменилось движение в этой части Минска",
-    "cat": "news",
-    "isodate": "Sat, 05 Dec 2026 12:08:07 +0000",
-    "beijing": "2026-12-05 20:08",
-    "zh": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN 24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-    "sum": ""
   },
   {
     "slug": "v-minske-nagradili-luchshih-volonterov-dvizheniya-dobroe-serdcze",
