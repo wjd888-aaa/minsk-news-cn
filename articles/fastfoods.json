@@ -22,6 +22,10 @@
       {
         "t": "2026-12-23",
         "p": 0.33
+      },
+      {
+        "t": "2026-12-24",
+        "p": 0.33
       }
     ]
   },
@@ -123,6 +127,10 @@
       },
       {
         "t": "2026-12-23",
+        "p": 8.99
+      },
+      {
+        "t": "2026-12-24",
         "p": 8.99
       }
     ]
@@ -271,6 +279,10 @@
       },
       {
         "t": "2026-12-23",
+        "p": 2.99
+      },
+      {
+        "t": "2026-12-24",
         "p": 2.99
       }
     ]
@@ -454,10 +466,6 @@
     "endDate": "",
     "history": [
       {
-        "t": "2026-12-16",
-        "p": 14.9
-      },
-      {
         "t": "2026-12-17",
         "p": 14.9
       },
@@ -483,6 +491,10 @@
       },
       {
         "t": "2026-12-23",
+        "p": 14.9
+      },
+      {
+        "t": "2026-12-24",
         "p": 14.9
       }
     ]
@@ -504,10 +516,6 @@
     "endDate": "",
     "history": [
       {
-        "t": "2026-12-16",
-        "p": 54.9
-      },
-      {
         "t": "2026-12-17",
         "p": 54.9
       },
@@ -533,6 +541,10 @@
       },
       {
         "t": "2026-12-23",
+        "p": 54.9
+      },
+      {
+        "t": "2026-12-24",
         "p": 54.9
       }
     ]
@@ -876,17 +888,13 @@
     "beijing": "2026-11-19 14:29",
     "text": "Ради этих новинок хочется выйти из дома и романтизировать всё вокруг 😍 Встречай смузи-чай в двух вариантах: 🍒 Пряная вишн я — насыщенная вишня, банан и ароматная корица. Для тех, кто любит яркие вкусы с пряными нотками. 🍂 Осенний микс — сочный ананас, клубника и зелёный чай. Такое сочетание добавит красок даже в самый пасмурный день. Цена: 5,50 BYN. Скорее бери на тест и делись, какой напиток стал твоим фаворитом 🍁",
     "zh": "这些新产品让你想离开家，让周围的一切变得浪漫😍 来认识一下两个版本的冰沙茶： 🍒 辣樱桃 - 浓郁的樱桃、香蕉和芳香的肉桂。适合那些喜欢带有辛辣味道的明亮口味的人。 🍂 秋季组合 - 多汁的菠萝、草莓和绿茶。即使在阴天，这种组合也会增添色彩。价格：5.50 BYN。赶快来测试一下，分享一下你最喜欢哪一款饮料吧🍁",
-    "photo": "https://cdn4.telesco.pe/file/OV0LKzcthMduhyNWRSheLpgX1h1RzowCICU-tK1JXF91ESDVws14bi7jhBCUfVzEju-il2fUOyGSTXqut68_fQWNnOIvAvLd8duYdi8wmIEig20j9lfvtUkVIfsVhXp0V5vfl4m5icpN7SXqLGvhcZQgKV9Q8zOTVUg8AA72jzwCga8tFprqcoczB2Xy2PoF-zfwTOtXjTQDm4AWS_IQE7Q0-tSoFvzfRuSoZp3hYfIOzyRTOVEkBzuPjnJ4d0K3qyqouO82YBKkUgcyp49kvtgRJbj9E8tzWdIeC1nVTFYR8XMyBoMnYz_KBm8dTTKvBAPbO6WD6YJeel-lnp2mEg.jpg",
+    "photo": "https://cdn4.telesco.pe/file/s_UxT41abKpvHO02-SLzITAAskhG3FFtPJybSuMC8WNB58YPdSbmY8tqsIatpncfaHinZT0AykZ4iYT0CebqaovBKQalg976HAz_EJrkVdC8o_HON1KQFNiOBPoaR4XtGCee9GTlW820-0pQnH8KKoj_qH2Djzq1NNeYXVooeWcJCZkbpVOhyjMXRo_J3NT_4WBW-sxi5GM72hUGrgBPoRy8qZTUc4tt7aCMZjwCTUPjAcxWS5IZr1gSnb5IaQx9XeGekE6YiFfaMlcwdsiDRiz0tzf_d434x4CUcLCsWPXwR2bmGXXNi6IukRlHqJSAuBlOjINc_jniTPgeR-r5qg.jpg",
     "price": 5.5,
     "priceUnit": "",
     "oldPrice": null,
     "discount": null,
     "endDate": "",
     "history": [
-      {
-        "t": "2026-12-16",
-        "p": 5.5
-      },
       {
         "t": "2026-12-17",
         "p": 5.5
@@ -913,6 +921,10 @@
       },
       {
         "t": "2026-12-23",
+        "p": 5.5
+      },
+      {
+        "t": "2026-12-24",
         "p": 5.5
       }
     ]
@@ -943,17 +955,13 @@
     "beijing": "2026-11-18 15:47",
     "text": "Признавайся, ждал? 😎 Заказывай сочную курочку KFC и готовься включать любимую игру. Пора показать, кто в городе главный 🎮 С этим тебе поможет курпон « 7070 »: Баскет S с 12 крыльями всего за 16,90 BYN 🔥",
     "zh": "承认吧，你一直在等待吗？ 😎 订购多汁的肯德基鸡肉，准备好开启您最喜欢的游戏。是时候证明谁是这座城市的老大了🎮 优惠券“7070”将帮助您：带 12 个翅膀的篮子 S 仅售 16.90 BYN 🔥",
-    "photo": "https://cdn4.telesco.pe/file/rVDr4sm4j_bvvx6ww6NIbnhugU6DrbcJeEXZdntVnuWLeLCq_3GdLMnlgJBqDF8c5QHyNVEN_3gK-ALCSBZ8Wbshxm7f2vC8fBw1CF_pJUngWlKz2wTlT16uk3QSa6DtwjHir0gNTaVd1EPl4c0E03eBOhr8ZoNw1da-4TDckVU3Gp_NZsFcPwoAuT7wxqpVWWcE325Q_8BcZaAW6-h14SIXLtOuxU6z8eJ9fsAq-c5jP082rzh20-_gfffWE6dinYhOVgGUdtSZRN-oCcB4OZrrtwC3fpmfEnfQHIQFFgqUMbrYNhm5RwyIkN2nTpiv6gfQ87_4JD-HgiGxhkuEbQ.jpg",
+    "photo": "https://cdn4.telesco.pe/file/bj4Mx0acUJxJsfvc8fKrOk2TWDx-uDIL9jpL9KUU5ZV08T6Qd0pMGcRXwq-VXGR28SvYYZt3wmVYirW6MhzRVC7sTB3sHM9Cc-B6PWh2xZ8aocXwdoo16Zro2Qp_4-ATRdPI0TN0k2OqN48Sp27xErVA_Fb5GWl3nZ2PZxqS6fh8QSM_7wZWXSrAXRJQ6-UbUyJCTE2v9685jxmzFju4FBNE934VT1l4O_sZNA3bm4OjPdEVmx2Q-V_C6ydNdWjTsUkv9ey-LMtYzcJOMgl5jiCAJDRyo_8YTwW0FV_hBe6EmZguYYZB9fTwWdFdnmkpXqm7z9u1zZHFeB1PhCEiYg.jpg",
     "price": 16.9,
     "priceUnit": "",
     "oldPrice": null,
     "discount": null,
     "endDate": "",
     "history": [
-      {
-        "t": "2026-12-16",
-        "p": 16.9
-      },
       {
         "t": "2026-12-17",
         "p": 16.9
@@ -980,6 +988,10 @@
       },
       {
         "t": "2026-12-23",
+        "p": 16.9
+      },
+      {
+        "t": "2026-12-24",
         "p": 16.9
       }
     ]
@@ -1196,7 +1208,7 @@
     "beijing": "2026-11-11 14:38",
     "text": "Бесплатно увеличим объем напитка с М на L 🔥 Стоит только назвать промокод «2020» 😉",
     "zh": "我们将免费将饮料从M增加到L 🔥 你所要做的就是将促销代码命名为“2020” 😉",
-    "photo": "https://cdn4.telesco.pe/file/vgEVoFsfEKDyPKfkHZYENe86e2mqAQ3qo7gsdww4B0e08xKwMqhGYWGaeGX6I0MDiljhWL8rvVmW_H_kgLxEy6diLSmZTXAV3qoVsBcr7yyupZfYkRY-GQxuJmROZ4MetOIHAmfPpYqSRw-OVoOZ1AquVLnVlmtDULuDMu7-c6K292K3A2ijNXfRdkWDM24RzgjfqQnzRL4aj-iy07wMyqyXQNlTx1LFtJZW3pqAyZtt0d6Bn5hVA-7L3hcNx5i4zCmAwwam3aPIOabpbIrU1Ey2NdHHxvmr57N6sRT0NU3F_XFKwGRJ4tG6uqOOTPhwmrQU05EZI_7jWEpsUoQyZA.jpg",
+    "photo": "https://cdn4.telesco.pe/file/i-uLcFSnWTXFtGhj6IaKp-a0euS1FSD8JOsUV5TDZI3tMqBoUrCL648F4mSY88g-84OiBqRyWRMsFokqmPy5YIpZN1M4QTJzlg49BzIE_T5ijIGUOPoYpddu6ik2r-aY4Kl6viawINyGyZnuOXXkpadvaDuXB2DWPCPe-gr1XV7k2DFouOfTfL_2RR40urxo-JQPiMnFUYpjyRs9voNBwAkZe-a3zenyRpLhDjBB8gOgxntnFBkgGeEPeCfY42K3i4LUz38aJljJrCJ7MTyL90_CX2wsg79WDQlS4xoLB2D2cYb9yy8s7I5DxiaFtQrxHibJm06mUZa3PCdN2HJSBw.jpg",
     "price": null,
     "priceUnit": "",
     "oldPrice": null,
@@ -1239,7 +1251,7 @@
     "beijing": "2026-11-09 14:25",
     "text": "🔥 НАПИТОК «L» ПО ЦЕНЕ «М» 🔥 Лови промокод: «2020» ; Срок действия: 09.11-13.11; Условия: Любой напиток объема «L» по цене «M»* Называй промокод на кассе бариста и наслаждайся любимым напиточком ❤️ *Акции не суммируются. *В акции участвуют только напитки, представленные в объемах М и L. ❤️ - я за друзями и в Cofix",
     "zh": "🔥 以“M”价格饮用“L” 🔥 获取促销代码：“2020”；有效期：09.11-13.11；条件：任何容量为“L”的饮品，价格为“M”* 在咖啡师结帐处拨打促销代码，即可享用您最喜欢的饮品❤️ *促销不能合并。 *促销活动仅包含 M 和 L 容量的饮品。 ❤️ - 我正在关注我的朋友和 Cofix",
-    "photo": "https://cdn4.telesco.pe/file/C-fdWI6t1hFSTsOZOZQQyrhmZia2L5feKlsJFJjp3p_72ss9L6KfhXp8aIyvajOW8D2QtMNDcPilCTWgFj5IDQ9hJ6LND87XSzmMzBsjPTRPjwXUBhiWRRjtudGkOvN5g3EuEs3uX1cxDmR5PIytYYWhUJMnCeAsCZcRQfRhNCXwX1l-ZtCdzL_LnJxKo-32N1gDfgJ5NXuGHE6HjrUWRnS4VTDbrwrtk3nmyfWipgi4xFFb2w-12xI9dnN5oFY0L_aSltLI6GrXAh_cxOo3UcmPpJRxH-qhPBqyQq-n6s7CfaudzbsMy56LXSmGroZeS5_j38O4glpgTBfKBrjvCg.jpg",
+    "photo": "https://cdn4.telesco.pe/file/YFTg5QJclAK3HEVS6K4rRwDHBJUo2V_QOUUqGMjQ64cx3NyrrpaXfI83TzbSUF6K5K2fANFirmRa8eFlF7AML11YwjsRYATIXEQT6gvEIKPs-rBhH4VJOkZbYFewZ990KROqcAhqYqZwe4SOdX6gbMjvypLDiQVO8w7WRTfdc-VIIKBIRvzQXvCDj0565nnjhUfdnbLpfqPKSKWg7oqt1AJrc_ssVwrMcQ7hqPMulK-SdVq3nnejM0kTj1tg0HVngrQRqUUaWsxZ3xp-WEyxqkswOzAIzdgF5r_7nze3kWD4neB9RX72AveeRU4NB6_2n14viR_tXX1T2baHheeMWQ.jpg",
     "price": null,
     "priceUnit": "",
     "oldPrice": null,
@@ -1256,7 +1268,7 @@
     "beijing": "2026-11-08 14:45",
     "text": "С проснутием&#33; Пора за кофе с другом по промокоду «2121»",
     "zh": "快乐醒来！是时候与朋友一起喝咖啡了，使用促销代码“2121”",
-    "photo": "https://cdn4.telesco.pe/file/dIiO0thGTdpN4sUDHDOsACe0dV-8LH3qARYhubOhQfsfPn0Zjs0858NMz2encvc70HMwW3By6drQ44aetGWcTZf1XNcZwHtfvcvbICRjIJkH1EfyHSE7ZE3IvsjwKwwC7LYqV4gdgIiyJwkvHkYmvmsbxsoTBpqhln4n0tC7ZX0MOQbLRu8TwpZeug1fLHZpuS2jatuMq2vU2egBqfIkIkOVK-ziQucbsGG4PZ9j7QR1blzr2LvIVJryEZ_emDf7TeHcAkZhjJyWycolryPkuIdf963Kzd6ckWFpfYUkBbkRqKjlIFLpzfmlFUc11SRlZZfSKFRAnZxqn-5SZUfI_w.jpg",
+    "photo": "https://cdn4.telesco.pe/file/JRK_nGA4qcPLYjxJQmGIqWIJ-SF1UjY7cMZECZoPaPEbTEO9NbjOWNrtpEVr0_Z7yqZf4zSGWDgZF09JtI6QNtOFhjufM6rCGJ23C0vzQ8VMFAzVHdM3BKHJGO2ahA_B69jdD9mpKNduC7Jn3P6BtHJuvWPDID2KX3V77D3pmn9f5UNu8iEoR_7klwnNWSOf_JvoSl4W9H1IuzVt_Lk0ts-qovLCb-ovLHScqejYFVqvkC21r8mnpk9eq6RfvOzkQZWDOOsGB9GG6yD21N-pbcmuie_diAaDBwBh2vuGf0HDIMsx8pGIXKmYDfIq4pDj8pNR6Rlocv03mzNBm9XogA.jpg",
     "price": null,
     "priceUnit": "",
     "oldPrice": null,
@@ -1459,7 +1471,7 @@
     "beijing": "2026-11-01 16:02",
     "text": "Псс… Помнишь, что сегодня промокод «2121»? Бери друга и вперед за 2 капучинками по цене одной 🔥 - уже бежим",
     "zh": "嘘...还记得今天的促销代码是“2121”吗？约上朋友，以一杯卡布奇诺的价格买两杯卡布奇诺 🔥 - 我们已经开始营业了",
-    "photo": "https://cdn4.telesco.pe/file/YhlLs4mbKK4EH8TOdLzPQdw-DpxJ3XK5VMGl-13XIUl30z_gau3etwJ16D6eWnW7UbyTtEDm4xLwwY_2IpLYSCmFO879T8e52n6iSKmRVtYIoci6rfnZgo8Dwh16CX7e7Ck2j2zVvjcoxgdWYK0zmPT9hnr4DWgLGizDd0DR1uuDP_OB28s2hfRlV3d3Di1d85yvdrDWTk-L1a5mjpf0wrJClIvfcI9qCfDs7jnhozOsbyjDBv2hq0sQu0E9fYjQdZhhc-Fklo2jhX12nDVCouBJ0mmHyJNWjd2FHiqCR9Aaoz5mADkDlMQ3sjJYUrAffv843Lucp4NSGpYzd9X80g.jpg",
+    "photo": "https://cdn4.telesco.pe/file/vUXKQ7YW2ko14Dbo88KaZ3-IDVajDzklcXZLZvj5qY0dLSI4oBdLlypYLxjUt4gP1x5hWzwoDd1ZmPVLPFaG7s54h80qNx4BwNd90dbb4sHijuRan65H-dqVGx6NTRSgXljS3I_-VXh8NRi4uNHq_OuyA0RreHGWnhB4nqNsC2220vTCCI2t3N2rYODdP7TDzLUCGLOqCaVGWJZd3kjZVOy6MbPIc4b_oQ6Icuq4zE-Z5IApXIaniqywpIHCxo55mm9rw9ZQAyMBhiXG3r73r4JB6R2ZRPUV4rX_z_5VMjv3GvobKKxdn0xY2pBca2CzKrH_X6qVSAoyeI7_h5oMYg.jpg",
     "price": null,
     "priceUnit": "",
     "oldPrice": null,
