@@ -1,10 +1,10 @@
 {
  "source": "unionpay",
  "sourceLabel": "银联",
- "date": "2026-12-27",
- "bynInCny": 2.22162162,
- "usdInCny": 6.6993,
- "fetchedAt": "2026-12-27T23:34:45.817Z",
- "deviationPct": 0.13,
- "ts": 1798414485817
+ "date": "2026-12-28",
+ "bynInCny": 2.22880708,
+ "usdInCny": 6.7018,
+ "fetchedAt": "2026-12-28T05:26:34.224Z",
+ "deviationPct": 0.24,
+ "ts": 1798435594224
 }

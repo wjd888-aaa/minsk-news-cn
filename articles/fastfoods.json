@@ -18,6 +18,10 @@
       {
         "t": "2026-12-27",
         "p": 29.99
+      },
+      {
+        "t": "2026-12-28",
+        "p": 29.99
       }
     ]
   },
@@ -217,6 +221,10 @@
       {
         "t": "2026-12-27",
         "p": 8.99
+      },
+      {
+        "t": "2026-12-28",
+        "p": 8.99
       }
     ]
   },
@@ -339,10 +347,6 @@
     "endDate": "",
     "history": [
       {
-        "t": "2026-12-20",
-        "p": 2.99
-      },
-      {
         "t": "2026-12-21",
         "p": 2.99
       },
@@ -368,6 +372,10 @@
       },
       {
         "t": "2026-12-27",
+        "p": 2.99
+      },
+      {
+        "t": "2026-12-28",
         "p": 2.99
       }
     ]
@@ -432,7 +440,7 @@
     "beijing": "2026-12-14 14:25",
     "text": "🔥 -15% НА ВЕСЬ ЗАКАЗ 🔥 Лови промокод: «1515» ; Срок действия: 14.12-18.12; Условия: скидка -15% на весь заказ от 12 рублей Называй промокод на кассе бариста и наслаждайся любимыми напитками и десертами ❤️ *Промокод не суммируется с другими акциями и скидками",
     "zh": "🔥 整个订单 -15% 🔥 获取促销代码：“1515”；有效期：14.12-18.12；条件：整个订单 12 卢布起 -15% 折扣。结帐时致电咖啡师，享用您最喜欢的饮料和甜点❤️ *促销代码不能与其他促销和折扣同时使用",
-    "photo": "https://cdn4.telesco.pe/file/L8XIDYOt_PWQIMxQ7Lm1l7XjnQCZmesV0kvOeS3DG6R7ISIu5uZz3_CfHYYYX-VQb_ykgYCS0abuAIBZA1bDrBv0GdgqwsYa5dEVTVsqyh7fVrnNluS4YxfwZVA5BhV55W1LiZXjCONUuZFmaMcoSiwzW029aGZTVj-wc8_UgQ8jsR6rjTQA1VYxlv8g25DaYn6oTG0KQFhhFtXH-q59qLMIYL6JMWJbY90IN6hh3qUXpb-GfPpwqn1_l77-uUVJA7LaCzcW0axPjfzK_C1yxaG3Nfnw4wU_83qjV6CwdxBvkkfAdKEk3PVyyn6a7bNwTcsb2TmoKNrc6oEiS6Y8TA.jpg",
+    "photo": "https://cdn4.telesco.pe/file/FWVZc9Gwqctf-JJsiVLF23eVzFxAl4Kcu5_3MvgPRgCBxBjSMOcb6x1J422DW_a-5HezkL8Vz-tg3WRivJuiNLHBBpaSAV-FnDKmsxdJ86WuqeUXjyI12mNV8XsxvRaQj2v2uQhYRjnAnSUtFGWpwtL0lkgPiXGV5mUvX_q-UJ2bA9BUu9_SG9ZEYVoXqXxtc7iK1MHfQ7jHGMBavwyoHEPlF_-VDPZ6bRY0MqWK-GXdOf7lCRpQd5_Y3dmJ5iVNSd0lXPM4k119NZvvJMMbM54BL8cCZHZe61dYsFN9NfdzypYFvLdcGT5N45YnMj4_3RDs9XCL0qdCi7ixk1O23Q.jpg",
     "price": null,
     "priceUnit": "",
     "oldPrice": null,
@@ -543,17 +551,13 @@
     "beijing": "2026-12-10 15:06",
     "text": "Когда загадал желание «больше сочной курочки» — и оно сбылось&#33; Запустили в меню крутую позицию — Новогодний Баскет 💥 В нем: 🍗️ 2 хрустящих крыла ❤️ 2 нежных стрипса 🔥 4 сочных наггетса 🍟 ароматная картошечка фри (маленькая) 🥫 соус 🥤 напиток 0,3 л. Цена: 14,90 BYN Считаем, это достойный повод устроить вайбовый вечер под любимый сериал. А ты? 😉",
     "zh": "Когда загадал желание «больше сочной курочки» — и оно сбылось&#33; Запустили в меню крутую позицию — Новогодний Баскет 💥 В нем: 🍗️ 2 хрустящих крыла ❤️ 2 нежных стрипса 🔥 4 сочных наггетса 🍟 ароматная картошечка фри (маленькая) 🥫 соус 🥤 напиток 0,3 л. Цена: 14,90 BYN Считаем, это достойный повод устроить вайбовый вечер под любимый сериал. А ты? 😉",
-    "photo": "https://cdn4.telesco.pe/file/I2wB-h_DkvX8CgFutmWJwtnaSGTKa4UXvb9bS6muV76Obbx442h5BBWAjtMmnKNzgVc_2ariA-IKQpipKCI12EsXOT0XmzzR4LD0UF68N7H99LPhSCd8vU8lFFGYl2_LKGj6-xNdHj-zLlvOl8UEYChyDAVCQI47el_wlXaSVmP-LusOdEfttfzXcvqD6s_Bg18g-af7SR0Oa6Kah__mElMkVrl2DygsSjJf847ekfO6ZJUN3kl62xaIfZO4CWrDlZpw7cApIfZjEQl7BLY-ymVc7RoBbisLAzXF5aLm5zPgFYCPO40LTTMxz1Oj8pKzHsvwl0caKz7MjYBTQnNnNA.jpg",
+    "photo": "https://cdn4.telesco.pe/file/pd6D0nX98smgUZOUgr_fBPreOTD5HzDDZf6wBi_RK0ojZdOEimKvcszQLttlmH5SqcdeMMB3_eqQGGfGEAmO-BsXzCnrc5RxQREGT_--vlij1Tt7PS2X5HzzvStTnbHKADzSqeRyGpJ6zZmk84yQZTc1JaeB8cEB4G0exsSCkRAsrF47FHjTpXCa-8d5xt6Ausiy5sbOYPwdVqaJHnmaCItBzclH-tvM9jK9S7q5CRbzSa6HFioxEJzroeN_6aqz6Il1mYNnL9XwNjaVJjSc9GURY-svoF8PJ8CUwfYf9yn1hGZuQSfxEBKPIff77lwlo5f360bmAMDW7p_oHb5CIA.jpg",
     "price": 14.9,
     "priceUnit": "",
     "oldPrice": null,
     "discount": null,
     "endDate": "",
     "history": [
-      {
-        "t": "2026-12-20",
-        "p": 14.9
-      },
       {
         "t": "2026-12-21",
         "p": 14.9
@@ -580,6 +584,10 @@
       },
       {
         "t": "2026-12-27",
+        "p": 14.9
+      },
+      {
+        "t": "2026-12-28",
         "p": 14.9
       }
     ]
@@ -593,17 +601,13 @@
     "beijing": "2026-12-10 14:08",
     "text": "Вот бы приятные сюрпризы не заканчивались вместе с праздниками ✨ Исполнено&#33; 🍗️ ️️️️️ 🔥️ ️️️️️ Заказывай Баскет L или Баскет Дуэт в железном ведре с сочной курочкой KFC и получай 30% скидку в следующем году на Баскет Дуэт, Баскет L, M, S при предъявлении железного ведра Цена: 54,90 BYN. Поспеши&#33; Количество баскетов года ограничено 💥",
     "zh": "我希望惊喜不会随着假期结束✨ 圆满！ 🍗️ ️️️️️ 🔥️ ️️️️️ 订购铁桶中的 Basket L 或 Basket Duet 以及多汁的肯德基鸡肉，明年出示铁桶即可享受 Basket Duet、Basket L、M、S 30% 折扣 价格：54.90 BYN。赶快！年度篮子数量有限💥",
-    "photo": "https://cdn4.telesco.pe/file/mWTPWnDucvfTJWjj-oUftkn3FtnNT2nlCowTRwL37RPExMAK9j4JG26YxUbblgp7-mY0fhGKgZLm1KQGSDJYlUi-kapo6r0WhJbe1GQPHGszLmODrjzd0mZInn4qmm0izMZOme6mSMYDJoy2Zl9SVsv3XcyOSouaR1Za8bBY7lmqfc78hC4aVO1ikHmqeaMOtg2Wwc_HDXyRhbJZXeNN3dUa6xWAGFUudjp87cI89HWbHX-4g91chAQnaZnRkNIj9hhEtD1fOhFajL632NPDnQQPpOWWBgbUYIbiDWg6--Ok75hz06IAcG8rsmVKM3SRGHBj8C1aPdRcFfMmZfyDeA.jpg",
+    "photo": "https://cdn4.telesco.pe/file/WVsg48qNoRDQ23WSvA_R5n0i6aweuxRlza0pxlIEplom831JhlbPX8nJOGMyw7sOfYddGA82CrkmkDEr5oo_Tub4hxct8HSaCs4pxAiQgL4P2aDKYYqi4qXwvBoQD5BiewUF8smQdoJsjHQntnCxQISvAhsDjVKWKjPJwlU2A3iXgiDSw5rpNLiUOLz-6_zYhVkxTqXJKn_tSuhCU3bYXbK3uaSeV7_KdTPQbnN-VDK5bKq9LqbDzFisrEyUEHruEu6GfpDZpZL-Uavzt4_E4blmj-8lQWeDnDIyOf2PKrLH6J37F-DkIdU1NY2M0Y27Hi0z_OnVsZ0iCuWSLpxnzA.jpg",
     "price": 54.9,
     "priceUnit": "",
     "oldPrice": null,
     "discount": 30,
     "endDate": "",
     "history": [
-      {
-        "t": "2026-12-20",
-        "p": 54.9
-      },
       {
         "t": "2026-12-21",
         "p": 54.9
@@ -631,6 +635,10 @@
       {
         "t": "2026-12-27",
         "p": 54.9
+      },
+      {
+        "t": "2026-12-28",
+        "p": 54.9
       }
     ]
   },
@@ -643,7 +651,7 @@
     "beijing": "2026-12-08 16:00",
     "text": "Хочется чего-то новенького? У нас есть чем тебя удивить 👀 Чесночный дип — идеальная пара для любимой курочки KFC 🍗 + 🧄 = ❤️ Цена: 3,9 BYN Макаешь, хрустишь, повторяешь. Уже в меню. Успей попробовать&#33;",
     "zh": "你想要一些新东西吗？我们有一些让您惊喜的东西 👀 大蒜酱是您最喜欢的肯德基鸡肉的完美搭配 🍗 + 🧄 = ❤️ 价格：3.9 BYN 酱，嘎吱嘎吱，重复。已经在菜单上了。有时间可以尝试一下！",
-    "photo": "https://cdn4.telesco.pe/file/E6WNJPyZN0k_YHOiqosJtGC566oym6aC9NKosx1QUTCwUyKnHKr6ZXxwA2JlNl6G0Sq9647ss6Gkgz06bdsHWOvYwk7JHUbjxG9BfPRwr89_LnTefhhJJVkkO2nXia9xXjtYTdGnkZqw5EWrkQm1aI7UpznvJT88brIMRAANpVki6X09xHcjSmHCG9Ij-2dJeCfI3RyKdT1Gdlmt6jmhP0yQ3uCG0VLzxxA-P-JYUJn-Y_xjWercXyqwriBH_bnSgZIleWDzoiVPOYwtz-04A7zmSQBvpCoI5i2NQ_mXJkO3OvModtBkD_8D3H8LxXC3h7iNj-H5I1yt-PPZ19-AMA.jpg",
+    "photo": "https://cdn4.telesco.pe/file/KODNbamvVMQK240odhFar9vUaZ4QMoFb8VCboSr5tAOeOXrIdBFDxFMxc8zlHrGo-oClNfmbexSFYUQ92ZiuQ8bcy2Mwx6WEz3jINy6BbfhqsSSnGyQaDwu_Vb6EPK0phFCmgHEOjfXMzU47vOqjRrRP6KFLPcDZvI41nYTUgp7sp8Ss3_PtKefCcLFPlUF8qz0BOPvpb7dgf41WaDhmjCZH09nrHDmFqurme1QBwfnW5dK9uyD_SzuNCZTZaEYMUfIM9qkXK-odS6ZIyeRaUvbUeiVPg_ZysJkbSd6x7vz_AGabnLJkMr5hjYqnep-p6U881KSKTps7pQvqMZQzcw.jpg",
     "price": null,
     "priceUnit": "",
     "oldPrice": null,
@@ -939,7 +947,7 @@
     "beijing": "2026-11-23 14:27",
     "text": "🔥 ВТОРОЙ НАПИТОК С NUTELLA БЕСПЛАТНО 🔥 Лови новый промокод: « 2222 »; Срок действия: 23.11 - 27.11 Условия: 2 напитка с Nutella объема «L» по цене 1*; Называй промокод на кассе бариста и наслаждайся любимым напитком 😎 *Акции не суммируются. ❤️ - я за друзьями и в Cofix",
     "zh": "🔥 免费第二杯 Nutella 饮品 🔥 获取新促销代码：“2222”；有效期：23.11 - 27.11 条件：2 杯 Nutella 饮料，容量“L”，价格为 1*；在结账时致电咖啡师，享用您最喜欢的饮料😎 *促销活动不能同时进行。 ❤️ - 我正在关注我的朋友和 Cofix",
-    "photo": "https://cdn4.telesco.pe/file/KVULIhXxR-74zNLQbOepcHkOfgIJATJROQq4LzrlyKEA_-sAh-ruQcYCrG0gQaO_jQL0cMXIITay8UpHDoodI4pp6VB36e8x6cnZUoFSXPFgDT4-1miXN3opUV6g2y6vodfCiYCc31pM4xWHatQ5slvaxijPeazxlKaoUcarwOGk5NPzMtEFz9SxVaFp5diysR_O5MvcLeF6ydFmMmKvubKZBKzdNBLV3apRcqX-6idi6fmRh-LF_QWp0lqMkKK007UAfKH40072s4D1EsZr1tv89f74JiYrkdJmNTm3H8DE7Z1GI-F6JO6Fu0N4wTxYo3eKVMEzOcwl_cGSiLlyGw.jpg",
+    "photo": "https://cdn4.telesco.pe/file/YwHKBPQfJYhdPYwaZwETOPE-YmdfwAAyoZjwQI5qwsdGak6fq7UNQzjcjWl1QF7kDZLh40CxjQ_mc3SXGGtjBMzBH9SzSmEBLZm-cWUXVCTTl_YEqnS_8o6lG3oOW_2eRHZgEVQPNhEKhqOo4W9H2V0HJHEpK8uW4OiqVS49JM2s7e8ulrkKZ47EtvFzyunhCO2IPoQ6Q7ctieqCf_wPsiX9qQ_SZsJpFBgepIHuUBEr6R2m7FGcFd-LcJNZl2RU-FGdB53PY_m09PBk9nAU47-GpkYd3hFm6iWQ2txx9KBwZ_pgJ0XSOnOAveyGwqW4RgIkx1B_4ekJGOlORYQn-A.jpg",
     "price": null,
     "priceUnit": "",
     "oldPrice": null,
@@ -981,10 +989,6 @@
     "endDate": "",
     "history": [
       {
-        "t": "2026-12-20",
-        "p": 5.5
-      },
-      {
         "t": "2026-12-21",
         "p": 5.5
       },
@@ -1010,6 +1014,10 @@
       },
       {
         "t": "2026-12-27",
+        "p": 5.5
+      },
+      {
+        "t": "2026-12-28",
         "p": 5.5
       }
     ]
@@ -1048,10 +1056,6 @@
     "endDate": "",
     "history": [
       {
-        "t": "2026-12-20",
-        "p": 16.9
-      },
-      {
         "t": "2026-12-21",
         "p": 16.9
       },
@@ -1078,6 +1082,10 @@
       {
         "t": "2026-12-27",
         "p": 16.9
+      },
+      {
+        "t": "2026-12-28",
+        "p": 16.9
       }
     ]
   },
@@ -1090,7 +1098,7 @@
     "beijing": "2026-11-16 16:25",
     "text": "Возвращение ТЫКВЕННО-КАРАМЕЛЬНОГО КАПУЧИНО в новом промокоде 🔥 🎃 Промокод: « 5555 »; Условие: Тыквенно-карамельный капучино объем «М» всего за 5 руб Срок действия: 16.11 - 20.11 ❤️ - я за друзями и в Cofix",
     "zh": "南瓜焦糖卡布奇诺带着新的促销代码回归🔥 🎃 促销代码：“5555”；条件：南瓜焦糖卡布奇诺“M”卷仅需 5 卢布 有效期：11.16 - 11.20 ❤️ - 我正在关注我的朋友和 Cofix",
-    "photo": "https://cdn4.telesco.pe/file/jBXQntwZ4bvmQlvtrtSgq9qDE2g4MgEdRiLyX7I6DpRywVLmRd-a3bN1phcsYAhUizYH0DkOxB8QHI1FH8LPqrpUE2ZibDfg6AFa9N8pPQ7vWT1oTKRIdceo9lwrY-Hw3dAB-w0AGA89PPzqzufBuBzLyFM87p3dnVUBIZfZJmx8I3fat1-xAmh0pRhHfkgElgQizRkN1rbR5n5TsXGU1DnGNHccwjDTxo1QgaQRqB8DxgzRxN8HdGF7EJ8YjRRh_JONXXSrGBB3cq1LimCzdvbksKRNimOM-Muu8vRBwvQ6yWYYk9EfnQH9uRvYf3qFIJ1LPoIPMZSzxjKgdVtX5w.jpg",
+    "photo": "https://cdn4.telesco.pe/file/CR6GJr1uejhs0x2KDow_Z1FNgMnV8eaxJ0CfUkF-pwj3-8tR-m-TA1lKFMwbHezEkLGY9x2CErOnvWusF8Wi7vz6q_jCmmmOexkjtBipzwea9F64mJn1vbkdOW-8jTKo1oiKnuuPxi2VzLhUhLjTEqfoWzzczI1It4MuhX9T4kRRgrio_YiktgCQp2zw7ItDwBt_65wrcy8VxkUD18Wb93n7xV0gK1BVpa2EwziJSZqg2bstIbgRrkJVEhqycxeoJDW-EgeSKQ7mTiTyYf3nQZeai82dH9wMvD6LkqOXnBOE6zK5NKK-rFS75jonx0v-CVOgXsBSL2B0xXGJp2r2Sg.jpg",
     "price": null,
     "priceUnit": "",
     "oldPrice": null,
