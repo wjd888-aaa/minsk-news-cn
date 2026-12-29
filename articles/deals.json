@@ -4,8 +4,8 @@
     "id": "shares/kazhdyy-7-y-kofe-sendvich-kusok-pitstsy-vsego-za-2-kopeyki-tolko-s-kartoy-vygoda-",
     "store": "АЛМИ",
     "link": "https://www.almi.by/shares/kazhdyy-7-y-kofe-sendvich-kusok-pitstsy-vsego-za-2-kopeyki-tolko-s-kartoy-vygoda-/",
-    "date": "2026-12-28T16:00:40.336Z",
-    "beijing": "2026-12-29 00:00",
+    "date": "2026-12-29T00:32:29.684Z",
+    "beijing": "2026-12-29 08:32",
     "text": "Каждый 7-й КОФЕ, СЭНДВИЧ, КУСОК ПИЦЦЫ всего за 2 КОПЕЙКИ! Только с картой «ВЫГОДА!»",
     "zh": "每 7 份咖啡、三明治、披萨片仅需 2 KOPEYKS！只有“好处！”卡片",
     "period": "",
@@ -22,8 +22,8 @@
     "id": "shares/obnovlenie-bonusnoy-programmy-vygoda",
     "store": "АЛМИ",
     "link": "https://www.almi.by/shares/obnovlenie-bonusnoy-programmy-vygoda/",
-    "date": "2026-12-28T16:00:40.336Z",
-    "beijing": "2026-12-29 00:00",
+    "date": "2026-12-29T00:32:29.684Z",
+    "beijing": "2026-12-29 08:32",
     "text": "Бонусная программа ВЫГОДА!",
     "zh": "奖金计划 好处！",
     "period": "",
@@ -40,8 +40,8 @@
     "id": "shares/skidka-30-na-khlebobulochnye-izdeliya-v-vechernee-vremya",
     "store": "АЛМИ",
     "link": "https://www.almi.by/shares/skidka-30-na-khlebobulochnye-izdeliya-v-vechernee-vremya/",
-    "date": "2026-12-28T16:00:40.336Z",
-    "beijing": "2026-12-29 00:00",
+    "date": "2026-12-29T00:32:29.684Z",
+    "beijing": "2026-12-29 08:32",
     "text": "Скидка 30% на хлебобулочные изделия в вечернее время",
     "zh": "晚上烘焙产品 30% 折扣",
     "period": "",
@@ -58,8 +58,8 @@
     "id": "shares/prazdnuyte-den-rozhdeniya-s-nami",
     "store": "АЛМИ",
     "link": "https://www.almi.by/shares/prazdnuyte-den-rozhdeniya-s-nami/",
-    "date": "2026-12-28T16:00:40.336Z",
-    "beijing": "2026-12-29 00:00",
+    "date": "2026-12-29T00:32:29.684Z",
+    "beijing": "2026-12-29 08:32",
     "text": "Празднуйте День Рождения с нами!",
     "zh": "和我们一起庆祝你的生日！",
     "period": "",
@@ -76,8 +76,8 @@
     "id": "shares/kombo-za-6-59-r-i-za-4-59-r-s-1-po-31-dekabrya",
     "store": "АЛМИ",
     "link": "https://www.almi.by/shares/kombo-za-6-59-r-i-za-4-59-r-s-1-po-31-dekabrya/",
-    "date": "2026-12-28T16:00:40.336Z",
-    "beijing": "2026-12-29 00:00",
+    "date": "2026-12-29T00:32:29.684Z",
+    "beijing": "2026-12-29 08:32",
     "text": "КОМБО за 6,59 р и за 4,59 р! С 1 по 31 декабря",
     "zh": "COMBO 6.59 卢布和 4.59 卢布！ 12月1日至12月31日",
     "period": "",
@@ -88,10 +88,6 @@
     "discount": null,
     "endDate": "31 декабря",
     "history": [
-      {
-        "t": "2026-12-21",
-        "p": 6.59
-      },
       {
         "t": "2026-12-22",
         "p": 6.59
@@ -119,6 +115,10 @@
       {
         "t": "2026-12-28",
         "p": 6.59
+      },
+      {
+        "t": "2026-12-29",
+        "p": 6.59
       }
     ]
   },
@@ -127,8 +127,8 @@
     "id": "shares/bolshe-vygodnykh-pokupok-s-kartoy-vygoda-",
     "store": "АЛМИ",
     "link": "https://www.almi.by/shares/bolshe-vygodnykh-pokupok-s-kartoy-vygoda-/",
-    "date": "2026-12-28T16:00:40.336Z",
-    "beijing": "2026-12-29 00:00",
+    "date": "2026-12-29T00:32:29.684Z",
+    "beijing": "2026-12-29 08:32",
     "text": "Больше выгодных покупок — с картой «ВЫГОДА!»",
     "zh": "通过“BENEF!”进行更有利可图的购买卡片",
     "period": "",
@@ -145,8 +145,8 @@
     "id": "shares/mega-kombo-v-almi",
     "store": "АЛМИ",
     "link": "https://www.almi.by/shares/mega-kombo-v-almi/",
-    "date": "2026-12-28T16:00:40.336Z",
-    "beijing": "2026-12-29 00:00",
+    "date": "2026-12-29T00:32:29.684Z",
+    "beijing": "2026-12-29 08:32",
     "text": "МЕГА-комбо в АЛМИ!",
     "zh": "ALMI 中的超级组合！",
     "period": "",
@@ -163,8 +163,8 @@
     "id": "shares/aktsiya-mesyats-sentyabr-01-12-2026-15-01-2027",
     "store": "АЛМИ",
     "link": "https://www.almi.by/shares/aktsiya-mesyats-sentyabr-01-12-2026-15-01-2027/",
-    "date": "2026-12-28T16:00:40.336Z",
-    "beijing": "2026-12-29 00:00",
+    "date": "2026-12-29T00:32:29.684Z",
+    "beijing": "2026-12-29 08:32",
     "text": "АКЦИЯ МЕСЯЦ СЕНТЯБРЬ 01.12.2026-15.01.2027",
     "zh": "促销月 2026年12月1日-2027年1月15日",
     "period": "",
@@ -181,8 +181,8 @@
     "id": "shares/skidki-ot-40-do-50-",
     "store": "АЛМИ",
     "link": "https://www.almi.by/shares/skidki-ot-40-do-50-/",
-    "date": "2026-12-28T16:00:40.336Z",
-    "beijing": "2026-12-29 00:00",
+    "date": "2026-12-29T00:32:29.684Z",
+    "beijing": "2026-12-29 08:32",
     "text": "СКИДКИ ОТ 40% до 50%",
     "zh": "折扣从 40% 到 50%",
     "period": "",
@@ -199,8 +199,8 @@
     "id": "shares/1-1-besplatno-",
     "store": "АЛМИ",
     "link": "https://www.almi.by/shares/1-1-besplatno-/",
-    "date": "2026-12-28T16:00:40.336Z",
-    "beijing": "2026-12-29 00:00",
+    "date": "2026-12-29T00:32:29.684Z",
+    "beijing": "2026-12-29 08:32",
     "text": "1+1 БЕСПЛАТНО",
     "zh": "1+1免费",
     "period": "",
@@ -217,8 +217,8 @@
     "id": "shares/1-1-besplatno-1451",
     "store": "АЛМИ",
     "link": "https://www.almi.by/shares/1-1-besplatno-1451/",
-    "date": "2026-12-28T16:00:40.336Z",
-    "beijing": "2026-12-29 00:00",
+    "date": "2026-12-29T00:32:29.684Z",
+    "beijing": "2026-12-29 08:32",
     "text": "НОВОГОДНЯЯ РАСПРОДАЖА!",
     "zh": "圣诞节促销！",
     "period": "",
@@ -235,8 +235,8 @@
     "id": "shares/vygoda-sotsialnaya-skidka-7-",
     "store": "АЛМИ",
     "link": "https://www.almi.by/shares/vygoda-sotsialnaya-skidka-7-/",
-    "date": "2026-12-28T16:00:40.336Z",
-    "beijing": "2026-12-29 00:00",
+    "date": "2026-12-29T00:32:29.684Z",
+    "beijing": "2026-12-29 08:32",
     "text": "ВЫГОДА! Социальная. Скидка 7%.",
     "zh": "益处！社会的。 7% 折扣。",
     "period": "",
@@ -253,8 +253,8 @@
     "id": "discounts/karta-aktsiy-i-skidok",
     "store": "ПерекрестОК",
     "link": "https://perekrestok24.by/discounts/karta-aktsiy-i-skidok/",
-    "date": "2026-12-28T16:00:37.099Z",
-    "beijing": "2026-12-29 00:00",
+    "date": "2026-12-29T00:32:27.499Z",
+    "beijing": "2026-12-29 08:32",
     "text": "Карта акций и скидок",
     "zh": "促销和折扣卡",
     "period": "",
@@ -271,8 +271,8 @@
     "id": "discounts/tvoy-perekryestok",
     "store": "ПерекрестОК",
     "link": "https://perekrestok24.by/discounts/tvoy-perekryestok/",
-    "date": "2026-12-28T16:00:37.099Z",
-    "beijing": "2026-12-29 00:00",
+    "date": "2026-12-29T00:32:27.499Z",
+    "beijing": "2026-12-29 08:32",
     "text": "Твой ПерекрестОК",
     "zh": "你的十字路口",
     "period": "с 23 декабря по 12 января",
@@ -289,8 +289,8 @@
     "id": "ckidka-20-na-gotovuyu-kulinarnuyu-produkciyu-dionis",
     "store": "Дионис",
     "link": "https://dionis-shop.by/promotions/ckidka-20-na-gotovuyu-kulinarnuyu-produkciyu-dionis",
-    "date": "2026-12-28T16:00:35.903Z",
-    "beijing": "2026-12-29 00:00",
+    "date": "2026-12-29T00:32:26.256Z",
+    "beijing": "2026-12-29 08:32",
     "text": "Cкидка 20% на готовую кулинарную продукцию \"Дионис\"",
     "zh": "现成烹饪产品“Dionysus”20% 折扣",
     "period": "1 января 2024 - 31 декабря 2026",
@@ -307,8 +307,8 @@
     "id": "socialnaya-skidka",
     "store": "Дионис",
     "link": "https://dionis-shop.by/promotions/socialnaya-skidka",
-    "date": "2026-12-28T16:00:35.903Z",
-    "beijing": "2026-12-29 00:00",
+    "date": "2026-12-29T00:32:26.256Z",
+    "beijing": "2026-12-29 08:32",
     "text": "Социальная скидка",
     "zh": "社会折扣",
     "period": "1 июля 2025 - 31 декабря 2026",
@@ -325,8 +325,8 @@
     "id": "mobilnoe-prilozhenie-oplati",
     "store": "Дионис",
     "link": "https://dionis-shop.by/promotions/mobilnoe-prilozhenie-oplati",
-    "date": "2026-12-28T16:00:35.903Z",
-    "beijing": "2026-12-29 00:00",
+    "date": "2026-12-29T00:32:26.256Z",
+    "beijing": "2026-12-29 08:32",
     "text": "Мобильное приложение ОПЛАТИ",
     "zh": "移动应用程序支付",
     "period": "13 сентября 2022 - 31 декабря 2026",
@@ -343,8 +343,8 @@
     "id": "kozhnaya-pyatnica-rodnae-svayo",
     "store": "Дионис",
     "link": "https://dionis-shop.by/promotions/kozhnaya-pyatnica-rodnae-svayo",
-    "date": "2026-12-28T16:00:35.903Z",
-    "beijing": "2026-12-29 00:00",
+    "date": "2026-12-29T00:32:26.256Z",
+    "beijing": "2026-12-29 08:32",
     "text": "Кожная пятніца – роднае, сваё",
     "zh": "皮肤星期五 - 亲爱的，我们的",
     "period": "1 января 2026 - 31 декабря 2026",
@@ -361,8 +361,8 @@
     "id": "akciya-est-povod-vernutsya",
     "store": "Дионис",
     "link": "https://dionis-shop.by/promotions/akciya-est-povod-vernutsya",
-    "date": "2026-12-28T16:00:35.903Z",
-    "beijing": "2026-12-29 00:00",
+    "date": "2026-12-29T00:32:26.256Z",
+    "beijing": "2026-12-29 08:32",
     "text": "Акция ЕСТЬ ПОВОД ВЕРНУТЬСЯ",
     "zh": "促销 有回归的理由",
     "period": "15 декабря 2026 - 14 января 2027",
@@ -379,8 +379,8 @@
     "id": "sale/goryachie-tseny",
     "store": "Три цены",
     "link": "https://3ceni.by/sale/goryachie-tseny/",
-    "date": "2026-12-28T16:00:33.681Z",
-    "beijing": "2026-12-29 00:00",
+    "date": "2026-12-29T00:32:24.720Z",
+    "beijing": "2026-12-29 08:32",
     "text": "-50% с 16 декабря по 5 января Горячие цены! Скидки до -50%!",
     "zh": "11月18日至12月1日-50% 热销价！折扣高达-50%！",
     "period": "",
@@ -397,8 +397,8 @@
     "id": "sale/idei-podarkov-k-novomu-godu",
     "store": "Три цены",
     "link": "https://3ceni.by/sale/idei-podarkov-k-novomu-godu/",
-    "date": "2026-12-28T16:00:33.681Z",
-    "beijing": "2026-12-29 00:00",
+    "date": "2026-12-29T00:32:24.720Z",
+    "beijing": "2026-12-29 08:32",
     "text": "с 16 декабря по 5 января Идеи подарков к Новому году!",
     "zh": "12月16日至1月5日 新年礼物创意！",
     "period": "",
@@ -415,8 +415,8 @@
     "id": "21122026-03012027-l2c5lg",
     "store": "Грошык",
     "link": "https://salepost.by/groshyk-salebook",
-    "date": "2026-12-28T16:00:31.419Z",
-    "beijing": "2026-12-29 00:00",
+    "date": "2026-12-29T00:32:22.375Z",
+    "beijing": "2026-12-29 08:32",
     "text": "Дискаунтер Цуд цана!",
     "zh": "格罗希克 新一期优惠单（2026-12-21 至 2027-01-03）",
     "period": "21.12.2026 - 03.01.2027",
@@ -433,8 +433,8 @@
     "id": "16122026-31122026-1kft23d",
     "store": "Санта",
     "link": "https://salepost.by/santa-salebook",
-    "date": "2026-12-28T16:00:30.069Z",
-    "beijing": "2026-12-29 00:00",
+    "date": "2026-12-29T00:32:21.170Z",
+    "beijing": "2026-12-29 08:32",
     "text": "Вкусный выбор! Ай да цена!",
     "zh": "桑塔 新一期优惠单（2026-12-16 至 2026-12-31）",
     "period": "16.12.2026 - 31.12.2026",
@@ -451,8 +451,8 @@
     "id": "993109",
     "store": "Корона",
     "link": "https://korona.by/hypermarkets/promotions",
-    "date": "2026-12-28T16:00:25.859Z",
-    "beijing": "2026-12-29 00:00",
+    "date": "2026-12-29T00:32:19.380Z",
+    "beijing": "2026-12-29 08:32",
     "text": "Чай Ахмад Цитрус Сенсейшн со вк и аром лимона и лайма 25пх1,8г р/п 45г в фольге",
     "zh": "艾哈迈德柠檬和酸橙香气柑橘味茶 25 像素 1.8 克 r/p 45 克铝箔包装",
     "period": "22.12.2026 - 11.01.2027",
@@ -490,6 +490,10 @@
       {
         "t": "2026-12-28",
         "p": 4.99
+      },
+      {
+        "t": "2026-12-29",
+        "p": 4.99
       }
     ]
   },
@@ -498,8 +502,8 @@
     "id": "993110",
     "store": "Корона",
     "link": "https://korona.by/hypermarkets/promotions",
-    "date": "2026-12-28T16:00:25.859Z",
-    "beijing": "2026-12-29 00:00",
+    "date": "2026-12-29T00:32:19.380Z",
+    "beijing": "2026-12-29 08:32",
     "text": "Чай Ахмад Строуберри Крим со вк и аром клубники со сливками 25пх1,5г р/п 37,5г в фольге",
     "zh": "Ahmad 草莓奶油茶，带奶油味和草莓香气 25px 1.5g r/p 37.5g 铝箔包装",
     "period": "22.12.2026 - 11.01.2027",
@@ -537,6 +541,10 @@
       {
         "t": "2026-12-28",
         "p": 4.69
+      },
+      {
+        "t": "2026-12-29",
+        "p": 4.69
       }
     ]
   },
@@ -545,8 +553,8 @@
     "id": "545394",
     "store": "Корона",
     "link": "https://korona.by/hypermarkets/promotions",
-    "date": "2026-12-28T16:00:25.859Z",
-    "beijing": "2026-12-29 00:00",
+    "date": "2026-12-29T00:32:19.380Z",
+    "beijing": "2026-12-29 08:32",
     "text": "Чай Greenfield Блюббери Найтс черн 25пх1,5г 37,5г",
     "zh": "格林菲尔德蓝莓骑士红茶 25px 1.5g 37.5g",
     "period": "22.12.2026 - 11.01.2027",
@@ -584,6 +592,10 @@
       {
         "t": "2026-12-28",
         "p": 4.39
+      },
+      {
+        "t": "2026-12-29",
+        "p": 4.39
       }
     ]
   },
@@ -592,8 +604,8 @@
     "id": "1204706",
     "store": "Корона",
     "link": "https://korona.by/hypermarkets/promotions",
-    "date": "2026-12-28T16:00:25.859Z",
-    "beijing": "2026-12-29 00:00",
+    "date": "2026-12-29T00:32:19.380Z",
+    "beijing": "2026-12-29 08:32",
     "text": "Чай Greenfield Рич Эрл Грей черный листовой аром 100г",
     "zh": "Greenfield 浓郁伯爵茶黑叶香气 100 克",
     "period": "22.12.2026 - 11.01.2027",
@@ -631,6 +643,10 @@
       {
         "t": "2026-12-28",
         "p": 6.49
+      },
+      {
+        "t": "2026-12-29",
+        "p": 6.49
       }
     ]
   },
@@ -639,8 +655,8 @@
     "id": "1204704",
     "store": "Корона",
     "link": "https://korona.by/hypermarkets/promotions",
-    "date": "2026-12-28T16:00:25.859Z",
-    "beijing": "2026-12-29 00:00",
+    "date": "2026-12-29T00:32:19.380Z",
+    "beijing": "2026-12-29 08:32",
     "text": "Чай Greenfield Файн Цейлон черный листовой 90г",
     "zh": "Greenfield 优质锡兰红叶茶 90 克",
     "period": "22.12.2026 - 11.01.2027",
@@ -678,6 +694,10 @@
       {
         "t": "2026-12-28",
         "p": 6.49
+      },
+      {
+        "t": "2026-12-29",
+        "p": 6.49
       }
     ]
   },
@@ -686,8 +706,8 @@
     "id": "171582",
     "store": "Корона",
     "link": "https://korona.by/hypermarkets/promotions",
-    "date": "2026-12-28T16:00:25.859Z",
-    "beijing": "2026-12-29 00:00",
+    "date": "2026-12-29T00:32:19.380Z",
+    "beijing": "2026-12-29 08:32",
     "text": "Чай Greenfield Golden Ceylon черн 100пх2г с/я 200г",
     "zh": "Greenfield Golden 锡兰红茶 100ph2g s/i 200g",
     "period": "22.12.2026 - 11.01.2027",
@@ -725,6 +745,10 @@
       {
         "t": "2026-12-28",
         "p": 12.99
+      },
+      {
+        "t": "2026-12-29",
+        "p": 12.99
       }
     ]
   },
@@ -733,8 +757,8 @@
     "id": "386760",
     "store": "Корона",
     "link": "https://korona.by/hypermarkets/promotions",
-    "date": "2026-12-28T16:00:25.859Z",
-    "beijing": "2026-12-29 00:00",
+    "date": "2026-12-29T00:32:19.380Z",
+    "beijing": "2026-12-29 08:32",
     "text": "Чай ТЕСС Berry Bar черн с аром ежев и черн смород 20пх1,8г с/я 36г",
     "zh": "TESS Berry Bar 黑色刺猬和黑醋栗香气茶 20px 1.8g s/i 36g",
     "period": "22.12.2026 - 11.01.2027",
@@ -772,6 +796,10 @@
       {
         "t": "2026-12-28",
         "p": 3.49
+      },
+      {
+        "t": "2026-12-29",
+        "p": 3.49
       }
     ]
   },
@@ -780,8 +808,8 @@
     "id": "386808",
     "store": "Корона",
     "link": "https://korona.by/hypermarkets/promotions",
-    "date": "2026-12-28T16:00:25.859Z",
-    "beijing": "2026-12-29 00:00",
+    "date": "2026-12-29T00:32:19.380Z",
+    "beijing": "2026-12-29 08:32",
     "text": "Чай ТЕСС Pina Colada зел с манго, ананасом и ар троп фруктов 20пх1,8г с/я 36г",
     "zh": "TESS 椰林飘香绿茶配芒果、菠萝和水果 20px 1.8g s/y 36g",
     "period": "22.12.2026 - 11.01.2027",
@@ -795,6 +823,10 @@
       {
         "t": "2026-12-28",
         "p": 3.49
+      },
+      {
+        "t": "2026-12-29",
+        "p": 3.49
       }
     ]
   },
@@ -803,8 +835,8 @@
     "id": "1282033",
     "store": "Корона",
     "link": "https://korona.by/hypermarkets/promotions",
-    "date": "2026-12-28T16:00:25.859Z",
-    "beijing": "2026-12-29 00:00",
+    "date": "2026-12-29T00:32:19.380Z",
+    "beijing": "2026-12-29 08:32",
     "text": "Чай Tess Хай Цейлон черн 25пх2г 50г",
     "zh": "Tea Tess 高锡兰黑 25ph2g 50g",
     "period": "22.12.2026 - 11.01.2027",
@@ -818,6 +850,10 @@
       {
         "t": "2026-12-28",
         "p": 3.69
+      },
+      {
+        "t": "2026-12-29",
+        "p": 3.69
       }
     ]
   },
@@ -826,8 +862,8 @@
     "id": "1068404",
     "store": "Корона",
     "link": "https://korona.by/hypermarkets/promotions",
-    "date": "2026-12-28T16:00:25.859Z",
-    "beijing": "2026-12-29 00:00",
+    "date": "2026-12-29T00:32:19.380Z",
+    "beijing": "2026-12-29 08:32",
     "text": "Чай ТЕСС Кения кенийский черн байх 100*2г 200г",
     "zh": "茶叶 TESS Kenya 肯尼亚红茶 100*2g 200g",
     "period": "22.12.2026 - 11.01.2027",
@@ -841,6 +877,10 @@
       {
         "t": "2026-12-28",
         "p": 11.59
+      },
+      {
+        "t": "2026-12-29",
+        "p": 11.59
       }
     ]
   },
@@ -849,8 +889,8 @@
     "id": "krasota-prazdnichnogo-stola",
     "store": "Green",
     "link": "https://green-market.by/shares/krasota-prazdnichnogo-stola",
-    "date": "2026-12-28T16:00:23.023Z",
-    "beijing": "2026-12-29 00:00",
+    "date": "2026-12-29T00:32:17.037Z",
+    "beijing": "2026-12-29 08:32",
     "text": "💄 ВРЕМЯ БЫТЬ КРАСИВОЙ С GREEN! ✨",
     "zh": "💄 是时候用绿色来美丽了！ ✨",
     "period": "23 декабря 2026 - 12 января 2027",
@@ -867,8 +907,8 @@
     "id": "prazdnichnyy-stol-nachinaetsya-s-green",
     "store": "Green",
     "link": "https://green-market.by/shares/prazdnichnyy-stol-nachinaetsya-s-green",
-    "date": "2026-12-28T16:00:23.023Z",
-    "beijing": "2026-12-29 00:00",
+    "date": "2026-12-29T00:32:17.037Z",
+    "beijing": "2026-12-29 08:32",
     "text": "˚.🎀༘⋆ Праздничный стол начинается с Green🎄",
     "zh": "˚.🎀༘⋆ 节日餐桌从绿色开始🎄",
     "period": "23 декабря 2026 - 12 января 2027",
@@ -885,8 +925,8 @@
     "id": "skidki-do-30-na-novogodniy-dekor",
     "store": "Green",
     "link": "https://green-market.by/shares/skidki-do-30-na-novogodniy-dekor",
-    "date": "2026-12-28T16:00:23.023Z",
-    "beijing": "2026-12-29 00:00",
+    "date": "2026-12-29T00:32:17.037Z",
+    "beijing": "2026-12-29 08:32",
     "text": "Скидка 30% на новогодние товары",
     "zh": "年货30%折扣",
     "period": "23 декабря 2026 - 12 января 2027",
@@ -903,8 +943,8 @@
     "id": "bolshie-skidki-do-35-na-igrushki-i-detskuyu-kosmetiku",
     "store": "Green",
     "link": "https://green-market.by/shares/bolshie-skidki-do-35-na-igrushki-i-detskuyu-kosmetiku",
-    "date": "2026-12-28T16:00:23.023Z",
-    "beijing": "2026-12-29 00:00",
+    "date": "2026-12-29T00:32:17.037Z",
+    "beijing": "2026-12-29 08:32",
     "text": "🎁 БОЛЬШИЕ СКИДКИ ДО 35% НА ИГРУШКИ И ДЕТСКУЮ КОСМЕТИКУ! 🧸",
     "zh": "🎁 玩具和儿童化妆品大折扣高达 35%！ 🧸",
     "period": "23 декабря 2026 - 12 января 2027",
@@ -915,6 +955,58 @@
     "discount": 35,
     "endDate": "12 января 2027",
     "history": []
+  },
+  {
+    "user": "fixprice_by",
+    "id": "35029",
+    "store": "Fix Price",
+    "link": "https://t.me/fixprice_by/35029",
+    "date": "2026-12-28T17:00:07+00:00",
+    "beijing": "2026-12-29 01:00",
+    "text": "Зефирная палочка, Князев (Стоимость: 4,60 рублей) – это нежный десерт с молочной начинкой в глазури. Тающее во рту угощение к чашечке чая или кофе. Зефир изготавливается на агар-агаре. ☕ 😋 😃 Масса нетто: 310 г. 📲 Арт: 1912117 🤩 Оформите заказ с самовывозом на сайте fix-price.by или в мобильном приложении. #fixpriceby",
+    "zh": "Knyazev 棉花糖棒（价格：4.60 卢布）是一种精致的甜点，里面有牛奶馅料。配上一杯茶或咖啡，入口即化。棉花糖是用琼脂制成的。 ☕😋😃净重：310克。 📲 艺术：1912117 🤩 在网站 fix-price.by 或移动应用程序下订单取货。 #fixpriceby",
+    "photo": "https://cdn4.telesco.pe/file/tUsRx5Sdo6WV3W5ZmPoV-PUdhsPhkTVS8Cehe4k6BI-kJDWJpbVXTjMGCmbG6UcFk6QWkQWFlxZxUka5efmuO3ouy1_wGp9-l-Pg9AnBcYEmaenjSaAZMZTdiYFACXFcNekeFp3OrWuZYqLJtKipvTv8zS6LUdq2jlho5tf3LshLQSaepU4WBrnEHRKE-1k916DNjZKjyzPLlAYnh2H7yx6kF5P-qNa0WMuPZehunuxtF00XVo9ne30BKwPCxdoMWppZU58-ApIuem9PKMfIgebrqkA35-3-yAiAFGrKikaGlJeZOHWVosWJcIGOHhn8biE3DV1eiLHkq-GJRTz9IA.jpg",
+    "price": 4.6,
+    "priceUnit": "",
+    "oldPrice": null,
+    "discount": null,
+    "endDate": "",
+    "history": [
+      {
+        "t": "2026-12-29",
+        "p": 4.6
+      }
+    ]
+  },
+  {
+    "user": "fixprice_by",
+    "id": "35028",
+    "store": "Fix Price",
+    "link": "https://t.me/fixprice_by/35028",
+    "date": "2026-12-28T16:30:14+00:00",
+    "beijing": "2026-12-29 00:30",
+    "text": "Игрушка \"Волшебный проектор\" (Стоимость: 11,30 рублей) поможет ребёнку отправиться в увлекательное путешествие по историям с любимыми героями&#33; Достаточно вставить один из дисков и направить фонарик-проектор на стену, чтобы рассмотреть картинки. В комплекте три диска с 24 изображениями, которые вдохновят ребёнка придумывать собственные сюжеты и развивать воображение. Компактный проектор удобно брать с собой. Батарейки входят в комплект. Размер фонарика: 12х3,5 см. Диаметр диска: 3,2 см. Состав: пластмасса. 😍 🤩 😃 Товар представлен в ассортименте. 📲 Арт: 5609570 🤩 Оформите заказ с самовывозом на сайте fix-price.by или в мобильном приложении. #fixpriceby",
+    "zh": "“魔法投影仪”玩具（价格：11.30卢布）将帮助您的孩子与他们最喜欢的角色一起度过激动人心的故事之旅！只需插入一张光盘并将投影仪手电筒指向墙壁即可观看图片。该套装包括三张光盘，包含 24 张图片，可激发您的孩子想出自己的故事并发展他们的想象力。紧凑型投影仪方便随身携带。包含电池。手电筒尺寸：12x3.5 厘米。圆盘直径：3.2厘米。成分：塑料。 😍 🤩 😃 该产品以多种形式呈现。 📲 艺术：5609570 🤩 在网站 fix-price.by 或移动应用程序下订单取货。 #fixpriceby",
+    "photo": "https://cdn4.telesco.pe/file/cYv-wPExrtbnth36BTQ4WbX1VWhCG9X4IOyHQXfQywNDU-FQwD8Wivt0sJB9FsTXQYjLuayFYQJvMLJbMyh4yI4BfSg7SoCgvTNAgw2CWRIdLs-Z-XF-U4ZTTbY1DORsyzNH8Hb1DvOK-K0dghIRcKmutsy_QUX6uIWgozN7K1ptduJlNTYF2n55XHKB7wBvbW_xs5FYbSvVt_p6kymANVgcXqmxm-wS4EadDSCS9j_Irf1hk4jI-N2AGQ4ncJC048F3qZguEpT-KX49qiXeO4k-QFMni_py-y3MDsG-HtSXBesoHiMP0DCgR7c6kV-YC9BMB5uhK1e07Q9bF_-U_A",
+    "price": 11.3,
+    "priceUnit": "",
+    "oldPrice": null,
+    "discount": null,
+    "endDate": "",
+    "history": [
+      {
+        "t": "2026-12-27",
+        "p": 11.3
+      },
+      {
+        "t": "2026-12-28",
+        "p": 11.3
+      },
+      {
+        "t": "2026-12-29",
+        "p": 11.3
+      }
+    ]
   },
   {
     "user": "kopeechka_by",
@@ -952,6 +1044,10 @@
       {
         "t": "2026-12-28",
         "p": 3.75
+      },
+      {
+        "t": "2026-12-29",
+        "p": 3.75
       }
     ]
   },
@@ -974,6 +1070,10 @@
       {
         "t": "2026-12-28",
         "p": 16.99
+      },
+      {
+        "t": "2026-12-29",
+        "p": 16.99
       }
     ]
   },
@@ -995,6 +1095,10 @@
     "history": [
       {
         "t": "2026-12-28",
+        "p": 4.37
+      },
+      {
+        "t": "2026-12-29",
         "p": 4.37
       }
     ]
@@ -1035,6 +1139,10 @@
       {
         "t": "2026-12-28",
         "p": 8.99
+      },
+      {
+        "t": "2026-12-29",
+        "p": 8.99
       }
     ]
   },
@@ -1074,6 +1182,10 @@
       {
         "t": "2026-12-28",
         "p": 4.5
+      },
+      {
+        "t": "2026-12-29",
+        "p": 4.5
       }
     ]
   },
@@ -1103,7 +1215,7 @@
     "beijing": "2026-12-28 01:00",
     "text": "Игрушка \"Волшебный проектор\" (Стоимость: 11,30 рублей) поможет ребёнку отправиться в увлекательное путешествие по историям с любимыми героями&#33; Достаточно вставить один из дисков и направить фонарик-проектор на стену, чтобы рассмотреть картинки. В комплекте три диска с 24 изображениями, которые вдохновят ребёнка придумывать собственные сюжеты и развивать воображение. Компактный проектор удобно брать с собой. Батарейки входят в комплект. Размер фонарика: 12х3,5 см. Диаметр диска: 3,2 см. Состав: пластмасса. 🤩 😍 😃 Товар представлен в ассортименте. 📲 Арт: 5609570 🤩 Оформите заказ с самовывозом на сайте fix-price.by или в мобильном приложении. #fixpriceby",
     "zh": "“魔法投影仪”玩具（价格：11.30卢布）将帮助您的孩子与他们最喜欢的角色一起经历激动人心的故事之旅！只需插入一张光盘并将投影仪手电筒指向墙壁即可观看图片。该套装包括三张光盘，包含 24 张图片，可激发您的孩子想出自己的故事并发展他们的想象力。紧凑型投影仪方便随身携带。包含电池。手电筒尺寸：12x3.5 厘米。圆盘直径：3.2厘米。成分：塑料。 🤩 😍 😃 该产品以多种形式呈现。 📲 艺术：5609570 🤩 在网站 fix-price.by 或移动应用程序下订单取货。 #fixpriceby",
-    "photo": "https://cdn4.telesco.pe/file/tknPGIaoTbXbr_sSPQi6gFSdqaViCCcOiecCPXk4bcw5DhAFMCLxGdNmv5uoWK6s6FxP1WUWHCRgrnzm-6sx8hUwB1C49iSQbdC5GkLAOnuBQ5uwE0LNvUwxq8qlCjaqFkEeEcDsQPq_MzYhKQkZhnI7HXIe82FgICkqNhldjfFI4r51GkgHWUhZRaLbPWoe18-9A8H6jnxi9p-Q9f4ZAC42jhUh6Plyl10U51FL7VTJUzgcwHjuPdCIuLYn2POUhNpk_8dMvH1lRHawAWvNXtKHx83-s_J-O-SfFWAH3rsRWyVYDqMsEdFEXj39n3O-bVo7o3g5WK4_hy_YSOJlyg",
+    "photo": "https://cdn4.telesco.pe/file/dWNSKQMRcD04RR11AkqiYZVvSHxIAB_110Cfff_v4J4yGLZvmeegbgojzwG44vxFyXniRHJrMac2kNnUhgbu4QZQW9UgNkYXmSmrAbCavyW0VbosQ8uIGveE4_JMk62xA9WPwkhnCkI_cYgt6Myt4fiMH09NAMKT8KzuEJbMLvTTMt3LDL99pJ9NvAqWhTc_EdbFhBJSv93AhBcnVE9pveCSA-TiV-n5SbIfclhfr36WQfX7056Kg-xo5SOrQUHbBhY77KWPA0nAKd7Kgxz_HH3ylM_HLKGWDfijP-BsCIg4Zx2UXgf9BU7vDlnU2-82VXYgVKC32PBJa4PbLtw3Jg",
     "price": 11.3,
     "priceUnit": "",
     "oldPrice": null,
@@ -1116,6 +1228,10 @@
       },
       {
         "t": "2026-12-28",
+        "p": 11.3
+      },
+      {
+        "t": "2026-12-29",
         "p": 11.3
       }
     ]
@@ -1465,6 +1581,10 @@
       {
         "t": "2026-12-28",
         "p": 84.99
+      },
+      {
+        "t": "2026-12-29",
+        "p": 84.99
       }
     ]
   },
@@ -1721,6 +1841,10 @@
       {
         "t": "2026-12-28",
         "p": 5.99
+      },
+      {
+        "t": "2026-12-29",
+        "p": 5.99
       }
     ]
   },
@@ -1848,6 +1972,10 @@
       },
       {
         "t": "2026-12-28",
+        "p": 13.99
+      },
+      {
+        "t": "2026-12-29",
         "p": 13.99
       }
     ]
@@ -2504,10 +2632,6 @@
     "endDate": "",
     "history": [
       {
-        "t": "2026-12-21",
-        "p": 10.01
-      },
-      {
         "t": "2026-12-22",
         "p": 10.01
       },
@@ -2533,6 +2657,10 @@
       },
       {
         "t": "2026-12-28",
+        "p": 10.01
+      },
+      {
+        "t": "2026-12-29",
         "p": 10.01
       }
     ]
@@ -2721,10 +2849,6 @@
     "endDate": "",
     "history": [
       {
-        "t": "2026-12-21",
-        "p": 40.55
-      },
-      {
         "t": "2026-12-22",
         "p": 40.55
       },
@@ -2750,6 +2874,10 @@
       },
       {
         "t": "2026-12-28",
+        "p": 40.55
+      },
+      {
+        "t": "2026-12-29",
         "p": 40.55
       }
     ]
@@ -3082,10 +3210,6 @@
     "endDate": "4 января",
     "history": [
       {
-        "t": "2026-12-21",
-        "p": 6.99
-      },
-      {
         "t": "2026-12-22",
         "p": 6.99
       },
@@ -3111,6 +3235,10 @@
       },
       {
         "t": "2026-12-28",
+        "p": 6.99
+      },
+      {
+        "t": "2026-12-29",
         "p": 6.99
       }
     ]
@@ -9992,53 +10120,6 @@
       {
         "t": "2026-11-18",
         "p": 4.6
-      }
-    ]
-  },
-  {
-    "user": "fixprice_by",
-    "id": "34259",
-    "store": "Fix Price",
-    "link": "https://t.me/fixprice_by/34259",
-    "date": "2026-11-17T05:00:06+00:00",
-    "beijing": "2026-11-17 13:00",
-    "text": "Есть такая примета: зайти в Fix Price на распродажу «Всё по 2» — к счастью&#33; 💚 Не верите? Проверьте сегодня&#33; Ждём Вас в наших магазинах за приятными находками и выгодными покупками 🛍️ 📢 Количество акционных товаров ограничено запасами магазинов. Спешите взять, пока всё по 2&#33; 😉 Подробнее об акции: на сайте fix-price.by. До встречи в магазинах Fix Price&#33; 💚 💙 #fixpriceby",
-    "zh": "有这样一个标志：去Fix Price进行“Everything for 2”促销是幸运的！ 💚 不相信我？今天就来看看吧！我们在我们的商店等待您的愉快发现和有利可图的购买🛍️📢促销产品数量仅限于商店库存。趁着仅剩2份，赶紧抢购吧！ 😉 有关促销的更多信息：请访问网站 fix-price.by。固定价格商店见！ 💚💙#fixpriceby",
-    "photo": "https://cdn4.telesco.pe/file/WHD1DDuNKzDUMFyPxnTeQMzJQTsskdj1svTZyukT25nbWUZlZYaeze1fpuGhiqKBo_Y9BuyJqZyWEOzTVz969GfJLwfO9CJsxJ0CIku9jaWOCSEBAr321eRkiMT-dbQhXTxD7xGxlKtWiD7y6mmyEXYBdzTnLazYU3_Mie8RNE2a2DCGsazd6LLrRINkU6b1Q6pT4WLN1dsxF1cvcfzwPFG01dVnFmqhY7HKFMgA3K0hHRU8jrvzuYOl25UU6qd7xantgWLEAvYqg6YkCRVipnwZHAHUTsSMMdifJR881SI7-9PcmteehAWiVrWQYk6PAiLxpHKXo9beUYLBbRBwXg.jpg",
-    "price": null,
-    "priceUnit": "",
-    "oldPrice": null,
-    "discount": null,
-    "endDate": "",
-    "history": []
-  },
-  {
-    "user": "fixprice_by",
-    "id": "34258",
-    "store": "Fix Price",
-    "link": "https://t.me/fixprice_by/34258",
-    "date": "2026-11-16T17:00:12+00:00",
-    "beijing": "2026-11-17 01:00",
-    "text": "Игровой набор (Стоимость: 11,30 рублей) \"Транспорт\", Play the Game, станет отличным подарком для ребёнка, увлекающегося гоночными автомобилями. Если потянуть машинку назад, она помчится вперёд&#33; В комплекте 6 машинок со стальным корпусом. Для детей от 3 лет. Размер машинки: 7,5x3x2,5 см. Состав: металл, полипропилен, АБС, ПОМ, термопластичная резина. 🚛 🚜 😃 Товар представлен в ассортименте. 📲 Арт: 5601827 🤩 Оформите заказ с самовывозом на сайте fix-price.by или в мобильном приложении. #fixpriceby",
-    "zh": "游戏套装（价格：11.30 卢布）“运输”，玩游戏，将是送给对赛车感兴趣的孩子的绝佳礼物。如果你把车拉回来，它就会向前冲！该套件包括 6 台钢制机身的机器。适合 3 岁以上的儿童。机器尺寸：7.5x3x2.5 厘米。成分：金属、聚丙烯、ABS、POM、热塑性橡胶。 🚛 🚜 😃 该产品以多种形式呈现。 📲 艺术：5601827 🤩 在网站 fix-price.by 或移动应用程序下订单取货。 #fixpriceby",
-    "photo": "https://cdn4.telesco.pe/file/IU3tlsj-1IW0ceqxQicBI7e-6vk4stj9OZ5XHHc8YRLpNUI4dDdtbxEwTofe9lvv89Lr2mzfRDwZyXtXpZqqjv5EUTdueNfqnhR51s3aaCIo1LvFoAE68uwsvVT5Hd9lyy_HkAnEU7-zzP4MYYMwewsAnHOWsD240CLXI5dkRxMhztg67uTOA1ZAsvx6tewXiQKxZAS7CZihWrkzT2QlMdrUW3JKbQcHqYny9L-odqYoIzwEBZxikQiCPIsDSZXaNjeumvjtSrdoJmlVmfEXZV8xzmDMSF-9hn4o2LguvtdqrsXN1ryWhAwkorM_FgqOvkbE1GWiyB6YlUNzlPsdww",
-    "price": 11.3,
-    "priceUnit": "",
-    "oldPrice": null,
-    "discount": null,
-    "endDate": "",
-    "history": [
-      {
-        "t": "2026-11-16",
-        "p": 11.3
-      },
-      {
-        "t": "2026-11-17",
-        "p": 11.3
-      },
-      {
-        "t": "2026-11-18",
-        "p": 11.3
       }
     ]
   }
