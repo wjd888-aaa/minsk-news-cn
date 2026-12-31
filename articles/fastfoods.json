@@ -18,6 +18,10 @@
       {
         "t": "2026-12-30",
         "p": 0.02
+      },
+      {
+        "t": "2026-12-31",
+        "p": 0.02
       }
     ]
   },
@@ -43,6 +47,10 @@
       },
       {
         "t": "2026-12-30",
+        "p": 0.33
+      },
+      {
+        "t": "2026-12-31",
         "p": 0.33
       }
     ]
@@ -73,6 +81,10 @@
       },
       {
         "t": "2026-12-30",
+        "p": 8.99
+      },
+      {
+        "t": "2026-12-31",
         "p": 8.99
       }
     ]
@@ -107,6 +119,10 @@
       },
       {
         "t": "2026-12-30",
+        "p": 29.99
+      },
+      {
+        "t": "2026-12-31",
         "p": 29.99
       }
     ]
@@ -281,10 +297,6 @@
     "endDate": "",
     "history": [
       {
-        "t": "2026-12-23",
-        "p": 8.99
-      },
-      {
         "t": "2026-12-24",
         "p": 8.99
       },
@@ -310,6 +322,10 @@
       },
       {
         "t": "2026-12-30",
+        "p": 8.99
+      },
+      {
+        "t": "2026-12-31",
         "p": 8.99
       }
     ]
@@ -433,10 +449,6 @@
     "endDate": "",
     "history": [
       {
-        "t": "2026-12-23",
-        "p": 2.99
-      },
-      {
         "t": "2026-12-24",
         "p": 2.99
       },
@@ -463,6 +475,10 @@
       {
         "t": "2026-12-30",
         "p": 2.99
+      },
+      {
+        "t": "2026-12-31",
+        "p": 2.99
       }
     ]
   },
@@ -481,23 +497,6 @@
     "oldPrice": null,
     "discount": 100,
     "endDate": "",
-    "history": []
-  },
-  {
-    "user": "cofixbelarus",
-    "id": "210",
-    "store": "Cofix",
-    "link": "https://t.me/cofixbelarus/210",
-    "date": "2026-12-15T17:07:01+00:00",
-    "beijing": "2026-12-16 01:07",
-    "text": "КОФЕ ЗА 4 р. и ТЫКВЕННО-КАРАМЕЛЬНЫЙ КАПУЧИНО ЗА 5 р. 😎 Покажи студенческий билет на кассе бариста и забирай латте/капучино в размере «M» всего за 4 руб или тыквенно-карамельный капучино всего за 5 руб 🔥 🗓️ Акции действуют до 30 декабря в кофейнях Cofix по адресам: Минск: Кирова 1 Ленинградская 18 Ленинградская 1 Независимости 6 Бобруйская 21 Независимости 58 Бровки 3/2 Хмельницкого 10 Московская 22 Козлова 2 Дзержинского 91 Независимости 19 Гродно: ул. Советская, 10 ул. Тимирязева, 8 ул. Дубко, 17 пр-т Космонавтов, 11",
-    "zh": "4 擦咖啡。南瓜焦糖卡布奇诺 5 卢布。 😎 在咖啡师收银台出示您的学生卡，即可以 4 卢布的价格购买“M”号拿铁/卡布奇诺，或仅 5 卢布的南瓜焦糖卡布奇诺 🔥 🗓️ Cofix 咖啡店的促销活动有效期至 12 月 30 日，地址如下： Kirova 1 Leningradskaya 18 Leningradskaya 1 Nezavisimosti 6 Bobruiskaya 21涅扎维西莫斯蒂 58 布罗夫基 3/2 赫梅利尼茨基 10 莫斯科卡娅 22 科兹洛娃 2 捷尔任斯基 91 独立 19",
-    "photo": "https://cdn4.telesco.pe/file/lrfIiQrgg0gxKbelUh3plGajC_FHCq_d6HcqZHT4JHvSBb1Pv1yicO26O8RsoINQ-tCuExQblI_KLYtklI-1SMBFQHD0PvTg5Aix6gbf1Mjx1ILGMaClFZQQ2JKaZahq_hZS-CzRD8UfJcYF3ntmZflfDzQvyuvHigtqdCs7milZ60d8cakut4AlWwHMsWMC84hWqCf8EiNeW-dYvRAhj7MX2OFq-aZnvUwn0gIB_AmUG1vzUwpZPNVOViPZdUdk7sw7s9acKFLm-Hp5TPomt0ou_gsbYQVOtkLND8TdtUAlAxkP6t1mbp6TmCB6v3Fwx4XNHhKbxDOm17YT-cl24A.jpg",
-    "price": null,
-    "priceUnit": "",
-    "oldPrice": null,
-    "discount": null,
-    "endDate": "30 декабря",
     "history": []
   },
   {
@@ -645,10 +644,6 @@
     "endDate": "",
     "history": [
       {
-        "t": "2026-12-23",
-        "p": 14.9
-      },
-      {
         "t": "2026-12-24",
         "p": 14.9
       },
@@ -674,6 +669,10 @@
       },
       {
         "t": "2026-12-30",
+        "p": 14.9
+      },
+      {
+        "t": "2026-12-31",
         "p": 14.9
       }
     ]
@@ -695,10 +694,6 @@
     "endDate": "",
     "history": [
       {
-        "t": "2026-12-23",
-        "p": 54.9
-      },
-      {
         "t": "2026-12-24",
         "p": 54.9
       },
@@ -724,6 +719,10 @@
       },
       {
         "t": "2026-12-30",
+        "p": 54.9
+      },
+      {
+        "t": "2026-12-31",
         "p": 54.9
       }
     ]
@@ -1033,7 +1032,7 @@
     "beijing": "2026-11-23 14:27",
     "text": "🔥 ВТОРОЙ НАПИТОК С NUTELLA БЕСПЛАТНО 🔥 Лови новый промокод: « 2222 »; Срок действия: 23.11 - 27.11 Условия: 2 напитка с Nutella объема «L» по цене 1*; Называй промокод на кассе бариста и наслаждайся любимым напитком 😎 *Акции не суммируются. ❤️ - я за друзьями и в Cofix",
     "zh": "🔥 免费第二杯 Nutella 饮品 🔥 获取新促销代码：“2222”；有效期：23.11 - 27.11 条件：2 杯 Nutella 饮料，容量“L”，价格为 1*；在结账时致电咖啡师，享用您最喜欢的饮料😎 *促销活动不能同时进行。 ❤️ - 我正在关注我的朋友和 Cofix",
-    "photo": "https://cdn4.telesco.pe/file/S-G2kapuOiv9KGWAuiftmEbEkWo63TajatZA8hBtem53KDkyHdDT_oExWXSsoNfKActgvJG-FnuvaVFejvzNtpiGQzsJqdspcsdDljKR3XndRhILxDl0kkp8DtOEk5IDxsmlt9jftQ3HuwqsatawwxFbT7Zb3DEW4Mfx_ytjVn847CKcIJDvxA4EOD9aG6fB7ORjgjxMzBFs__xJ_JfL_ag50RTEqr8bAoLps5yv8lTT64KSWG9408NcVCoDg9EqyAZd7MSgXdQxWBTtjOr6GORJhbr1nDAH0xS_4mT-OpBf8aCv-a9g7J3g8P2meHq1hf8RtFXQzv2M2IdDUHwpWA.jpg",
+    "photo": "https://cdn4.telesco.pe/file/FPt1wo9f0Wdu82Khz-SLyX7JT_eQTv0fMbtNyHqWEDV0kMTA3xf5ljRlzve7ah9yw5G2frFCj0gmpyf8KPjEr80OD8YA1rjdEPyzadtaU0dT8KpukePaFAQRjJ93w8zkXA58qYG8Hxo9ouXLt2f7UG3-4yizx6Jpx_l-T6P55ZfxHH2oX1s7YModJeSd0Ee3xP-6g74EJWhXI9gg2d5I1cHBcvZ3E1x42K726Ia7w7CQbHvHuWytTD0hL3Q9BJUtkhFCNuDy73sIDFOcIIw_dBWHMqpt5gKTavOXSobyFwGBjEQAXbxQX49geTAB5_H5MN4Md8jfdSMlv0Kz-2n53g.jpg",
     "price": null,
     "priceUnit": "",
     "oldPrice": null,
@@ -1067,17 +1066,13 @@
     "beijing": "2026-11-19 14:29",
     "text": "Ради этих новинок хочется выйти из дома и романтизировать всё вокруг 😍 Встречай смузи-чай в двух вариантах: 🍒 Пряная вишн я — насыщенная вишня, банан и ароматная корица. Для тех, кто любит яркие вкусы с пряными нотками. 🍂 Осенний микс — сочный ананас, клубника и зелёный чай. Такое сочетание добавит красок даже в самый пасмурный день. Цена: 5,50 BYN. Скорее бери на тест и делись, какой напиток стал твоим фаворитом 🍁",
     "zh": "这些新产品让你想离开家，让周围的一切变得浪漫😍 来认识一下两个版本的冰沙茶： 🍒 辣樱桃 - 浓郁的樱桃、香蕉和芳香的肉桂。适合那些喜欢带有辛辣味道的明亮口味的人。 🍂 秋季组合 - 多汁的菠萝、草莓和绿茶。即使在阴天，这种组合也会增添色彩。价格：5.50 BYN。赶快来测试一下，分享一下你最喜欢哪一款饮料吧🍁",
-    "photo": "https://cdn4.telesco.pe/file/GQ3Fk2gcNPaMGQ-ML1GIanjlgYxf5Lc7fXjRM2zZSO7xvHsg5fcN3ArgS2zFyxJVDHKEqmRvzfdV3AUVfx6AUD7ZIyVsPwFMvq4hAfDY1jHsx4zVRlkc92LwlP_7FbNvOk51GUrl5WDfF8mY-cpksqNtx-uQrUWva2Wrz5AWDXU_QTO3sXGQqAETTxrVkSzYk7XuTbZWVIsGihLBrbXSpiDXNceDQ6vDWSDEIcP2bhlTbhVqdiQpl2NfGzTyx3SuHJXX9cw33EKgO6Fc6Nqy7JwwAN230M1kf6_q8PAYIuwjpSagsmpYPIudTn3_3mbUfYSO61x53v3LV0nYzBe6uQ.jpg",
+    "photo": "https://cdn4.telesco.pe/file/QDDiX0TDidu_jsIG36-azMEt8-2h6Ke_f4GY2KG_nPEukNVyuPW_juV02ALvORfa4LB9K7_MFQDSL4UMTrAqgqO8S1ap8qlnD14fdc79rI7LCktHtc-k800px0fLEZC0rCtF1bWnN-cUyPMsKMJynGjuA4f0dU998EJIwWklhWS74Z9kDEXxW0KLQDZKbYI9YCfKRnYOqi0U2fvSxnKrtq06C3oemSsivhuE1-hGEyub8wzoOd4FMC920PE2mt_wA6baeMawVlw8_PXPuFBYtN7aYO4TvfyR3b99quPOco-6fhAZopgoFa1IN7ekTyjPnlMoi9YzE4h5lPDB2sai6w.jpg",
     "price": 5.5,
     "priceUnit": "",
     "oldPrice": null,
     "discount": null,
     "endDate": "",
     "history": [
-      {
-        "t": "2026-12-23",
-        "p": 5.5
-      },
       {
         "t": "2026-12-24",
         "p": 5.5
@@ -1104,6 +1099,10 @@
       },
       {
         "t": "2026-12-30",
+        "p": 5.5
+      },
+      {
+        "t": "2026-12-31",
         "p": 5.5
       }
     ]
@@ -1134,17 +1133,13 @@
     "beijing": "2026-11-18 15:47",
     "text": "Признавайся, ждал? 😎 Заказывай сочную курочку KFC и готовься включать любимую игру. Пора показать, кто в городе главный 🎮 С этим тебе поможет курпон « 7070 »: Баскет S с 12 крыльями всего за 16,90 BYN 🔥",
     "zh": "承认吧，你一直在等待吗？ 😎 订购多汁的肯德基鸡肉，准备好开启您最喜欢的游戏。是时候证明谁是这座城市的老大了🎮 优惠券“7070”将帮助您：带 12 个翅膀的篮子 S 仅售 16.90 BYN 🔥",
-    "photo": "https://cdn4.telesco.pe/file/VomS9aTSWqYHmbe1QMOb3P7sYnN5QpVOmUwYUe1VyyiE_6o3ECxI2GV0pEE_247PCG3XIa-kjSoFpE9aVHwPsx1y_4i_YAvE9Nn4K8KBxirCuuqh7pBw6h8IvYR3uo7BTBaXNrx-8lMSBzIS_INJzBCe5-UFyzUG2ok6X4eWpyOjy00zm_WIGKLxOSWenblCxGn3PMOavJYqEJrLufwrr0singWILSmb6mYM1AoX42DjtuqiHaptdm3N_X57oPkpxDSn1BoxsxXRC2Sgpez_Ha1svu8wJfTYOOV8PNbl-14CCu_B4xEAv1CkLE2Oe2nOO-MBbafzjxWnQF2nSCEQ9g.jpg",
+    "photo": "https://cdn4.telesco.pe/file/mJrfMnOKz5fIpPGouPKs1VEgx13Q27UkdD2GE8Z9xY9p10J8UzJJLJyAKAMuIN-a7Nq17tH8aS5sIgGrAIOwSLRFpKuUcd7L-0fWPsdLdy_TirJAQYqfcpLDX9VXV3sNIkgAsO-KHPQDyl3GBiG13vQ527ksqdmepiACiqkQIr8hfzVH00sJUxLK0MNyMW4iosALTVv1lTjAvWwgaQ9ChETwvuNNQqhZYP54JqceHHX_Blyr_PZO7V6Ndth02fqN0oLLDLt3DqUEo5sDw-zgmXq0w4bW9poHPpqHJPMi07YSngChJaR8aCRPJEv8YvhpfiTShLFZmmSVZf2KueS8DQ.jpg",
     "price": 16.9,
     "priceUnit": "",
     "oldPrice": null,
     "discount": null,
     "endDate": "",
     "history": [
-      {
-        "t": "2026-12-23",
-        "p": 16.9
-      },
       {
         "t": "2026-12-24",
         "p": 16.9
@@ -1172,6 +1167,10 @@
       {
         "t": "2026-12-30",
         "p": 16.9
+      },
+      {
+        "t": "2026-12-31",
+        "p": 16.9
       }
     ]
   },
@@ -1184,7 +1183,7 @@
     "beijing": "2026-11-16 16:25",
     "text": "Возвращение ТЫКВЕННО-КАРАМЕЛЬНОГО КАПУЧИНО в новом промокоде 🔥 🎃 Промокод: « 5555 »; Условие: Тыквенно-карамельный капучино объем «М» всего за 5 руб Срок действия: 16.11 - 20.11 ❤️ - я за друзями и в Cofix",
     "zh": "南瓜焦糖卡布奇诺带着新的促销代码回归🔥 🎃 促销代码：“5555”；条件：南瓜焦糖卡布奇诺“M”卷仅需 5 卢布 有效期：11.16 - 11.20 ❤️ - 我正在关注我的朋友和 Cofix",
-    "photo": "https://cdn4.telesco.pe/file/sVmh6Bq2MDCvrtomyu-gaKo35vAd5kXcXCwzuVC1vQT7zOLo07GaoEN8V5pAeAPaKeOzOG55QfcgR18RiGgllwly8DeVA-WTcA0VcD4ligPZGU_H08sf1pZMhDBlBtHiAO4AeIKY3e3iLq20yw-geZLwFmEcxoUCSM1-eOJNTpvtyLy3yW-aghOKFhC60hBfDpjS--8LtbWI_pHwBtkgUcW6khcHovJ9pTq0h0U3D9Tcqr3G1fgaz4TcHJXExSvQeICrz1rKq6F38AOEuYznSXASXTE7K7_LrMxfW2I23U0F9OW71VBoF7Ois85AqWrs4FDnvCGujoW5mD8yIYYYWg.jpg",
+    "photo": "https://cdn4.telesco.pe/file/AE2U15HnO5un936leBVhNYD1O3QjcoP293C38sl8HmKeJ5qbJ4FL5PdKZ2gxW5G4y-4xsQDBpHyNzOLqL42qBAI0B7DqEYBCjsfhCOpRTewA8KFR_IptCNqCxzmGXN-0VFf9S7kkJ-ZKwYv8rtkoQ5j2hcCt-CP31ti8K0CK6WzjAQApEpmj4AXp17d6IGIoFt4gbJjV0dhPPk_EvqWkvKhhVrjsVB8pEc2TL7s1VSy3x0nq-vuo1dDoUF6Z-x1J76KWKzxYu1i7pTSL5s0uZTnIe8U88JHwz1Rsrx8tIFNZwcOmw8AC-k4Lx5jR7InBzOoyb3CQnFbnkz1CN-Qu8Q.jpg",
     "price": null,
     "priceUnit": "",
     "oldPrice": null,
@@ -1387,7 +1386,7 @@
     "beijing": "2026-11-11 14:38",
     "text": "Бесплатно увеличим объем напитка с М на L 🔥 Стоит только назвать промокод «2020» 😉",
     "zh": "我们将免费将饮料从M增加到L 🔥 你所要做的就是将促销代码命名为“2020” 😉",
-    "photo": "https://cdn4.telesco.pe/file/tFv4DAyMJ6tpsS1X13Y0H0W4f7zAZDOAxctSJ4EjKVRGKGhkidiqXRdqi97GsQnNF1RZNVI6MigAZdK_VJqjw_h5Ban6q0uZLyAkoQ71VOCUBSyyoxNI9OHkJBIbnzk7VF1DiW64L91fzRjE9ZTa5elXpxpzT54iHslcsb8jYlzXGMN23L0Gx4-tCd_xyeVhYAgMtl8ylnSlEntNYSsgGB9n74_HgYbKaEj7-UOKN3PHWywTDRg1E4UXED_hX9A5Dtrm5FSfAe_NB0hl9T5nxv4uRR0Sj5Ldxc41iwshQ-fKrKhDedJBTrg-oL0y4XpgwjYsstvNkjN88ih8un3WDA.jpg",
+    "photo": "https://cdn4.telesco.pe/file/uyXFnQE4Op6_G0G3JfduMKQGnOi4nReArVQbv6s9zzGC5IPzPI5_SN-hg04_sqas-ez62C0A51U9vqWs7yQX5_FwkI2eb3qjNe0mNXfGZQclqBQyPphMpx0RGq2GiS9gJtMlryJ9B8aotiWhv2LuTAhBI5qUx1KxSNjAPpYAf9_gJrDe7YfTPauzgghw6XGyqfI5u7sP9yI8zt_pfXKdKRImlRxq_paIMyrbA9QtWn5e3TJGh5OV9-k7XFwuSB7kVzyQ4hQz0yYhXK1ORax-QO-ojopzd57Ic9j8etmjkf0S3u_o-KEOUaVtJ8wtbkvwNyFl3Sit7kzNz6bPhjc8Xg.jpg",
     "price": null,
     "priceUnit": "",
     "oldPrice": null,
@@ -1430,7 +1429,7 @@
     "beijing": "2026-11-09 14:25",
     "text": "🔥 НАПИТОК «L» ПО ЦЕНЕ «М» 🔥 Лови промокод: «2020» ; Срок действия: 09.11-13.11; Условия: Любой напиток объема «L» по цене «M»* Называй промокод на кассе бариста и наслаждайся любимым напиточком ❤️ *Акции не суммируются. *В акции участвуют только напитки, представленные в объемах М и L. ❤️ - я за друзями и в Cofix",
     "zh": "🔥 以“M”价格饮用“L” 🔥 获取促销代码：“2020”；有效期：09.11-13.11；条件：任何容量为“L”的饮品，价格为“M”* 在咖啡师结帐处拨打促销代码，即可享用您最喜欢的饮品❤️ *促销不能合并。 *促销活动仅包含 M 和 L 容量的饮品。 ❤️ - 我正在关注我的朋友和 Cofix",
-    "photo": "https://cdn4.telesco.pe/file/Ip3xTPIQz7M-5qc-rWA-VVZdRgKRFOOdDNXrDNNeEe64Djjsr6D3PBLOqrKjIcps9iFGODY16Dsc95FRDqoq57EWD2LMMJxvVmHhrXVFzCrJwL6u0fX1xiILdO3w6tqS5FWIJcRYkIanO19ByqG-fM7nvKEIpxNgqAw5hD0e_l8P2e0-J9vzDjaZi71bM9Lh0fmEiHvMbAJAVIV1I6tbc3LCv6xWH_gtuYAVS0ocTYSQmefQL7LtjQltt_ZTQ6M8f4CK3MOpHxXLc4p8w5zrNqDe9USfPIbdTckm8J7cJEJeBlmtqBM9C7ON9R0rBcG5VZYhHfapUR85BWpmb0JI0Q.jpg",
+    "photo": "https://cdn4.telesco.pe/file/Sg3KgT2vtOEBnK4frdZesrRQtnUt06Sxy6mM5aOE8Law8d2Lh5joftJYUSbXY2eKzf0FmPQGBKybQSDOSEgtp73lIBxdvaNPjFBLBwbR2tajxUsCf0b7P6rvCq5iVasHmnGxZlLvDhp9bBi5GAMt713OnCXmOllVLClv8gQoldvsOtXT2SPdn8Jbx2KAirt3ADra_FKVgGjiGhTJTnTn4Yi0qiJa4d75ChkeI7k4Rh1wKy3u3lVE3JYmOfjiyHkzY1-lRoQSbJiyIagY5wsbXbxmEZpf3faiGLo4mb8kF8mDcwHV2QHOKjhPaayDA0SQuyGWMp6Sb-3fl_0_qPZLbA.jpg",
     "price": null,
     "priceUnit": "",
     "oldPrice": null,
